@@ -1,7 +1,7 @@
 name: Kalimdor
 _id: qtcqKPZBmjhp2jNJ
 navigation: false
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-henYHDwEmvDf0LFqFnhSRw.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-henYHDwEmvDf0LFqFnhSRw.webp
 width: 1491
 height: 1055
 padding: 0.25
@@ -70,7 +70,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/maps/cof2-carte-kalimdor-mj.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/maps/cof2-carte-kalimdor-mj.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

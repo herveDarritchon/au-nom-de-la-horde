@@ -6,7 +6,7 @@
  * - icons/... / ui/...                 => OK (Foundry Core)
  * - systems/co2/...                    => OK
  * - systems/<autre>/...                => WARNING
- * - modules/warbound-campaign-content/ => OK si présent, WARNING si absent
+ * - modules/cof2-warbound-campaign-content/ => OK si présent, WARNING si absent
  * - modules/<autre>/...                => WARNING
  * - http:// / https://                 => OK
  * - data:                              => OK
@@ -32,14 +32,14 @@ import { classifyPath } from "../src/tools/assetPolicy.mjs";
 const ROOT = process.cwd();
 
 const CONFIG = {
-  moduleId: "warbound-campaign-content",
+  moduleId: "cof2-warbound-campaign-content",
   systemId: "co2",
 
   // Répertoire contenant les YAML produits par pushLDBtoYAML.
   compendiumsRoot: path.join(ROOT, "compendiums"),
 
   // Préfixes attendus dans Foundry.
-  modulePrefix: "modules/warbound-campaign-content/",
+  modulePrefix: "modules/cof2-warbound-campaign-content/",
   systemPrefix: "systems/co2/",
 
   excludedPatterns: [

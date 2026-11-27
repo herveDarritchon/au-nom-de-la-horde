@@ -4,7 +4,7 @@ formula: 1d20
 replacement: true
 displayRoll: true
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-sombrelance-rumors
@@ -510,7 +510,7 @@ results:
       exportSource: null
     _key: '!tables.results!pwg2zS7U5zrtT2BW.vCfJEe69sOLD9a55'
 _id: pwg2zS7U5zrtT2BW
-img: modules/warbound-campaign-content/assets/images/icons/tables-aleatoires/cof2-ta-rumeurs-trolls-durotar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/icons/tables-aleatoires/cof2-ta-rumeurs-trolls-durotar.webp
 description: ''
 sort: 100000
 ownership:

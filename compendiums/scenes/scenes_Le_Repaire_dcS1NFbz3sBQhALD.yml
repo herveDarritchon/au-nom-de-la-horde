@@ -4,7 +4,7 @@ _id: dcS1NFbz3sBQhALD
 active: false
 navigation: true
 navOrder: 0
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-IwgtewnthA7sTaA3zUsQbw.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-IwgtewnthA7sTaA3zUsQbw.webp
 width: 1448
 height: 1086
 padding: 0.25
@@ -73,7 +73,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/battlemaps/cof2-le-repaire-lame-ardente-battlemap.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/battlemaps/cof2-le-repaire-lame-ardente-battlemap.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

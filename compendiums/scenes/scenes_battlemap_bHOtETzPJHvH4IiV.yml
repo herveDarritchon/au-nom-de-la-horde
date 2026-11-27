@@ -4,7 +4,7 @@ _id: bHOtETzPJHvH4IiV
 active: false
 navigation: true
 navOrder: 0
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-jn_ECp8TQ8LeN64y4ke-Bg.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-jn_ECp8TQ8LeN64y4ke-Bg.webp
 width: 1122
 height: 1402
 padding: 0.25
@@ -73,7 +73,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/battlemaps/tranchecolline/cof2-tranchelline-battlemap.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/battlemaps/tranchecolline/cof2-tranchelline-battlemap.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

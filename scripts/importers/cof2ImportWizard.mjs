@@ -11,7 +11,7 @@ import { buildCapacityResolver, buildAttackTypeResolver, createEncounter } from 
 import { TEMPLATE_ROOT } from "../../src/constants/templates.mjs";
 import { markdownToStatblockText } from "../../src/importers/cof2/parsing/markdownToStatblockText.mjs";
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 
 const STEPS = ["source", "preview", "options", "result"];
 const STEP_LABELS = { source: "Source", preview: "Prévisualisation", options: "Options", result: "Résultat" };

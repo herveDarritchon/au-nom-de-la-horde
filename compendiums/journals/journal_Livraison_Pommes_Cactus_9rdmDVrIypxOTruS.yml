@@ -63,7 +63,7 @@ flags:
           inventory: []
       linkedStandardJournals:
         - JournalEntry.f5qnlnbAhytcPhtk
-    image: modules/warbound-campaign-content/assets/images/tiles/durotar/06-Element_Convoi/05_ravitaillement_sacs_et_provisions/sac_de_pommes_rouges_marque_d_un_embleme_tribal.webp
+    image: modules/cof2-warbound-campaign-content/assets/images/tiles/durotar/06-Element_Convoi/05_ravitaillement_sacs_et_provisions/sac_de_pommes_rouges_marque_d_un_embleme_tribal.webp
   core:
     sheetClass: campaign-codex.QuestSheet
   scene-packer:

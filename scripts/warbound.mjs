@@ -3,7 +3,7 @@
  * Foundry VTT v14
  */
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 
 const PATHS = {
   logo: `modules/${MODULE_ID}/assets/ui/warbound-logo.webp`,

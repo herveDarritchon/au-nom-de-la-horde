@@ -25,7 +25,7 @@ export const ZoneWeatherService = {
     if (config.weather === 'disabled') return null
     if (config.weather === 'inheritOutside') {
       if (!config.parentZoneId) {
-        console.warn(`[warbound-campaign-content] Zone '${zoneId}' has weather='inheritOutside' but no parentZoneId`)
+        console.warn(`[cof2-warbound-campaign-content] Zone '${zoneId}' has weather='inheritOutside' but no parentZoneId`)
         return null
       }
       return WeatherStateService.getState(config.parentZoneId)

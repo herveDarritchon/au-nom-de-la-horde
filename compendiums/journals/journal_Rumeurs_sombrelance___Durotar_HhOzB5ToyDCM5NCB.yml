@@ -1,7 +1,7 @@
 name: Rumeurs sombrelance — Durotar
 folder: P4MlTjUWYXMDwUE8
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-sombrelance-rumors
@@ -200,7 +200,7 @@ pages:
         région.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: context
@@ -308,7 +308,7 @@ pages:
         finir par comprendre qu’une présence leur échappe.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: feux-des-iles
@@ -410,7 +410,7 @@ pages:
         progressivement plus spectaculaire à mesure qu’il est répété.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: voix-du-frere-mort
@@ -507,7 +507,7 @@ pages:
         certains habitants parlent aux étrangers et aux prisonniers.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: nom-ensorcele
@@ -603,7 +603,7 @@ pages:
         préfèrent une distinction simple entre alliés et ennemis.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: prisonniers-dans-leur-tete
@@ -703,7 +703,7 @@ pages:
         volontaires.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: reconquete-imminente
@@ -800,7 +800,7 @@ pages:
         de Sen’jin.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: orcs-ont-oublie
@@ -896,7 +896,7 @@ pages:
         <p>Son passage peut ne produire aucune conséquence immédiate.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: trolls-de-strangleronce
@@ -993,7 +993,7 @@ pages:
         Zalazane.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: malefices-de-strangleronce
@@ -1092,7 +1092,7 @@ pages:
         que le phénomène lui-même.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: offrandes-disparues
@@ -1187,7 +1187,7 @@ pages:
         une attaque frontale.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: kolkar-testent-les-pistes
@@ -1282,7 +1282,7 @@ pages:
         <p>Gadrin poursuit ses recherches par ses propres moyens.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: recherche-de-gadrin
@@ -1383,7 +1383,7 @@ pages:
         progresse.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: esprits-agites-au-nord
@@ -1483,7 +1483,7 @@ pages:
         probablement plus inquiétantes que son comportement réel.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: revenu-sans-sa-langue
@@ -1583,7 +1583,7 @@ pages:
         situation peut se résoudre sans intervention extérieure.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: masque-funeraire-disparu
@@ -1677,7 +1677,7 @@ pages:
         d’autres phénomènes semblent lui donner raison.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: loa-a-quitte-durotar
@@ -1779,7 +1779,7 @@ pages:
         non résolue.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: pecheur-revenu-deux-fois
@@ -1879,7 +1879,7 @@ pages:
         estime avoir été repéré.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: tambour-des-iles
@@ -1978,7 +1978,7 @@ pages:
         considéré comme hostile selon ce que révèle l’interrogatoire.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: mauvais-prisonnier
@@ -2080,7 +2080,7 @@ pages:
         catastrophe automatique.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: jeunes-volontaires
@@ -2188,7 +2188,7 @@ pages:
         durable.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-rumors
           entryId: querelle-du-puits

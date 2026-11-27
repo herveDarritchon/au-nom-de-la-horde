@@ -2,7 +2,7 @@ folder: mFjmSR0rCp0W3bgK
 name: Attaque Kolkar
 _id: uzphzarC0uT2jRX9
 navigation: false
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-SD-dsyDV5tQt1UFT3QsoZw.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-SD-dsyDV5tQt1UFT3QsoZw.webp
 width: 1672
 height: 941
 padding: 0.25
@@ -70,7 +70,7 @@ tokens:
     height: 1
     depth: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
       anchorX: 0.5
       anchorY: 0.5
       fit: contain
@@ -160,7 +160,7 @@ tokens:
     height: 1
     depth: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
       anchorX: 0.5
       anchorY: 0.5
       fit: contain
@@ -264,7 +264,7 @@ tokens:
     height: 1
     depth: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
       anchorX: 0.5
       anchorY: 0.5
       fit: contain
@@ -368,7 +368,7 @@ tokens:
     height: 1
     depth: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-guetteur-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-guetteur-token.webp
       anchorX: 0.5
       anchorY: 0.5
       fit: contain
@@ -461,7 +461,7 @@ tokens:
     height: 1
     depth: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-pillard-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-pillard-token.webp
       anchorX: 0.5
       anchorY: 0.5
       fit: contain
@@ -556,7 +556,7 @@ tokens:
     height: 1
     depth: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-guetteur-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-guetteur-token.webp
       anchorX: 0.5
       anchorY: 0.5
       fit: contain
@@ -650,7 +650,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/battlemaps/coa-battlemap-attaque-centaure.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/battlemaps/coa-battlemap-attaque-centaure.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:
@@ -683,7 +683,7 @@ tiles:
       scaleY: 1
       anchorX: 0.5
       anchorY: 0.5
-      src: modules/warbound-campaign-content/assets/elements/horde/kodo/coa-asset-kodo.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/kodo/coa-asset-kodo.webp
       tint: '#ffffff'
       fit: fill
       alphaThreshold: 0.75
@@ -764,7 +764,7 @@ tiles:
       scaleY: 1
       anchorX: 0.5
       anchorY: 0.5
-      src: modules/warbound-campaign-content/assets/elements/horde/cariole/coa-asset-cariole-remplie.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/cariole/coa-asset-cariole-remplie.webp
       tint: '#ffffff'
       fit: fill
       alphaThreshold: 0.75
@@ -844,7 +844,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -883,7 +883,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -911,7 +911,7 @@ tiles:
       volume: 0
     flags:
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
       multi-token-edit:
         links:
           - id: KZwFV5mzJDbw0L4v
@@ -925,7 +925,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-renverse-pomme.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-renverse-pomme.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -954,7 +954,7 @@ tiles:
       volume: 0
     flags:
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-renverse-pomme.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-renverse-pomme.webp
     _key: '!scenes.tiles!uzphzarC0uT2jRX9.k42sazES5fhLTwJA'
   - texture:
       scaleX: 1
@@ -997,7 +997,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/07_eboulis_de_gres_rouge_fragmente.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/07_eboulis_de_gres_rouge_fragmente.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -1026,14 +1026,14 @@ tiles:
       volume: 0
     flags:
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/07_eboulis_de_gres_rouge_fragmente.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/07_eboulis_de_gres_rouge_fragmente.webp
     _key: '!scenes.tiles!uzphzarC0uT2jRX9.e8AfxSuT9hd3oCl8'
   - texture:
       scaleX: 1
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/01_rochers_de_gres_rouge_fissures.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/01_rochers_de_gres_rouge_fissures.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -1062,14 +1062,14 @@ tiles:
       volume: 0
     flags:
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/01_rochers_de_gres_rouge_fissures.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/01_rochers_de_gres_rouge_fissures.webp
     _key: '!scenes.tiles!uzphzarC0uT2jRX9.HckpKkHVWHkje35B'
   - texture:
       scaleX: 1
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/04_barricade_de_gres_rouge_escarpe.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tiles/durotar/01_Rochers_Formations/04_barricade_de_gres_rouge_escarpe.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75

@@ -1,4 +1,4 @@
-export const MODULE_ID = 'warbound-campaign-content'
+export const MODULE_ID = 'cof2-warbound-campaign-content'
 export const WEATHER_STATES_SETTING = 'weatherStates'
 export const WEATHER_ZONE_CONFIGS_SETTING = 'weatherZoneConfigs'
 export const SIMPLE_CALENDAR_INTEGRATION_SETTING = 'simpleCalendarIntegration'

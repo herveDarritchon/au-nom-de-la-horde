@@ -2,7 +2,7 @@ folder: b00sJ9PEcap0bls9
 name: La Vallée des Épreuves
 _id: BiDHfS8xigeVmCrt
 navigation: false
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-0MaJ2kVXDIxnJZS76ZSrvQ.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-0MaJ2kVXDIxnJZS76ZSrvQ.webp
 width: 1672
 height: 941
 padding: 0.25
@@ -71,7 +71,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/illustrations/cof2-vallee-des-epreuves-illustration.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/illustrations/cof2-vallee-des-epreuves-illustration.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

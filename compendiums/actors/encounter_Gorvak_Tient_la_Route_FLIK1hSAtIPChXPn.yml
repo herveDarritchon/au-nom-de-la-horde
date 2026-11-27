@@ -1,7 +1,7 @@
 _id: FLIK1hSAtIPChXPn
 name: Gorvak Tient-la-Route
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-gorvak_tient-la-route-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-gorvak_tient-la-route-illustration.webp
 folder: 8HySD8Xg3Mi8JG8z
 flags:
   world:
@@ -219,7 +219,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/gorvak_tient-la-route.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/gorvak_tient-la-route.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

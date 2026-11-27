@@ -2,7 +2,7 @@ folder: ZyjkH0cxc3pjlRpM
 name: Sarkoth
 type: encounter
 _id: YiOIcj9q2L0OrHxe
-img: modules/warbound-campaign-content/assets/images/avatar/animals/cof2-sarkoth-avatar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/animals/cof2-sarkoth-avatar.webp
 system:
   currentEffects: []
   abilities:
@@ -188,7 +188,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/avatar/animals/cof2-sarkoth-avatar.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/avatar/animals/cof2-sarkoth-avatar.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

@@ -2,7 +2,7 @@ folder: h8KtK9ZcdlVqcdfk
 name: Grosk
 type: encounter
 _id: yvvxamnzonrCwXUN
-img: modules/warbound-campaign-content/assets/images/avatar/durotar/tranchecolline/cof2-tranchecolline-grosk-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/tranchecolline/cof2-tranchecolline-grosk-illustration.webp
 system:
   currentEffects: []
   abilities:
@@ -188,7 +188,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/tranchecolline/cof2-tranchecolline-grosk-token.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/tranchecolline/cof2-tranchecolline-grosk-token.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

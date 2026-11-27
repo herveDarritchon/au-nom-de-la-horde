@@ -9,7 +9,7 @@ import {
   publishWeatherReport,
 } from '../services/WeatherChatPublisher.mjs'
 
-const MODULE_ID = 'warbound-campaign-content'
+const MODULE_ID = 'cof2-warbound-campaign-content'
 
 export class WeatherDialog extends foundry.applications.api.HandlebarsApplicationMixin(
   foundry.applications.api.ApplicationV2,

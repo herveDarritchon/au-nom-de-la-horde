@@ -2,7 +2,7 @@
 
 import { buildJournalData, buildRollTableData } from "../../../src/importers/warbound-markdown/generator/WarboundDocumentGenerator.mjs";
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 
 /**
  * Crée un JournalEntry Foundry V14 avec ses JournalEntryPage et une RollTable depuis un modèle Warbound parsé.

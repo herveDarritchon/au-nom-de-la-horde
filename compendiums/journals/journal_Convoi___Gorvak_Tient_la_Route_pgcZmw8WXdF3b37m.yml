@@ -23,7 +23,7 @@ pages:
         <h1>Gorvak Tient-la-Route</h1>
               <p><strong>Responsable du convoi</strong> • Orc • Convoi de la foreuse • <strong>[ADAPTATION WARBOND]</strong></p>
               <p>@UUID[Actor.FLIK1hSAtIPChXPn]{Ouvrir l’Actor Rencontre}</p>
-              <figure class="image"><img src="modules/warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-gorvak_tient-la-route-illustration.webp" alt="Gorvak Tient-la-Route"></figure>
+              <figure class="image"><img src="modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-gorvak_tient-la-route-illustration.webp" alt="Gorvak Tient-la-Route"></figure>
               <h2>Description courte</h2><p>Orc solide et mûr, équipé pour la route plutôt que pour la parade. Son regard sévère vient davantage de l’habitude de compter les risques que d’un goût pour l’autorité. Il porte le matériel d’un chef de caravane : ceinture utilitaire, carte roulée, hache de travail et équipement de voyage usé.</p>
               <p><strong>Traits :</strong> Prudent • Méthodique • Responsable • Peu démonstratif</p>
               <p><strong>Veut :</strong> Faire arriver les deux carrioles et leur équipage à destination, sans transformer le trajet en démonstration de bravoure.</p>

@@ -1,6 +1,6 @@
 // Générateur de données JournalEntry Warbound — module pur, sans dépendance Foundry
 
-const NAMESPACE = "warbound-campaign-content";
+const NAMESPACE = "cof2-warbound-campaign-content";
 const FLAG_KEY = "markdownImport";
 
 /** FNV-1a 32 bits, hex sur 8 caractères. Module pur, pas de garantie cryptographique. */

@@ -27,7 +27,7 @@ test("scan() retourne les champs attendus", async () => {
   const root = await buildFixture({
     "assets/images/hero.png": "",
     "assets/sounds/ambient.ogg": "",
-    "compendiums/actors_Warrior_abc.yml": `img: modules/warbound-campaign-content/assets/images/hero.png`
+    "compendiums/actors_Warrior_abc.yml": `img: modules/cof2-warbound-campaign-content/assets/images/hero.png`
   });
 
   try {
@@ -71,7 +71,7 @@ test("scan() détecte les PNG sans WebP correspondant", async () => {
 test("scan() remonte les références YAML vers les PNG", async () => {
   const root = await buildFixture({
     "assets/images/hero.png": "",
-    "compendiums/actors_Hero_001.yml": "img: modules/warbound-campaign-content/assets/images/hero.png\nname: Hero"
+    "compendiums/actors_Hero_001.yml": "img: modules/cof2-warbound-campaign-content/assets/images/hero.png\nname: Hero"
   });
 
   try {
@@ -89,7 +89,7 @@ test("scan() remonte les références YAML vers les OGG", async () => {
   const root = await buildFixture({
     "assets/musics/ambiance.ogg": "",
     "compendiums/playlists_Ambiance_001.yml":
-      "sounds:\n  - path: modules/warbound-campaign-content/assets/musics/ambiance.ogg\n"
+      "sounds:\n  - path: modules/cof2-warbound-campaign-content/assets/musics/ambiance.ogg\n"
   });
 
   try {
@@ -110,7 +110,7 @@ test("scan() remonte les références YAML vers les WebP existants", async () =>
   const root = await buildFixture({
     "assets/scenes/thumb-abc.webp": "",
     "compendiums/scenes_Accueil_001.yml":
-      "thumb: modules/warbound-campaign-content/assets/scenes/thumb-abc.webp\n"
+      "thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-abc.webp\n"
   });
 
   try {
@@ -156,7 +156,7 @@ test("scan() ne modifie aucun fichier (dry-run)", async () => {
   const pngContent = "fake-png-data";
   const root = await buildFixture({
     "assets/images/test.png": pngContent,
-    "compendiums/actors_Test_001.yml": "img: modules/warbound-campaign-content/assets/images/test.png"
+    "compendiums/actors_Test_001.yml": "img: modules/cof2-warbound-campaign-content/assets/images/test.png"
   });
 
   try {

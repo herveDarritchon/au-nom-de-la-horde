@@ -1,7 +1,7 @@
 name: Accroches — Terres des Tranchecrins
 folder: WO1UdYnBW8r47e2K
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-terres-tranchecrins-hooks
@@ -113,7 +113,7 @@ pages:
         Tranchecrins n’a pas besoin de cacher une menace majeure.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: context
@@ -243,7 +243,7 @@ pages:
         ou conditions de passage.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: tunnel-ferme
@@ -365,7 +365,7 @@ pages:
         revenir.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: trois-disparus
@@ -484,7 +484,7 @@ pages:
         étaient causés par des tiers.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: frontiere-de-pieux
@@ -607,7 +607,7 @@ pages:
         d’activité.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: camp-du-cratere
@@ -722,7 +722,7 @@ pages:
         naturelle.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: eau-rouge
@@ -838,7 +838,7 @@ pages:
         établi.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: pris-entre-deux-feux
@@ -949,7 +949,7 @@ pages:
         guides.</li><li>Son utilisation modifie l’équilibre local.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: raccourci-des-marchands
@@ -1069,7 +1069,7 @@ pages:
         camp.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: blesse-dans-les-taillis
@@ -1182,7 +1182,7 @@ pages:
         acquièrent leur propre connaissance fiable du terrain.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: cairns-deplaces
@@ -1298,7 +1298,7 @@ pages:
         terminée.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: grotte-occupee
@@ -1413,7 +1413,7 @@ pages:
         naturel.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: embuscade-sans-ennemi
@@ -1529,7 +1529,7 @@ pages:
         volontairement des informations utiles.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: deux-prisonniers
@@ -1644,7 +1644,7 @@ pages:
         pratique du territoire est modifiée.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: piste-effondree
@@ -1762,7 +1762,7 @@ pages:
         dégrade.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: outils-voles
@@ -1878,7 +1878,7 @@ pages:
         locale.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: feu-dans-les-ravins
@@ -1994,7 +1994,7 @@ pages:
         informations accumulées.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: guetteurs-des-hauteurs
@@ -2107,7 +2107,7 @@ pages:
         excessives.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: mort-sans-blessure
@@ -2220,7 +2220,7 @@ pages:
         évidente.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: charrette-dans-le-passage
@@ -2340,7 +2340,7 @@ pages:
         un passage ou une activité jusque-là inconnue.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: jeunes-temeraires
@@ -2470,7 +2470,7 @@ pages:
         disponible pour une définition ultérieure de Warbound.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-hooks
           entryId: nom-des-echineurs

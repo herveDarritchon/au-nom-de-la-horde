@@ -207,7 +207,7 @@ prototypeToken:
   height: 2
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/ui/actor-default.webp
+    src: modules/cof2-warbound-campaign-content/assets/ui/actor-default.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain
@@ -278,7 +278,7 @@ prototypeToken:
   appendNumber: false
   prependAdjective: false
 _id: x7S4T7e2vknoLBZT
-img: modules/warbound-campaign-content/assets/ui/actor-default.webp
+img: modules/cof2-warbound-campaign-content/assets/ui/actor-default.webp
 items:
   - name: Sabots
     type: attack

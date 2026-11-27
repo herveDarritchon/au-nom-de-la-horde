@@ -4,7 +4,7 @@ import { registerWeatherSettings } from './services/WeatherSettings.mjs'
 import { registerWeatherSceneControl } from './sceneControls.mjs'
 import { registerSimpleCalendarIntegration } from './integrations/SimpleCalendarIntegration.mjs'
 
-const MODULE_ID      = 'warbound-campaign-content'
+const MODULE_ID      = 'cof2-warbound-campaign-content'
 const DEFAULT_ZONE_ID = 'durotar'
 
 let _weatherDialog = null

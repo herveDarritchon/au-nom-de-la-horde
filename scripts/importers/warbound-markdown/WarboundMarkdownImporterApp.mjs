@@ -2,7 +2,7 @@ import { parseWarboundMarkdown, validateWarboundModel } from "../../../src/impor
 import { syncDocuments, computeImportDiff } from "./WarboundImportSynchronizer.mjs";
 import { TEMPLATE_ROOT } from "../../../src/constants/templates.mjs";
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 const SEVERITY_LABELS = { error: "Erreur", warning: "Avertissement" };
 
 const STATE_LABELS = {

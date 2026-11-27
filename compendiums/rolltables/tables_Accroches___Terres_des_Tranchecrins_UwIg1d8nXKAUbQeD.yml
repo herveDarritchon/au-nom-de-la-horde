@@ -4,7 +4,7 @@ formula: 1d20
 replacement: true
 displayRoll: true
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-terres-tranchecrins-hooks
@@ -514,7 +514,7 @@ results:
       exportSource: null
     _key: '!tables.results!UwIg1d8nXKAUbQeD.IXtzEviUNjo1qi3K'
 _id: UwIg1d8nXKAUbQeD
-img: modules/warbound-campaign-content/assets/images/icons/tables-aleatoires/tranchecrins/cof2-ta-intrigues-tranchecrins.webp
+img: modules/cof2-warbound-campaign-content/assets/images/icons/tables-aleatoires/tranchecrins/cof2-ta-intrigues-tranchecrins.webp
 description: ''
 sort: 200000
 ownership:

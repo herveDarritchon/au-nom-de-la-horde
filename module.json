@@ -1,5 +1,5 @@
 {
-  "id": "warbound-campaign-content",
+  "id": "cof2-warbound-campaign-content",
   "title": "Warbound Campaign Content, playing COF2 RPG within World of Warcraft.",
   "version": "1.1.0",
   "compatibility": {
@@ -153,6 +153,7 @@
   ],
   "esmodules": [
     "scripts/warbound.mjs",
+    "scripts/migration/migrateModuleId.mjs",
     "scripts/importers/cof2Debug.mjs",
     "scripts/importers/cof2ImportWizard.mjs",
     "scripts/importers/warbound-markdown/WarboundMarkdownImporterApp.mjs",

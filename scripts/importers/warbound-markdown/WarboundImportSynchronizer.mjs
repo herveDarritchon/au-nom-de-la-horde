@@ -4,7 +4,7 @@ import { buildJournalData, buildRollTableData, computeEntryHash } from "../../..
 import { buildImportDiff } from "../../../src/importers/warbound-markdown/synchronizer/WarboundImportSynchronizer.mjs";
 import { generateDocuments } from "./WarboundDocumentGenerator.mjs";
 
-const NAMESPACE = "warbound-campaign-content";
+const NAMESPACE = "cof2-warbound-campaign-content";
 const FLAG_KEY = "markdownImport";
 
 export function findExistingJournalByCollectionId(collectionId) {

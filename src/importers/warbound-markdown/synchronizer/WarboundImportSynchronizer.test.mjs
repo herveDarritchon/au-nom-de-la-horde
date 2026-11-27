@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { buildImportDiff } from "./WarboundImportSynchronizer.mjs";
 import { computeEntryHash } from "../generator/WarboundDocumentGenerator.mjs";
 
-const NAMESPACE = "warbound-campaign-content";
+const NAMESPACE = "cof2-warbound-campaign-content";
 const FLAG_KEY = "markdownImport";
 
 const MODEL = {

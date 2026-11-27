@@ -1,7 +1,7 @@
 name: Rumeurs — Terres des Tranchecrins
 folder: P4MlTjUWYXMDwUE8
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-terres-tranchecrins-rumors
@@ -183,7 +183,7 @@ pages:
         conversations deviennent spontanément plus discrètes.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: context
@@ -294,7 +294,7 @@ pages:
         expliqué.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: personne-ne-prend-le-tunnel
@@ -395,7 +395,7 @@ pages:
         l'importance de la présence Tranchecrin.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: feux-dans-le-cratere
@@ -490,7 +490,7 @@ pages:
         <p>Aucune évolution particulière.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: pierres-qui-sifflent
@@ -580,7 +580,7 @@ pages:
         <p>Aucune évolution particulière.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: piste-sans-retour
@@ -678,7 +678,7 @@ pages:
         récit.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: trois-passages
@@ -772,7 +772,7 @@ pages:
         hostile une portion toujours plus large du territoire.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: tranchecrins-descendent
@@ -866,7 +866,7 @@ pages:
         fixée dans Warbound.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: rien-dans-la-grotte
@@ -961,7 +961,7 @@ pages:
         <p>Aucune évolution particulière.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: marques-sur-les-rochers
@@ -1053,7 +1053,7 @@ pages:
         l'amènent ailleurs.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: quilboar-seul
@@ -1143,7 +1143,7 @@ pages:
         <p>Le passage reste un avantage pour ceux qui le connaissent.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: tunnel-deux-sorties
@@ -1236,7 +1236,7 @@ pages:
         récupéré, dispersé ou pillé par les prochains visiteurs.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: camp-abandonne
@@ -1329,7 +1329,7 @@ pages:
         <p>Aucune évolution particulière.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: eau-du-cratere
@@ -1419,7 +1419,7 @@ pages:
         plus inquiétante.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: echineurs-changent
@@ -1512,7 +1512,7 @@ pages:
         suffisamment grave pousse les chasseurs à changer leurs habitudes.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: route-des-chasseurs
@@ -1603,7 +1603,7 @@ pages:
         <p>Aucune évolution particulière.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: tambours-sous-la-roche
@@ -1701,7 +1701,7 @@ pages:
         Tranchecrins.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: charrette-disparue
@@ -1793,7 +1793,7 @@ pages:
         inquiétante des Échineurs.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: tranchecrins-evitent-piste
@@ -1884,7 +1884,7 @@ pages:
         <p>Aucune évolution particulière.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: pierres-en-equilibre
@@ -1974,7 +1974,7 @@ pages:
         <p>Aucune évolution particulière.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: bruit-attire-ennemis
@@ -2071,7 +2071,7 @@ pages:
         ordinaires.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-terres-tranchecrins-rumors
           entryId: territoire-bouge

@@ -65,7 +65,7 @@ async function importStatblockFromPrompt() {
   }
 }
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 
 Hooks.once("ready", () => {
   const module = game.modules.get(MODULE_ID);

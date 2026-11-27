@@ -18,7 +18,7 @@
  */
 
 /**
- * @param {string} ref Référence de chemin extraite d'un YAML (ex: "modules/warbound-campaign-content/img/x.webp")
+ * @param {string} ref Référence de chemin extraite d'un YAML (ex: "modules/cof2-warbound-campaign-content/img/x.webp")
  * @param {{modulePrefix:string, systemPrefix:string, excludedPatterns?:RegExp[]}} config
  * @returns {{type:string, verdict:"ok"|"warning"|"error", requiresFileCheck?:boolean, details?:string}}
  */

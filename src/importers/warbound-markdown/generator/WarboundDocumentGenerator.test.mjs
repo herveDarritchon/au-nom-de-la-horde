@@ -80,28 +80,28 @@ describe("buildJournalData", () => {
 
   test("flags JournalEntry contiennent schema et collectionId", () => {
     const { journalData } = buildJournalData(MODEL, null);
-    const flags = journalData.flags["warbound-campaign-content"].markdownImport;
+    const flags = journalData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal(flags.schema, 1);
     assert.equal(flags.collectionId, "durotar-tauren-rumors");
   });
 
   test("flags JournalEntry contiennent collectionType quand model.type est défini", () => {
     const { journalData } = buildJournalData(MODEL, null);
-    const flags = journalData.flags["warbound-campaign-content"].markdownImport;
+    const flags = journalData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal(flags.collectionType, "rumor");
   });
 
   test("flags JournalEntry avec type encounter contiennent collectionType 'encounter'", () => {
     const modelEncounter = { ...MODEL, type: "encounter" };
     const { journalData } = buildJournalData(modelEncounter, null);
-    const flags = journalData.flags["warbound-campaign-content"].markdownImport;
+    const flags = journalData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal(flags.collectionType, "encounter");
   });
 
   test("flags JournalEntry sans type n'ont pas de collectionType", () => {
     const modelNoType = { ...MODEL, type: undefined };
     const { journalData } = buildJournalData(modelNoType, null);
-    const flags = journalData.flags["warbound-campaign-content"].markdownImport;
+    const flags = journalData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal("collectionType" in flags, false);
   });
 
@@ -118,7 +118,7 @@ describe("buildJournalData", () => {
   test("première page = Contexte avec entryId 'context'", () => {
     const { pages } = buildJournalData(MODEL, null);
     assert.equal(pages[0].name, "Contexte");
-    assert.equal(pages[0].flags["warbound-campaign-content"].markdownImport.entryId, "context");
+    assert.equal(pages[0].flags["cof2-warbound-campaign-content"].markdownImport.entryId, "context");
   });
 
   test("nombre total de pages = entrées + 1 (Contexte)", () => {
@@ -136,7 +136,7 @@ describe("buildJournalData", () => {
   test("flags des pages d'entrée contiennent collectionId et entryId", () => {
     const { pages } = buildJournalData(MODEL, null);
     MODEL.entries.forEach((entry, i) => {
-      const flags = pages[i + 1].flags["warbound-campaign-content"].markdownImport;
+      const flags = pages[i + 1].flags["cof2-warbound-campaign-content"].markdownImport;
       assert.equal(flags.collectionId, MODEL.collectionId);
       assert.equal(flags.entryId, entry.id);
     });
@@ -145,7 +145,7 @@ describe("buildJournalData", () => {
   test("sourceHash est une chaîne hex de 8 caractères sur chaque page", () => {
     const { pages } = buildJournalData(MODEL, null);
     for (const page of pages) {
-      const { sourceHash } = page.flags["warbound-campaign-content"].markdownImport;
+      const { sourceHash } = page.flags["cof2-warbound-campaign-content"].markdownImport;
       assert.match(sourceHash, /^[0-9a-f]{8}$/, `sourceHash invalide sur la page "${page.name}"`);
     }
   });
@@ -192,7 +192,7 @@ describe("buildJournalData", () => {
   });
 });
 
-const NAMESPACE = "warbound-campaign-content";
+const NAMESPACE = "cof2-warbound-campaign-content";
 const FLAG_KEY = "markdownImport";
 
 function makePages(model) {
@@ -355,7 +355,7 @@ describe("buildRollTableData", () => {
   test("flags de la RollTable portent schema et collectionId (identité pour la synchro)", () => {
     const pages = makePages(MODEL);
     const { rollTableData } = buildRollTableData(MODEL, null, pages);
-    const flags = rollTableData.flags["warbound-campaign-content"].markdownImport;
+    const flags = rollTableData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal(flags.schema, 1);
     assert.equal(flags.collectionId, MODEL.collectionId);
   });
@@ -363,7 +363,7 @@ describe("buildRollTableData", () => {
   test("flags RollTable contiennent collectionType quand model.type est défini", () => {
     const pages = makePages(MODEL);
     const { rollTableData } = buildRollTableData(MODEL, null, pages);
-    const flags = rollTableData.flags["warbound-campaign-content"].markdownImport;
+    const flags = rollTableData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal(flags.collectionType, "rumor");
   });
 
@@ -371,7 +371,7 @@ describe("buildRollTableData", () => {
     const modelEncounter = { ...MODEL, type: "encounter" };
     const pages = makePages(MODEL);
     const { rollTableData } = buildRollTableData(modelEncounter, null, pages);
-    const flags = rollTableData.flags["warbound-campaign-content"].markdownImport;
+    const flags = rollTableData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal(flags.collectionType, "encounter");
   });
 
@@ -379,7 +379,7 @@ describe("buildRollTableData", () => {
     const modelNoType = { ...MODEL, type: undefined };
     const pages = makePages(MODEL);
     const { rollTableData } = buildRollTableData(modelNoType, null, pages);
-    const flags = rollTableData.flags["warbound-campaign-content"].markdownImport;
+    const flags = rollTableData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal("collectionType" in flags, false);
   });
 

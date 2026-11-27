@@ -20,11 +20,11 @@ import { createEncounterActor } from "./actorFactory.mjs";
 import { buildAttackItemData, buildCapacityItemData, buildCapacityVariantItemData } from "./itemFactory.mjs";
 import { addCapacityToActor, getMartialTrainingWeaponGroups } from "./cof2Adapter.mjs";
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 const DEBUG_LOGGING_SETTING = "cof2ImportDebugLogging";
 const PACK_ID = "cof2-base.cof-2-base-items";
 const CAPACITY_FOLDERS = ["Capacités des rencontres", "Capacité de base"];
-const WARBOUND_PACK_ID = "warbound-campaign-content.items";
+const WARBOUND_PACK_ID = "cof2-warbound-campaign-content.items";
 const WARBOUND_CAPACITY_ROOT_FOLDER = "Capacités";
 const IMPORT_SOURCE_TYPE = "pdf-text";
 
@@ -111,7 +111,7 @@ function collectWarboundCapacityFolderIds(pack) {
 /**
  * Charge les capacités de créatures du compendium officiel COF2 (dossiers « Capacités des rencontres » et
  * « Capacité de base » uniquement : ce sont les seuls que le bestiaire utilise, les capacités de voies de PJ n'ont
- * rien à faire sur un monstre) et du pack Warbound (`warbound-campaign-content.items`, sous-arbre « Capacités »,
+ * rien à faire sur un monstre) et du pack Warbound (`cof2-warbound-campaign-content.items`, sous-arbre « Capacités »,
  * priorité 1 — issue #32) avant de retomber sur la bibliothèque d'import du monde.
  * @returns {Promise<{cof2Pack:object, warboundPack:(object|null), libPack:object, resolve:ReturnType<typeof makeCapacityResolver>}|null>}
  *   null si le compendium officiel COF2 est absent

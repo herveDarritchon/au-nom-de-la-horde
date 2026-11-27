@@ -1,6 +1,6 @@
 import { computeEntryHash } from "../generator/WarboundDocumentGenerator.mjs";
 
-const NAMESPACE = "warbound-campaign-content";
+const NAMESPACE = "cof2-warbound-campaign-content";
 const FLAG_KEY = "markdownImport";
 
 function getEntryId(page) {

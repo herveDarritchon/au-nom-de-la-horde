@@ -1,6 +1,6 @@
 name: Pillard kolkar
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/kolkar/coa-kolkar-pillard-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/kolkar/coa-kolkar-pillard-illustration.webp
 system:
   abilities:
     for:
@@ -196,7 +196,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-pillard-token.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-pillard-token.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain
@@ -596,7 +596,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: 738facda
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/razzia.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/razzia.webp
     _id: tRxpY0mYt6Jpf2gH
     effects: []
     folder: null

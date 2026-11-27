@@ -1,7 +1,7 @@
 name: Rencontres — Terres des Tranchecrins
 folder: 3VPmgbVDF9VHIO2W
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: terres-tranchecrins-encounters
@@ -171,7 +171,7 @@ pages:
         remplissage.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: context
@@ -280,7 +280,7 @@ pages:
         retraite.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: barrage-epines
@@ -373,7 +373,7 @@ pages:
         du réseau de circulation local.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: guetteur-poussiere
@@ -459,7 +459,7 @@ pages:
         ou identifier un passage utilisable lors de prochaines excursions.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: passage-eboule
@@ -551,7 +551,7 @@ pages:
         Tranchecrin du territoire est durable.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: porteurs-cratere
@@ -650,7 +650,7 @@ pages:
         passage peut suffire à terminer la confrontation.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: poste-tunnel
@@ -737,7 +737,7 @@ pages:
         plus loin.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: bete-de-bat
@@ -825,7 +825,7 @@ pages:
         personnelle ultérieure.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: tranchecrin-blesse
@@ -911,7 +911,7 @@ pages:
         qu’une grande partie du territoire se surveille depuis les crêtes.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: traces-sur-cretes
@@ -997,7 +997,7 @@ pages:
         Échineurs sans imposer immédiatement une explication.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: piste-silencieuse
@@ -1083,7 +1083,7 @@ pages:
         territoire.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: marques-echineurs
@@ -1170,7 +1170,7 @@ pages:
         cesser de le considérer comme un simple espace de combat.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: fumee-cratere
@@ -1256,7 +1256,7 @@ pages:
         secteur.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: frontiere-renversee
@@ -1339,7 +1339,7 @@ pages:
         débouche.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: raccourci-erosion
@@ -1428,7 +1428,7 @@ pages:
         inexploré.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: retour-patrouille
@@ -1529,7 +1529,7 @@ pages:
         le combat.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: feu-taillis
@@ -1613,7 +1613,7 @@ pages:
         eux-mêmes.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: cache-abandonnee
@@ -1712,7 +1712,7 @@ pages:
         confrontation.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: convoi-perdu
@@ -1796,7 +1796,7 @@ pages:
         incursions.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: tunnel-secondaire
@@ -1883,7 +1883,7 @@ pages:
         exacte de ses occupants soit encore révélée.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: grotte-vide
@@ -1974,7 +1974,7 @@ pages:
         volontairement leur définition ouverte.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: terres-tranchecrins-encounters
           entryId: retour-grotte

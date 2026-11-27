@@ -18,7 +18,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const FIXTURE_PATH = join(__dirname, "__fixtures__/durotar-tauren-rumors.md");
 const FIXTURE_TEXT = readFileSync(FIXTURE_PATH, "utf-8");
 
-const NAMESPACE = "warbound-campaign-content";
+const NAMESPACE = "cof2-warbound-campaign-content";
 const FLAG_KEY = "markdownImport";
 
 function parseFixture(rawText = FIXTURE_TEXT) {
@@ -297,7 +297,7 @@ describe("§enc-1 — Import initial encounter", () => {
   });
 
   test("flags JournalEntry contiennent collectionType 'encounter'", () => {
-    const flags = journalData.flags["warbound-campaign-content"].markdownImport;
+    const flags = journalData.flags["cof2-warbound-campaign-content"].markdownImport;
     assert.equal(flags.collectionType, "encounter");
   });
 
@@ -395,7 +395,7 @@ describe("§enc-5 — Renommage encounter (titre changé, entryId stable)", () =
 
   test("UUID patrouille préservé dans modified", () => {
     const originalPage = existingPages.find(
-      (p) => p.flags?.["warbound-campaign-content"]?.markdownImport?.entryId === "patrouille-de-sable"
+      (p) => p.flags?.["cof2-warbound-campaign-content"]?.markdownImport?.entryId === "patrouille-de-sable"
     );
     assert.ok(originalPage, "page originale introuvable");
     const diffEntry = diff.modified.find((e) => e.existing?.uuid === originalPage.uuid);

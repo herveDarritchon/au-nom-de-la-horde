@@ -195,7 +195,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/kolkar/coa-kolkar-coupe-sangle-token.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain
@@ -271,7 +271,7 @@ prototypeToken:
   appendNumber: false
   prependAdjective: false
 _id: 862KrIVRsxk69VSN
-img: modules/warbound-campaign-content/assets/images/avatar/kolkar/coa-kolkar-coupe-sangle-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/kolkar/coa-kolkar-coupe-sangle-illustration.webp
 items:
   - name: Lame courbe
     type: attack
@@ -476,7 +476,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: 6b514ec3
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/sabotage.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/sabotage.webp
     _id: ktmP4EAnCM8EwzAT
     effects: []
     folder: null
@@ -527,7 +527,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: c830b096
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/decroche.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/decroche.webp
     _id: yeYwmDVtEEUrR5j3
     effects: []
     folder: null
@@ -579,7 +579,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: da98043a
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/cavalcade.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/cavalcade.webp
     _id: dwbqzDXAhdpNC4FH
     effects: []
     folder: null

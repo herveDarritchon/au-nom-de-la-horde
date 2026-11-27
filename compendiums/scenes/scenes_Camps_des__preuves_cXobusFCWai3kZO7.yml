@@ -4,7 +4,7 @@ _id: cXobusFCWai3kZO7
 active: false
 navigation: true
 navOrder: 0
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-IRStvjHjjR29mCiDnKjm9Q.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-IRStvjHjjR29mCiDnKjm9Q.webp
 width: 1672
 height: 941
 padding: 0.25
@@ -73,7 +73,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/battlemaps/vallee-des-epreuves/cof2-vallee-des-epreuves-illustration.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/battlemaps/vallee-des-epreuves/cof2-vallee-des-epreuves-illustration.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

@@ -14,7 +14,7 @@ import { dirname, join, resolve, relative, isAbsolute, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const MODULE_ID = 'warbound-campaign-content';
+const MODULE_ID = 'cof2-warbound-campaign-content';
 const AUDIO_ID = 'au-nom-de-la-horde-audio';
 const AUDIO_MANIFEST = 'https://github.com/herveDarritchon/au-nom-de-la-horde-audio/releases/latest/download/module.json';
 const AUDIO_PREFIX = `modules/${AUDIO_ID}/assets/musics/ambient/`;

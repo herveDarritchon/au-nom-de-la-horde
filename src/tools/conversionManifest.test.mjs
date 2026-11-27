@@ -124,10 +124,10 @@ test("isUpToDate reste vrai sans empreinte de source", () => {
 // mergeManifest
 
 test("mergeManifest crée un manifeste versionné", () => {
-  const manifest = mergeManifest(null, [], { module: "warbound-campaign-content" });
+  const manifest = mergeManifest(null, [], { module: "cof2-warbound-campaign-content" });
 
   assert.equal(manifest.version, MANIFEST_VERSION);
-  assert.equal(manifest.module, "warbound-campaign-content");
+  assert.equal(manifest.module, "cof2-warbound-campaign-content");
   assert.deepEqual(manifest.assets, {});
   assert.ok(manifest.generatedAt);
 });

@@ -1,7 +1,7 @@
 name: Accroches sombrelance — Durotar
 folder: WO1UdYnBW8r47e2K
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-sombrelance-hooks
@@ -179,7 +179,7 @@ pages:
         certains Sombrelance.</li></ul>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: context
@@ -318,7 +318,7 @@ pages:
         démontrer que la communauté s’est emballée sans disposer des faits.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: pecheur-revenu-deux-fois
@@ -441,7 +441,7 @@ pages:
         fermerait.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: ceux-qu-on-ne-doit-pas-tuer
@@ -563,7 +563,7 @@ pages:
         là-bas.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: tambour-des-iles
@@ -680,7 +680,7 @@ pages:
         ou transformer une famille de Sen’jin en alliée durable des PJ.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: dette-de-senjin
@@ -805,7 +805,7 @@ pages:
         menace collective.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: mauvais-prisonnier
@@ -925,7 +925,7 @@ pages:
         une source importante pour comprendre des changements plus larges.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: sanctuaire-vide
@@ -1043,7 +1043,7 @@ pages:
         d’alternative.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: jeunes-volontaires
@@ -1156,7 +1156,7 @@ pages:
         d’un ressentiment plus large.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: querelle-du-puits
@@ -1269,7 +1269,7 @@ pages:
         objet que personne ne surveillait jusque-là.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: traces-de-minshina
@@ -1385,7 +1385,7 @@ pages:
         avant d’être retrouvé.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: bateau-de-tiragarde
@@ -1502,7 +1502,7 @@ pages:
         avec ceux qui considéraient l’animal comme porteur d’un signe.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: chasse-interdite
@@ -1617,7 +1617,7 @@ pages:
         d’un membre de la communauté.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: celui-qui-veut-repartir
@@ -1733,7 +1733,7 @@ pages:
         difficiles.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: voix-des-iles
@@ -1848,7 +1848,7 @@ pages:
         ou devenir la base d’un futur contact avec une autre tribu troll.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: sang-de-strangleronce
@@ -1965,7 +1965,7 @@ pages:
         qu’un phénomène réel existe sans encore savoir pourquoi.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: loa-qui-ne-repond-plus
@@ -2079,7 +2079,7 @@ pages:
         définitivement l’idée.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: ile-pour-les-vivants
@@ -2192,7 +2192,7 @@ pages:
         qu’aucun crime n’a réellement été commis.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: masque-sans-famille
@@ -2301,7 +2301,7 @@ pages:
         leurs propres activités indépendamment des PJ.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: recherche-de-gadrin
@@ -2409,7 +2409,7 @@ pages:
         observateurs qui n’avaient encore reçu aucun ordre offensif.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: kolkar-dans-la-poussiere
@@ -2532,7 +2532,7 @@ pages:
         beaucoup plus tard.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sombrelance-hooks
           entryId: esprits-du-nord

@@ -2,7 +2,7 @@ folder: y8mCXMJthdXk0YJi
 name: Gornek
 type: encounter
 _id: YGIzzRDMDybAsRl0
-img: modules/warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-gornek.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-gornek.webp
 system:
   currentEffects: []
   abilities:
@@ -188,7 +188,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-gornek.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-gornek.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

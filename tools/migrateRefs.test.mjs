@@ -6,7 +6,7 @@ import os from "node:os";
 
 import { run, parseArgs } from "./migrateRefs.mjs";
 
-const PREFIX = "modules/warbound-campaign-content/";
+const PREFIX = "modules/cof2-warbound-campaign-content/";
 const ROOT = "/repo";
 
 async function withTmpDir(fn) {

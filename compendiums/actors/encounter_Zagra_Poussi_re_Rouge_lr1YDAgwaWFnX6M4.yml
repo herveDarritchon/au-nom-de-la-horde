@@ -1,7 +1,7 @@
 _id: lr1YDAgwaWFnX6M4
 name: Zagra Poussière-Rouge
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-zagra-poussière-rouge-avatar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-zagra-poussière-rouge-avatar.webp
 folder: 8HySD8Xg3Mi8JG8z
 flags:
   world:
@@ -218,7 +218,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/zagra-poussière-rouge.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/zagra-poussière-rouge.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

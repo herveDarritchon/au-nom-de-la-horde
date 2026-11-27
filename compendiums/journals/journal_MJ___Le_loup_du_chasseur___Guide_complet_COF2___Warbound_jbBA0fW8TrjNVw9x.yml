@@ -7,7 +7,7 @@ flags:
     type: ''
   core:
     sheetClass: ''
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     journalGuide: loup-compagnon
     audience: mj
     edition: '2026-11-07'
@@ -60,7 +60,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: g7kaSgUdgFEUbkPK
@@ -138,7 +138,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: L4LcAv9E093GiAF6
@@ -206,7 +206,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: CC23CgftTEhe89XY
@@ -271,7 +271,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: qEssNhgNtN4gfD6Y
@@ -340,7 +340,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: caYW7BY38EnAE0oe
@@ -410,7 +410,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: iQadfunn5IREGXiJ
@@ -477,7 +477,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: OkcCbWfU5X8UJq9S
@@ -558,7 +558,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: qhWqRyHOLJudo2y8
@@ -630,7 +630,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: sW07H9OO8oGxC7Na
@@ -701,7 +701,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: vz16eKLDf0IJYVRo
@@ -772,7 +772,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: pRU0vX6tWe0jtTqD
@@ -854,7 +854,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: 9RkBgf4ZdltKsBJa
@@ -925,7 +925,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: lH43zFj5sY3AnwMl
@@ -1002,7 +1002,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: qq6LwB7up74OBqZX
@@ -1082,7 +1082,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: Xfmm09bSSLNYBFcf
@@ -1148,7 +1148,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: gHgxBvE5UInScHi0
@@ -1230,7 +1230,7 @@ pages:
     ownership:
       default: 0
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         rank: null
         access: mj
     _id: KswlbD8RkMim4jnu

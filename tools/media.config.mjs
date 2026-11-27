@@ -5,7 +5,7 @@
  * Toutes les valeurs sont statiques : aucune dépendance runtime.
  */
 
-export const MODULE_ID = "warbound-campaign-content";
+export const MODULE_ID = "cof2-warbound-campaign-content";
 export const MODULE_PREFIX = `modules/${MODULE_ID}/`;
 
 export const ASSETS_DIR = "assets";

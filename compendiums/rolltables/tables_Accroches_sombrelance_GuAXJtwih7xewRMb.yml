@@ -4,7 +4,7 @@ formula: 1d20
 replacement: true
 displayRoll: true
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-sombrelance-hooks
@@ -512,7 +512,7 @@ results:
       exportSource: null
     _key: '!tables.results!GuAXJtwih7xewRMb.bLzBqyqPWshbkWUE'
 _id: GuAXJtwih7xewRMb
-img: modules/warbound-campaign-content/assets/images/icons/tables-aleatoires/cof2-ta-intrigues-trolls-durotar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/icons/tables-aleatoires/cof2-ta-intrigues-trolls-durotar.webp
 description: ''
 sort: 100000
 ownership:

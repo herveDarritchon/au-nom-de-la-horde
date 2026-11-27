@@ -4,7 +4,7 @@ _id: y5zSPdhyjfNXsETp
 active: false
 navigation: false
 navOrder: 0
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-W8Cd-9GSDRA4OEhdYj79Dw.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-W8Cd-9GSDRA4OEhdYj79Dw.webp
 width: 1024
 height: 1536
 padding: 0.25
@@ -73,7 +73,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/maps/durotar/cof2-map-durotar-sud-mj.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/maps/durotar/cof2-map-durotar-sud-mj.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

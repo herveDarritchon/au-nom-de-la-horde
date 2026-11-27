@@ -1,7 +1,7 @@
 _id: QV8X4DNfvwFy4pkh
 name: Dorga Tire-Rêne
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-dorga-tire-rene-avatar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-dorga-tire-rene-avatar.webp
 folder: 8HySD8Xg3Mi8JG8z
 flags:
   world:
@@ -220,7 +220,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/dorga-tire-rene.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/dorga-tire-rene.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

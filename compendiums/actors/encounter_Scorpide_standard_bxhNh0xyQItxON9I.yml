@@ -192,7 +192,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/vallee-des-epreuves/cof2-scorpide-standard-illustration.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/vallee-des-epreuves/cof2-scorpide-standard-illustration.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain
@@ -265,7 +265,7 @@ prototypeToken:
   appendNumber: false
   prependAdjective: false
 _id: bxhNh0xyQItxON9I
-img: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/vallee-des-epreuves/cof2-scorpide-standard-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/vallee-des-epreuves/cof2-scorpide-standard-illustration.webp
 items:
   - name: Pinces
     type: attack

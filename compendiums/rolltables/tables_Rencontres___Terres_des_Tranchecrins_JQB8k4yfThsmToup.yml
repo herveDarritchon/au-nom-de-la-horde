@@ -4,7 +4,7 @@ formula: 1d20
 replacement: true
 displayRoll: true
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: terres-tranchecrins-encounters
@@ -521,7 +521,7 @@ results:
       exportSource: null
     _key: '!tables.results!JQB8k4yfThsmToup.cJ2l4HG2OKtkst2d'
 _id: JQB8k4yfThsmToup
-img: modules/warbound-campaign-content/assets/images/icons/tables-aleatoires/tranchecrins/cof2-ta-rencontres-tranchecrins.webp
+img: modules/cof2-warbound-campaign-content/assets/images/icons/tables-aleatoires/tranchecrins/cof2-ta-rencontres-tranchecrins.webp
 description: ''
 sort: 200000
 ownership:

@@ -1,6 +1,6 @@
 # Au Nom de la Horde — Warbound pour Foundry VTT
 
-Documentation du module Foundry `warbound-campaign-content` : publication des compendiums, gestion de la bibliothèque musicale externe, outils MJ (météo) et importateurs COF2/Warbound. Les sources des compendiums sont dans `compendiums/` ; les packs dans `packs/` sont générés.
+Documentation du module Foundry `cof2-warbound-campaign-content` : publication des compendiums, gestion de la bibliothèque musicale externe, outils MJ (météo) et importateurs COF2/Warbound. Les sources des compendiums sont dans `compendiums/` ; les packs dans `packs/` sont générés.
 
 ## Sommaire
 
@@ -54,7 +54,7 @@ Cette section documente la distribution des musiques utilisées par **Au Nom de 
 | Élément | Valeur |
 |---|---|
 | Dépôt principal | `warbound-campaign-content` |
-| ID Foundry principal | `warbound-campaign-content` |
+| ID Foundry principal | `cof2-warbound-campaign-content` (ancien ID : `warbound-campaign-content`, migré automatiquement) |
 | Dépôt audio | [`herveDarritchon/au-nom-de-la-horde-audio`](https://github.com/herveDarritchon/au-nom-de-la-horde-audio) |
 | ID Foundry audio | `au-nom-de-la-horde-audio` |
 | Bibliothèque musicale | `assets/musics/ambient/` (`durotar/` et `official/`) |
@@ -372,7 +372,7 @@ Le générateur propose au MJ une météo pour la zone **Durotar**. Il ne suit p
 La configuration de zone n'a pas encore d'interface. Avant la première utilisation, connectez-vous comme MJ, ouvrez la console du navigateur (`F12`) et exécutez une fois :
 
 ```javascript
-await game.modules.get("warbound-campaign-content").api.weather.setZoneConfig("durotar", {
+await game.modules.get("cof2-warbound-campaign-content").api.weather.setZoneConfig("durotar", {
   id: "durotar",
   name: "Durotar",
   biome: "arid",
@@ -398,7 +398,7 @@ La météo est sauvegardée dans les paramètres du monde Foundry et reste dispo
 Il n'y a pas de macro précréée, mais l'API du module permet d'en créer une facilement : créez une macro de type **Script** et utilisez ce contenu :
 
 ```javascript
-game.modules.get("warbound-campaign-content").api.weather.openWeatherDialog();
+game.modules.get("cof2-warbound-campaign-content").api.weather.openWeatherDialog();
 ```
 
 La macro ouvre la fenêtre météo ; utilisez ensuite **Jour suivant** pour générer la météo du jour.
@@ -439,7 +439,7 @@ Les avances d'heure (sans changement de jour) et les reculs de date ne déclench
 
 1. Ouvrir la console navigateur (F12) au `ready` et vérifier la présence du message :
    ```
-   warbound-campaign-content | Intégration Simple Calendar activée
+   cof2-warbound-campaign-content | Intégration Simple Calendar activée
    ```
 2. Avancer d'un jour dans Simple Calendar → la météo doit se mettre à jour dans le dialogue météo.
 3. Si **Publication automatique** est activée, un message météo doit apparaître dans le chat.
@@ -449,7 +449,7 @@ Si le message de confirmation est absent, vérifier :
 ```javascript
 // Dans la console Foundry
 game.modules.get('foundryvtt-simple-calendar-reborn')?.active  // doit retourner true
-game.settings.get('warbound-campaign-content', 'simpleCalendarIntegration')  // doit retourner true
+game.settings.get('cof2-warbound-campaign-content', 'simpleCalendarIntegration')  // doit retourner true
 ```
 
 ---
@@ -463,8 +463,8 @@ Le module intègre un wizard d'import pour créer rapidement un acteur **Rencont
 Deux points d'entrée :
 
 - **Onglet Acteurs** — un bouton **« Importer une rencontre COF2 »** est ajouté automatiquement dans l'en-tête du répertoire d'acteurs (réservé aux GMs).
-- **Paramètres du module** — `Configuration` → module `warbound-campaign-content` → **« Ouvrir l'importateur »**.
-- **Console Foundry** — `game.modules.get("warbound-campaign-content").api.cof2.openCof2ImportWizard()`.
+- **Paramètres du module** — `Configuration` → module `cof2-warbound-campaign-content` → **« Ouvrir l'importateur »**.
+- **Console Foundry** — `game.modules.get("cof2-warbound-campaign-content").api.cof2.openCof2ImportWizard()`.
 
 ### Les 4 étapes
 
@@ -553,8 +553,8 @@ Contenu détaillé — page créée mais absente de la RollTable (Actif = non).
 Trois points d'entrée :
 
 - **Onglet Journaux** — bouton **« Importer un document Warbound »** ajouté automatiquement dans l'en-tête (GM uniquement).
-- **Paramètres du module** — `Paramètres de partie` → `Paramètres des modules` → `warbound-campaign-content` → **« Ouvrir l'importateur »**.
-- **Console Foundry** — `game.modules.get("warbound-campaign-content").api.warbound.openWarboundMarkdownImporter()`.
+- **Paramètres du module** — `Paramètres de partie` → `Paramètres des modules` → `cof2-warbound-campaign-content` → **« Ouvrir l'importateur »**.
+- **Console Foundry** — `game.modules.get("cof2-warbound-campaign-content").api.warbound.openWarboundMarkdownImporter()`.
 
 ### Étapes dans l'interface
 
@@ -572,7 +572,7 @@ Trois points d'entrée :
 - Console Foundry → vérifier les flags :
   ```javascript
   game.journal.getName("Rumeurs taurènes — Durotar")
-    .flags["warbound-campaign-content"].markdownImport
+    .flags["cof2-warbound-campaign-content"].markdownImport
   // { schema: 1, collectionId: "durotar-tauren-rumors" }
   ```
 

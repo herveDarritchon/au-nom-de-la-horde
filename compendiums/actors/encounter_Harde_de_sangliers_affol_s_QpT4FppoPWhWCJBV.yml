@@ -207,7 +207,7 @@ prototypeToken:
   height: 1
   depth: 3
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/cof2-harde-de-sangliers-sauvages-token.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/cof2-harde-de-sangliers-sauvages-token.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain
@@ -280,7 +280,7 @@ prototypeToken:
   appendNumber: false
   prependAdjective: false
 _id: QpT4FppoPWhWCJBV
-img: modules/warbound-campaign-content/assets/images/avatar/durotar/cof2-harde-de-sangliers-sauvages-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/cof2-harde-de-sangliers-sauvages-illustration.webp
 items:
   - name: Défenses
     type: attack
@@ -398,7 +398,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: 01782dfc
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/en-paquet.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/en-paquet.webp
     _id: SXLpvgNj9UhKu0yP
     effects: []
     folder: null
@@ -451,7 +451,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: 83e19996
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/ruee-irresistible.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/ruee-irresistible.webp
     _id: uN3cmSpxcDz0iXhQ
     effects: []
     folder: null
@@ -504,7 +504,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: 426f9a55
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/sous-les-sabots.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/sous-les-sabots.webp
     _id: QdiecYbQWA8A2H7X
     effects: []
     folder: null
@@ -557,7 +557,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: ba9f5b38
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/masse-affolee.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/masse-affolee.webp
     _id: ObU3F843qoVLVXgC
     effects: []
     folder: null
@@ -610,7 +610,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: 41f3b8fa
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/panique-chamanique.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/panique-chamanique.webp
     _id: gdzYXwoPgVlzu42K
     effects: []
     folder: null
@@ -662,7 +662,7 @@ items:
         parserVersion: 1.0.0
         sourceHash: 410a6050
         reviewStatus: generated
-    img: modules/warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/instinct-de-survie.webp
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/capacites/rencontres/sanglier/instinct-de-survie.webp
     _id: cP3qPLv5PQl0MGuW
     effects: []
     folder: null

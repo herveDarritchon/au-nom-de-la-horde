@@ -1,7 +1,7 @@
 name: Accueil
 _id: EVPo5lPHmS0zLKBZ
 navigation: false
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-rgcTF3iccPcNDZZ1ppUu1A.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-rgcTF3iccPcNDZZ1ppUu1A.webp
 width: 4000
 height: 3000
 padding: 0.25
@@ -406,7 +406,7 @@ levels:
       top: 20
     background:
       color: '#040000'
-      src: modules/warbound-campaign-content/assets/landing-page/coa-lp-background.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-background.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:
@@ -505,7 +505,7 @@ sounds: []
 regions: []
 tiles:
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/coa-lp-campaign-log.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-campaign-log.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -553,7 +553,7 @@ tiles:
           adjust: null
           text: null
           image:
-            src: modules/warbound-campaign-content/assets/landing-page/coa-lp-campaign-log-open.webp
+            src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-campaign-log-open.webp
             invert: false
       tokenmagic:
         filters:
@@ -584,7 +584,7 @@ tiles:
             type: 2
             label: S_LINK
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/landing-page/coa-lp-campaign-log.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-campaign-log.webp
       levels:
         blockSightMovement: false
       tile-scroll:
@@ -632,7 +632,7 @@ tiles:
     name: ''
     _key: '!scenes.tiles!EVPo5lPHmS0zLKBZ.4yWKnM2CHhHtQHQg'
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/coa-lp-pc-stuff.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-pc-stuff.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -751,7 +751,7 @@ tiles:
     name: ''
     _key: '!scenes.tiles!EVPo5lPHmS0zLKBZ.vObmFJ032OHlFAyy'
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/coa-lp-rule-book.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-rule-book.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -799,7 +799,7 @@ tiles:
           adjust: null
           text: null
           image:
-            src: modules/warbound-campaign-content/assets/landing-page/coa-lp-rule-book-open.webp
+            src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-rule-book-open.webp
             invert: false
       tokenmagic:
         filters:
@@ -830,7 +830,7 @@ tiles:
             type: 2
             label: S_LINK
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/landing-page/coa-lp-rule-book.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-rule-book.webp
       levels:
         blockSightMovement: false
       tile-scroll:
@@ -878,7 +878,7 @@ tiles:
     name: ''
     _key: '!scenes.tiles!EVPo5lPHmS0zLKBZ.bAyr8HhMqpda6bTR'
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/coa-lp-documents.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-documents.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -995,7 +995,7 @@ tiles:
         actions: []
         files: []
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/landing-page/coa-lp-documents.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-documents.webp
     _id: KxiL18MfCxiBLxBt
     rotation: 0
     hidden: false
@@ -1003,7 +1003,7 @@ tiles:
     name: ''
     _key: '!scenes.tiles!EVPo5lPHmS0zLKBZ.KxiL18MfCxiBLxBt'
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/coa-lp-boite.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/coa-lp-boite.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -1122,7 +1122,7 @@ tiles:
     name: ''
     _key: '!scenes.tiles!EVPo5lPHmS0zLKBZ.EfS2aI5Oz8vUd9bs'
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/maps/coa-lp-map-durotar.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/maps/coa-lp-map-durotar.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -1199,7 +1199,7 @@ tiles:
     name: ''
     _key: '!scenes.tiles!EVPo5lPHmS0zLKBZ.EOVF2nmAcCoeydxX'
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/pins/horde/capitale-pin.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/pins/horde/capitale-pin.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -1323,7 +1323,7 @@ tiles:
     name: ''
     _key: '!scenes.tiles!EVPo5lPHmS0zLKBZ.JWesg6G3K5h8gQ37'
   - texture:
-      src: modules/warbound-campaign-content/assets/landing-page/pins/horde/village-pin.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/pins/horde/village-pin.webp
       anchorX: 0.5
       anchorY: 0.5
       scaleX: 1
@@ -1491,7 +1491,7 @@ tiles:
         actions: []
         files: []
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/landing-page/cof2-parchemin-10-commandements-ferme-lp.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/landing-page/cof2-parchemin-10-commandements-ferme-lp.webp
       baileywiki-landing-page:
         hoverSound: preset:fantasy_bookflip1
         button: true
@@ -1507,7 +1507,7 @@ tiles:
           adjust: null
           text: null
           image:
-            src: modules/warbound-campaign-content/assets/landing-page/cof2-parchemin-10-commandements-ouvert.webp
+            src: modules/cof2-warbound-campaign-content/assets/landing-page/cof2-parchemin-10-commandements-ouvert.webp
             invert: false
         click:
           action: journal
@@ -1545,7 +1545,7 @@ tiles:
     elevation: 0
     sort: 116
     texture:
-      src: modules/warbound-campaign-content/assets/landing-page/cof2-parchemin-10-commandements-ferme-lp.webp
+      src: modules/cof2-warbound-campaign-content/assets/landing-page/cof2-parchemin-10-commandements-ferme-lp.webp
       scaleX: 1
       scaleY: 1
       anchorX: 0.5

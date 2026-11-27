@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { classifyPath } from "./assetPolicy.mjs";
 
 const config = {
-  modulePrefix: "modules/warbound-campaign-content/",
+  modulePrefix: "modules/cof2-warbound-campaign-content/",
   systemPrefix: "systems/co2/",
   excludedPatterns: [/^worlds\/[^/]+\/vaults-cache\//]
 };
@@ -22,7 +22,7 @@ test("classifyPath exclut une référence worlds/ matchant un pattern d'exclusio
 });
 
 test("classifyPath accepte une référence vers le module propre et délègue la vérification de fichier", () => {
-  const result = classifyPath("modules/warbound-campaign-content/assets/img.webp", config);
+  const result = classifyPath("modules/cof2-warbound-campaign-content/assets/img.webp", config);
   assert.equal(result.type, "MODULE");
   assert.equal(result.verdict, "ok");
   assert.equal(result.requiresFileCheck, true);

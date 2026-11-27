@@ -177,7 +177,7 @@ function mergeManifest(previous, entries, meta = {}) {
 
   return {
     version: MANIFEST_VERSION,
-    module: meta.module ?? previous?.module ?? "warbound-campaign-content",
+    module: meta.module ?? previous?.module ?? "cof2-warbound-campaign-content",
     generatedAt: meta.generatedAt ?? new Date().toISOString(),
     assets
   };

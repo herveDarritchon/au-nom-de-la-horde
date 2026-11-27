@@ -1,7 +1,7 @@
 folder: h8KtK9ZcdlVqcdfk
 name: Orgnil
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/durotar/tranchecolline/cof2-tranchecolline-orgnil-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/tranchecolline/cof2-tranchecolline-orgnil-illustration.webp
 system:
   currentEffects: []
   abilities:
@@ -187,7 +187,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/tranchecolline/cof2-tranchecolline-orgnil-token.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/tranchecolline/cof2-tranchecolline-orgnil-token.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

@@ -4,7 +4,7 @@ _id: OR2WdVn8wPvE7Hbc
 active: false
 navigation: true
 navOrder: 0
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-TpyFOV4ypPtZfubtfeoV1g.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-TpyFOV4ypPtZfubtfeoV1g.webp
 width: 1672
 height: 941
 padding: 0.25
@@ -71,7 +71,7 @@ tokens:
     width: 1
     height: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-borka-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-borka-token.webp
       scaleX: 1
       scaleY: 1
       fit: contain
@@ -160,7 +160,7 @@ tokens:
     width: 1
     height: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-brazzik-main-froide-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-brazzik-main-froide-token.webp
       scaleX: 1
       scaleY: 1
       fit: contain
@@ -249,7 +249,7 @@ tokens:
     width: 1
     height: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-krosh-pese-charge-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-krosh-pese-charge-token.webp
       scaleX: 1
       scaleY: 1
       fit: contain
@@ -338,7 +338,7 @@ tokens:
     width: 1
     height: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-moj-ka-main-de-graisse-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-moj-ka-main-de-graisse-token.webp
       scaleX: 1
       scaleY: 1
       fit: contain
@@ -427,7 +427,7 @@ tokens:
     width: 1
     height: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-ragrah-brise-pic-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-ragrah-brise-pic-token.webp
       scaleX: 1
       scaleY: 1
       fit: contain
@@ -516,7 +516,7 @@ tokens:
     width: 1
     height: 1
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-rukha-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-rukha-token.webp
       scaleX: 1
       scaleY: 1
       fit: contain
@@ -607,7 +607,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/illustrations/coa-mine-de-roche-seche.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/illustrations/coa-mine-de-roche-seche.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

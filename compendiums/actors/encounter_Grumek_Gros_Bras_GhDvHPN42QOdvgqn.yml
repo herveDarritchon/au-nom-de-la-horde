@@ -1,7 +1,7 @@
 _id: GhDvHPN42QOdvgqn
 name: Grumek Gros-Bras
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-grumek-gros-bras-avatar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-grumek-gros-bras-avatar.webp
 folder: 8HySD8Xg3Mi8JG8z
 flags:
   world:
@@ -217,7 +217,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/grumek-gros-bras.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/grumek-gros-bras.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

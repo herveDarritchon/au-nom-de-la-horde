@@ -4,7 +4,7 @@ _id: 3XvYHrbK8O5vroOi
 active: true
 navigation: true
 navOrder: 0
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-FLKqhqoIwFeQ_gL_Yt9WjA.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-FLKqhqoIwFeQ_gL_Yt9WjA.webp
 width: 1672
 height: 941
 padding: 0.25
@@ -73,7 +73,7 @@ tokens:
     height: 3
     depth: 3
     texture:
-      src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/cof2-harde-de-sangliers-sauvages-token.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/cof2-harde-de-sangliers-sauvages-token.webp
       anchorX: 0.5
       anchorY: 0.5
       fit: contain
@@ -164,7 +164,7 @@ levels:
       bottom: 0
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/battlemaps/durotar/cof2-goulet-de%CC%81sertique-et-bassin-turquoise.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/battlemaps/durotar/cof2-goulet-de%CC%81sertique-et-bassin-turquoise.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:
@@ -197,7 +197,7 @@ tiles:
       scaleY: 1
       anchorX: 0.5
       anchorY: 0.5
-      src: modules/warbound-campaign-content/assets/elements/horde/kodo/coa-asset-kodo.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/kodo/coa-asset-kodo.webp
       tint: '#ffffff'
       fit: fill
       alphaThreshold: 0.75
@@ -278,7 +278,7 @@ tiles:
       scaleY: 1
       anchorX: 0.5
       anchorY: 0.5
-      src: modules/warbound-campaign-content/assets/elements/horde/cariole/coa-asset-cariole-remplie.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/cariole/coa-asset-cariole-remplie.webp
       tint: '#ffffff'
       fit: fill
       alphaThreshold: 0.75
@@ -358,7 +358,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -397,7 +397,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -425,7 +425,7 @@ tiles:
       volume: 0
     flags:
       multiface-tiles:
-        originalImage: modules/warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
+        originalImage: modules/cof2-warbound-campaign-content/assets/elements/horde/sacs/coa-asset-sac-ouvert-pomme.webp
       multi-token-edit:
         links:
           - id: 1huVDsZJ25FYqM8W
@@ -439,7 +439,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/elements/horde/kodo/coa-asset-kodo-lourd.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/kodo/coa-asset-kodo-lourd.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -478,7 +478,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/elements/horde/cariole/coa-asset-cariole-vide.webp
+      src: modules/cof2-warbound-campaign-content/assets/elements/horde/cariole/coa-asset-cariole-vide.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75
@@ -517,7 +517,7 @@ tiles:
       scaleY: 1
       anchorX: 0
       anchorY: 0
-      src: modules/warbound-campaign-content/assets/images/tiles/durotar/06-Element_Convoi/02_mache_roc_caisses_et_cargaison/coa_asset_foreuse_bachee_sanglee.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/tiles/durotar/06-Element_Convoi/02_mache_roc_caisses_et_cargaison/coa_asset_foreuse_bachee_sanglee.webp
       fit: fill
       tint: '#ffffff'
       alphaThreshold: 0.75

@@ -1,7 +1,7 @@
 _id: VHdL81KkOw9yfG1r
 name: Jarkh Dent-Cassée
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-jarkh-dent-cassee-avatar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/convoi/coa-jarkh-dent-cassee-avatar.webp
 folder: 8HySD8Xg3Mi8JG8z
 flags:
   world:
@@ -217,7 +217,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/jarkh-dent-cassee.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/orcs/convoi/jarkh-dent-cassee.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

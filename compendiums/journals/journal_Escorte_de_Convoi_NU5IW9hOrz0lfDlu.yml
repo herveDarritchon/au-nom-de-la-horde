@@ -72,7 +72,7 @@ flags:
     contentPages:
       info: Muq0UwD1hkT0sv3F
       notes: XQq56G7Or4SJYuvq
-    image: modules/warbound-campaign-content/assets/images/illustrations/coa-convoie-pour-tranchecolline.webp
+    image: modules/cof2-warbound-campaign-content/assets/images/illustrations/coa-convoie-pour-tranchecolline.webp
     sheet-widgets: []
     widgets-position:
       info: true
@@ -138,7 +138,7 @@ pages:
       format: 1
       content: >-
         <figure><img
-        src="modules/warbound-campaign-content/assets/images/illustrations/aides-de-jeu/coa-lettre-takrin-convoi.webp"
+        src="modules/cof2-warbound-campaign-content/assets/images/illustrations/aides-de-jeu/coa-lettre-takrin-convoi.webp"
         width="500"><figcaption>Lettre de Mission</figcaption></figure>
     ownership:
       default: 0

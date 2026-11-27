@@ -14,7 +14,7 @@
 
 import { buildTradeLogEntry, appendTradeLog } from '../../../src/integrations/item-piles/trade.mjs'
 
-const MODULE_ID = 'warbound-campaign-content'
+const MODULE_ID = 'cof2-warbound-campaign-content'
 const WARBOUND_FLAG_SCOPE = 'warbound'
 const TRADE_HISTORY_FLAG = 'tradeHistory'
 

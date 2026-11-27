@@ -1,7 +1,7 @@
 name: Rencontres — Durotar Sud
 folder: 3VPmgbVDF9VHIO2W
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     markdownImport:
       schema: 1
       collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
@@ -82,7 +82,7 @@ pages:
         rythme.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: context
@@ -171,7 +171,7 @@ pages:
         n’être qu’un accident.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: roue-fendue-sur-la-route
@@ -261,7 +261,7 @@ pages:
         découverte d’une piste secondaire entre la route et la Vallée.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: recrues-au-mauvais-croisement
@@ -325,7 +325,7 @@ pages:
         les <strong>Sombrelance</strong>.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: chasseurs-rentrent-sans-proie
@@ -431,7 +431,7 @@ pages:
         immédiat.</span></p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: eclaireur-kolkar-isole
@@ -520,7 +520,7 @@ pages:
         composants si les pertes sont importantes.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: jarre-de-solvant-fendue
@@ -610,7 +610,7 @@ pages:
         quotidienne crédible.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: repas-sous-lauvent
@@ -695,7 +695,7 @@ pages:
         Vallée.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: scorpide-dans-le-chargement
@@ -787,7 +787,7 @@ pages:
         qu’une voie de fuite s’ouvre.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: tigre-blesse-dans-la-ravine
@@ -875,7 +875,7 @@ pages:
         aussi des tensions.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: pommes-de-cactus-disputees
@@ -958,7 +958,7 @@ pages:
         ou réputation de personnes fiables auprès de Tranchecolline.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: garde-terrasse-par-la-chaleur
@@ -1042,7 +1042,7 @@ pages:
         ou un choix futur facilité si les PJ comprennent leurs méthodes.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: traces-qui-se-separent
@@ -1135,7 +1135,7 @@ pages:
         contact.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: familier-gangrene-egare
@@ -1222,7 +1222,7 @@ pages:
         petite relation avec les travailleurs de la route.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: peon-endormi-au-mauvais-endroit
@@ -1310,7 +1310,7 @@ pages:
         proches.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: feu-dans-les-broussailles
@@ -1395,7 +1395,7 @@ pages:
         ou ressource à partager avec une faction ou une communauté.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: vieux-sentier-des-recrues
@@ -1481,7 +1481,7 @@ pages:
         familiers des traditions de chasse de la Horde.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: chasseur-et-bete-indecise
@@ -1570,7 +1570,7 @@ pages:
         récurrent entre Tranchecolline et Sen’jin.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: chariot-de-peaux-requisitionne
@@ -1658,7 +1658,7 @@ pages:
         ou exemple concret d’information imparfaite dans le sandbox.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: deux-versions-du-meme-raid
@@ -1744,7 +1744,7 @@ pages:
         circulent dans le sud.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: messager-qui-refuse-escorte
@@ -1844,7 +1844,7 @@ pages:
         leurs alliés plutôt qu’un combat prolongé.</p>
       format: 1
     flags:
-      warbound-campaign-content:
+      cof2-warbound-campaign-content:
         markdownImport:
           collectionId: durotar-sud-tranchecolline-senjin-vallee-epreuves-encounters
           entryId: tambours-dans-la-poussiere

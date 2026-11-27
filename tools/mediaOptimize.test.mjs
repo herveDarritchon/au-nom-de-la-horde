@@ -19,7 +19,7 @@ import {
   parseArgs
 } from "./mediaOptimize.mjs";
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 const PREFIX = `modules/${MODULE_ID}/`;
 
 test("parseArgs — dry-run par défaut", () => {

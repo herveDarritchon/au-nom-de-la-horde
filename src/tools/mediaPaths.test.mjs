@@ -13,7 +13,7 @@ import {
   withQualityOverride
 } from "./mediaPaths.mjs";
 
-const MODULE_ID = "warbound-campaign-content";
+const MODULE_ID = "cof2-warbound-campaign-content";
 const PREFIX = `modules/${MODULE_ID}/`;
 const ROOT = "/repo";
 const CONTEXT = {

@@ -1,7 +1,7 @@
 folder: y8mCXMJthdXk0YJi
 name: Calgar
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-calgar.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-calgar.webp
 system:
   currentEffects: []
   abilities:
@@ -187,7 +187,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-calgar.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/vallee-des-epreuves/cof2-calgar.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain

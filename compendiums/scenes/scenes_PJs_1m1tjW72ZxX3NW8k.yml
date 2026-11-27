@@ -3,7 +3,7 @@ name: PJs
 active: false
 navigation: false
 navOrder: 0
-thumb: modules/warbound-campaign-content/assets/scenes/thumb-S6vMVMm2g8uJ4jAnvtD6-A.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-S6vMVMm2g8uJ4jAnvtD6-A.webp
 width: 1024
 height: 1536
 padding: 0.25
@@ -72,7 +72,7 @@ levels:
       top: 20
     background:
       color: '#999999'
-      src: modules/warbound-campaign-content/assets/images/maps/durotar/cof2-map-durotar-sud-pj.webp
+      src: modules/cof2-warbound-campaign-content/assets/images/maps/durotar/cof2-map-durotar-sud-pj.webp
       tint: '#ffffff'
       alphaThreshold: 0.75
     foreground:

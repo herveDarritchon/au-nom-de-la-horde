@@ -1,6 +1,6 @@
 name: Moj’ka Main-de-Graisse
 type: encounter
-img: modules/warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-moj-ka-main-de-graisse-illustration.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-moj-ka-main-de-graisse-illustration.webp
 folder: d4c9166LOcXBlcX1
 ownership:
   default: 0
@@ -229,7 +229,7 @@ prototypeToken:
   width: 1
   height: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-moj-ka-main-de-graisse-token.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/npcs/durotar/mine-roche-seche/cof2-moj-ka-main-de-graisse-token.webp
     scaleX: 1
     scaleY: 1
     fit: contain
@@ -302,7 +302,7 @@ prototypeToken:
   appendNumber: false
   prependAdjective: false
 flags:
-  warbound-campaign-content:
+  cof2-warbound-campaign-content:
     rocheSecheKey: pnj-mojka
     importedVersion: 1.0.0
     journalUuid: JournalEntry.TpJVg7OJKENxlIju

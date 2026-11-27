@@ -2,7 +2,7 @@ folder: ZyjkH0cxc3pjlRpM
 name: Yarrog
 type: encounter
 _id: NXJZf3XwjX6r7qr4
-img: modules/warbound-campaign-content/assets/images/avatar/orcs/lame-sanglante/cof2-yarrog-avatar-uc.webp
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/lame-sanglante/cof2-yarrog-avatar-uc.webp
 system:
   currentEffects: []
   abilities:
@@ -188,7 +188,7 @@ prototypeToken:
   height: 1
   depth: 1
   texture:
-    src: modules/warbound-campaign-content/assets/images/avatar/orcs/lame-sanglante/cof2-yarrog-avatar-uc.webp
+    src: modules/cof2-warbound-campaign-content/assets/images/avatar/orcs/lame-sanglante/cof2-yarrog-avatar-uc.webp
     anchorX: 0.5
     anchorY: 0.5
     fit: contain
