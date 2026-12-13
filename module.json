@@ -32,7 +32,8 @@
         "PLAYER": "NONE",
         "TRUSTED": "NONE",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "system": "co2"
     },
     {
       "name": "scenes",
@@ -43,7 +44,8 @@
         "PLAYER": "NONE",
         "TRUSTED": "NONE",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "system": "co2"
     },
     {
       "name": "adventures",
@@ -90,7 +92,8 @@
         "PLAYER": "NONE",
         "TRUSTED": "NONE",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "system": "co2"
     },
     {
       "name": "rolltables",
@@ -101,7 +104,8 @@
         "PLAYER": "NONE",
         "TRUSTED": "NONE",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "system": "co2"
     }
   ],
   "packFolders": [
