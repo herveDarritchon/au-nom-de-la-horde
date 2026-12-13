@@ -106,6 +106,18 @@
         "ASSISTANT": "OWNER"
       },
       "system": "co2"
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "co2"
     }
   ],
   "packFolders": [
@@ -119,7 +131,8 @@
         "items",
         "actors",
         "playlists",
-        "rolltables"
+        "rolltables",
+        "macros"
       ]
     }
   ],
@@ -144,7 +157,7 @@
     ],
     "requires": [
       {
-        "id": "au-nom-de-la-horde-audio",
+        "id": "cof2-au-nom-de-la-horde-audio",
         "type": "module",
         "manifest": "https://github.com/herveDarritchon/au-nom-de-la-horde-audio/releases/latest/download/module.json"
       }
