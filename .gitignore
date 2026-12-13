@@ -588,3 +588,5 @@ conversion-table.json
 
 # Manifeste de conversion PNG→WebP (réglages appliqués, sources)
 conversion-manifest.json
+
+!assets/images/infographies
