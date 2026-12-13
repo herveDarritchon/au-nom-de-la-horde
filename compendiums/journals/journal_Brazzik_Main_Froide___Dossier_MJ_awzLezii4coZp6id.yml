@@ -1,0 +1,131 @@
+name: Brazzik Main-Froide — Dossier MJ
+folder: eGkdUDFAWcAnPGQD
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  cof2-warbound-campaign-content:
+    rocheSecheKey: pnj-brazzik
+    importedVersion: 1.0.0
+_id: awzLezii4coZp6id
+pages:
+  - name: Portrait et histoire
+    type: text
+    sort: 0
+    text:
+      format: 1
+      content: >-
+        <p><img
+        src="modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-brazzik-main-froide-illustration.webp"
+        alt="Brazzik Main-Froide"
+        style="max-width:420px;width:100%;height:auto"></p><h2>Brazzik
+        Main-Froide</h2><p><strong>Race :</strong> Gobelin</p><p><strong>Genre
+        :</strong> Homme</p><p><strong>Âge apparent :</strong> Âge
+        mûr</p><p><strong>Fonction :</strong> Ingénieur du Cartel
+        Baille-Fonds</p><h3>Portrait</h3><p>Gobelin aux outils de précision,
+        monocle mécanique, caliper et plans techniques.</p><p>Ingénieur et
+        concepteur associé à Mâche-Roc, précis et méthodique.</p><h3>Parcours
+        connu</h3><p>Brazzik est un ingénieur gobelin du Cartel Baille-Fonds.
+        Dans la continuité de la campagne, il est associé à la conception de
+        Mâche-Roc et à un prototype secret appelé Dérivateur sismique. La
+        foreuse sert à Roche-Sèche et est réquisitionnée pour des travaux sous
+        Orgrimmar. Brazzik est une relation technique de l’affaire, mais les
+        dossiers consultés ne fixent pas définitivement sa présence permanente
+        sur le site au moment où les PJ
+        arrivent.</p><h3>Objectif</h3><p>Préserver la valeur technique de ses
+        réalisations et leurs usages. Ses motivations personnelles exactes
+        restent à préciser en jeu.</p><h3>À interpréter</h3><p><em>« Les
+        mesures, d’abord. Les certitudes, ensuite. » (réplique proposée, non
+        canonisée)</em></p><p><strong>Fiche Actor :</strong>
+        @UUID[Actor.88OlVryzhUQaGTG5]{Brazzik Main-Froide}</p><p><strong>Lieu
+        :</strong> @UUID[JournalEntry.WH5fpMRmRdITacHZ]{Mine de Roche-Sèche}</p>
+    _id: nk9YZDriAljD8rJd
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327400
+      modifiedTime: 1797197327400
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!awzLezii4coZp6id.nk9YZDriAljD8rJd'
+  - name: Relations et secrets — MJ
+    type: text
+    sort: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Réservé au MJ</h2><h3>Informations connues</h3><p>Connaît la
+        conception de la machine et ses composants. Ses connaissances sur la
+        substitution ne sont pas établies.</p><h3>Secrets / précautions de
+        continuité</h3><p>Le Dérivateur sismique constitue une information
+        réservée au MJ, à ne pas révéler automatiquement dans la première
+        séance. Ne pas décréter que Brazzik a facilité le vol ni qu’il se
+        trouvait obligatoirement sur place pendant la mise en
+        caisse.</p><h3>Relations</h3><ul><li>@UUID[Actor.I49VmZanA2d5rtlc]{Moj’ka
+        Main-de-Graisse} — Lui a laissé une machine que ce dernier entretient et
+        adapte. (dossier
+        @UUID[JournalEntry.TpJVg7OJKENxlIju]{MJ})</li><li>@UUID[Actor.CstdxSFwW0ijymgr]{Krosh
+        Pèse-Charge} — La documentation de chargement peut être comparée aux
+        besoins techniques. (dossier
+        @UUID[JournalEntry.LTqyGnqj7sthbpmB]{MJ})</li><li>@UUID[Actor.Wf5WrvYdCfngIvwq]{Ragrah
+        Brise-Pic} — La mine dépend de l’efficacité de la machine qu’il a
+        conçue. (dossier
+        @UUID[JournalEntry.f0bge3VQIuvXJozj]{MJ})</li></ul><p>Consulter
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{le dossier de la mine} pour le
+        déroulé du vol de Mâche-Roc.</p>
+    _id: ZmI7V1k0KEhj9hef
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327400
+      modifiedTime: 1797197327400
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!awzLezii4coZp6id.ZmI7V1k0KEhj9hef'
+categories: []
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197327400
+  modifiedTime: 1797197327400
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!awzLezii4coZp6id'

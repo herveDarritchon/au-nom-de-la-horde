@@ -1,0 +1,347 @@
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+  world:
+    warboundInfographies:
+      key: dossier
+folder: kc3ak0f5WO3BXKyh
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+name: Mâche-Roc — Dossier de synthèse
+pages:
+  - name: 00 — Index et accès rapides
+    type: text
+    title:
+      show: true
+      level: 1
+    sort: 100000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: index
+          initialized: true
+    text:
+      format: 1
+      content: >-
+        <p><strong>SECRET MJ — Ne pas partager avec les
+        joueurs.</strong></p><p>@UUID[JournalEntry.lGPm7MXtVbkGgOFf.JournalEntryPage.SZ7D8fwJhGlasOQ1]{Retour
+        au tableau de bord MJ}</p><h2>Références de l’affaire
+        Mâche-Roc</h2><p>La disparition repose sur une substitution à
+        Roche-Sèche avant le départ des PJ. Le faux convoi arrive intact à
+        Tranchecolline : l’escorte imprévue fait échouer la dissimulation. Le
+        Cercle de la Pierre brisée cherche à empêcher l’utilisation de Mâche-Roc
+        sous Orgrimmar.</p><table><thead><tr><th>Référence</th><th>Quand la
+        consulter
+        ?</th></tr></thead><tbody><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.1uNMREHhyjflZxyz]{Chronologie
+        globale}</td><td>Reconstituer les faits, vérifier les dates et les
+        alibis.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.8TCSUWYR97YPrGYZ]{Organigramme
+        de la disparition}</td><td>Identifier les responsabilités, les témoins
+        et les personnes
+        manipulées.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.gr75GomEkXcPPDDs]{Enquête
+        autour des gardes de nuit}</td><td>Conduire les interrogatoires et la
+        piste vers la combe des
+        Kolkar.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.ft0wDQEkC1ZXFGOf]{Plan
+        du Cercle et cache}</td><td>Comprendre le but du Cercle, la récupération
+        et la cache des Roches
+        Mortes.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.bxqvPEI5NTmqTbrT]{État
+        actuel de l’enquête}</td><td>Consigner les faits établis et les
+        conséquences de la partie.</td></tr></tbody></table><h2>Points de
+        vigilance de continuité</h2><ul><li>Les convoyeurs sont innocents ;
+        Takrin a pris l’initiative de l’escorte sans prévenir
+        Orgnil.</li><li>L’organigramme cite Urmak Veille-Braise comme garde de
+        nuit, tandis que la planche d’enquête cite Kragun et Morgash. Leur
+        articulation reste à vérifier ; aucune identité n’est
+        fusionnée.</li><li>La planche de préparation situe l’approche et
+        l’accord de Krosh à J-16 ; la chronologie globale place son achat dans
+        la période J-14 à J-7. À harmoniser si nécessaire.</li><li>Le sort de
+        Morgash reste ouvert sur l’infographie ; ne pas le fixer
+        automatiquement.</li></ul><p>Les planches décrivent la situation
+        préparée. Les faits établis en partie sont à reporter dans
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.bxqvPEI5NTmqTbrT]{État
+        actuel de
+        l’enquête}.</p><p>@UUID[JournalEntry.lGPm7MXtVbkGgOFf.JournalEntryPage.rL2BGnjTA6zSjMdX]{Accès
+        contextuels par lieu et PNJ}</p>
+    _id: a7CoSdFj9AQCyChi
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197312197
+      modifiedTime: 1797197312197
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!KOj2DlQJPP3jXU9B.a7CoSdFj9AQCyChi'
+  - name: 01 — Chronologie globale
+    type: image
+    title:
+      show: true
+      level: 1
+    sort: 200000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: chronology
+          initialized: true
+    src: modules/cof2-warbound-campaign-content/assets/images/infographies/Chronologie_secre%CC%80te_de_Ma%CC%82che-Roc.webp
+    image:
+      caption: SECRET MJ — Chronologie globale
+    _id: 1uNMREHhyjflZxyz
+    system: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197312197
+      modifiedTime: 1797197312197
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!KOj2DlQJPP3jXU9B.1uNMREHhyjflZxyz'
+  - name: 02 — Organigramme de la disparition
+    type: image
+    title:
+      show: true
+      level: 1
+    sort: 300000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: network
+          initialized: true
+    src: modules/cof2-warbound-campaign-content/assets/images/infographies/Organigramme_de_la_disparition_de_Ma%CC%82che-Roc.webp
+    image:
+      caption: SECRET MJ — Organigramme de la disparition
+    _id: 8TCSUWYR97YPrGYZ
+    system: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197312197
+      modifiedTime: 1797197312197
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!KOj2DlQJPP3jXU9B.8TCSUWYR97YPrGYZ'
+  - name: 03 — Enquête et gardes de nuit
+    type: image
+    title:
+      show: true
+      level: 1
+    sort: 400000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: guards
+          initialized: true
+    src: modules/cof2-warbound-campaign-content/assets/images/infographies/Enque%CC%82te_a%CC%80_Roche-Se%CC%80che_les_gardes_disparus.webp
+    image:
+      caption: SECRET MJ — Enquête autour des gardes de nuit
+    _id: gr75GomEkXcPPDDs
+    system: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197312197
+      modifiedTime: 1797197312197
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!KOj2DlQJPP3jXU9B.gr75GomEkXcPPDDs'
+  - name: 04 — Opération du Cercle et cache
+    type: image
+    title:
+      show: true
+      level: 1
+    sort: 500000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: plan
+          initialized: true
+    src: modules/cof2-warbound-campaign-content/assets/images/infographies/Infographie_orque_plan_de_Ma%CC%82che-Roc.webp
+    image:
+      caption: SECRET MJ — Plan du Cercle et cache
+    _id: ft0wDQEkC1ZXFGOf
+    system: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197312197
+      modifiedTime: 1797197312197
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!KOj2DlQJPP3jXU9B.ft0wDQEkC1ZXFGOf'
+  - name: 99 — État actuel de l’enquête
+    type: text
+    title:
+      show: true
+      level: 1
+    sort: 600000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: tracking
+          initialized: true
+    text:
+      format: 1
+      content: >-
+        <p><strong>SECRET MJ — Ne pas partager avec les
+        joueurs.</strong></p><p>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.a7CoSdFj9AQCyChi]{Retour
+        au dossier Mâche-Roc} ·
+        @UUID[JournalEntry.lGPm7MXtVbkGgOFf.JournalEntryPage.SZ7D8fwJhGlasOQ1]{Tableau
+        de bord MJ}</p><p><em>Suivi modifiable. Remplacer les tirets par les
+        faits établis en jeu, sans imposer un ordre de
+        découverte.</em></p><h2>Situation actuelle</h2><p>Séance : —<br>Date en
+        jeu : —<br>Lieu des PJ : —</p><h2>Indices et
+        informations</h2><table><thead><tr><th><p>Élément</p></th><th><p>État /
+        ce que les PJ savent</p></th></tr></thead><tbody><tr><td><p>Substitution
+        des caisses</p></td><td><p>—</p></td></tr><tr><td><p>Rôle de
+        Krosh</p></td><td><p>—</p></td></tr><tr><td><p>Témoignage de
+        Borka</p></td><td><p>—</p></td></tr><tr><td><p>Réquisition des
+        gardes</p></td><td><p>—</p></td></tr><tr><td><p>Témoignage de
+        Kragun</p></td><td><p>—</p></td></tr><tr><td><p>Sort et témoignage de
+        Morgash</p></td><td><p>—</p></td></tr><tr><td><p>Ancien chemin de
+        service</p></td><td><p>—</p></td></tr><tr><td><p>Carrière des Roches
+        Mortes</p></td><td><p>—</p></td></tr><tr><td><p>Rôle et motivations du
+        Cercle</p></td><td><p>—</p></td></tr></tbody></table><h2>Pistes ouvertes
+        et décisions des PJ</h2><p>—</p><h2>Réactions des PNJ et des
+        factions</h2><p>—</p><h2>Conséquences et éléments à
+        préparer</h2><p>—</p><h2>Références</h2><p>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.1uNMREHhyjflZxyz]{Chronologie
+        globale} ·
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.8TCSUWYR97YPrGYZ]{Organigramme
+        de la disparition} ·
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.gr75GomEkXcPPDDs]{Enquête
+        autour des gardes de nuit} ·
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.ft0wDQEkC1ZXFGOf]{Plan
+        du Cercle et cache}</p>
+    _id: bxqvPEI5NTmqTbrT
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197312197
+      modifiedTime: 1797197312197
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!KOj2DlQJPP3jXU9B.bxqvPEI5NTmqTbrT'
+  - name: 05 — Organigramme du Cercle
+    type: image
+    title:
+      show: true
+      level: 1
+    sort: 500000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: plan
+          initialized: true
+    src: modules/cof2-warbound-campaign-content/assets/images/infographies/Organigramme_du_Cercle_de_la_Pierre-Brise%CC%81e.webp
+    image:
+      caption: SECRET MJ — Plan du Cercle et cache
+    system: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197312197
+      modifiedTime: 1797197312197
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.ft0wDQEkC1ZXFGOf
+      exportSource: null
+    _id: L1scQ0LyERYfDBVm
+    _key: '!journal.pages!KOj2DlQJPP3jXU9B.L1scQ0LyERYfDBVm'
+_id: KOj2DlQJPP3jXU9B
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197312197
+  modifiedTime: 1797197312197
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!KOj2DlQJPP3jXU9B'

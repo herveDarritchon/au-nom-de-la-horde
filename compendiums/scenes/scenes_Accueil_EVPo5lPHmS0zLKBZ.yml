@@ -428,6 +428,16 @@ levels:
       levels: []
     sort: 0
     flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
     _key: '!scenes.levels!EVPo5lPHmS0zLKBZ.defaultLevel0000'
 lights:
   - elevation: 0
@@ -1779,7 +1789,7 @@ flags:
   wall-height:
     advancedVision: true
 _stats:
-  coreVersion: '14.367'
+  coreVersion: '14.371'
   systemId: co2
   systemVersion: 2.3.12
   createdTime: 1793022581349
@@ -1795,5 +1805,5 @@ ownership:
 active: false
 navOrder: 0
 sort: 0
-templates: []
 _key: '!scenes!EVPo5lPHmS0zLKBZ'
+templates: []

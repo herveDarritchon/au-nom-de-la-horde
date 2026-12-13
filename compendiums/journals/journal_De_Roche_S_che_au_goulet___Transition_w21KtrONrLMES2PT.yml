@@ -1,0 +1,86 @@
+name: De Roche-Sèche au goulet — Transition
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+pages:
+  - _id: BI9f3QZbUBHMgzUa
+    name: Sur la route de Tranchecolline
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <h2>De Roche-Sèche au goulet</h2><p><em>Séance 2 — Le voyage des deux
+        convois</em></p><h3>Intention de la scène</h3><p>Cette portion du voyage
+        constitue un moment de respiration après les événements de la matinée et
+        le passage à la mine de Roche-Sèche. Le convoi poursuit sa route vers
+        Tranchecolline pendant quelques heures, sans incident. Laisser les
+        personnages échanger entre eux, faire connaissance avec les convoyeurs
+        ou prendre des initiatives concernant l’organisation de
+        l’escorte.</p><h3>À lire ou à reformuler</h3><blockquote><p>Vous quittez
+        progressivement Roche-Sèche. Le bruit des marteaux et des wagonnets
+        s’estompe derrière vous, bientôt remplacé par le pas régulier des kodos
+        et le grincement des roues du chariot.</p><p>La route serpente entre les
+        collines ocre de Durotar. Les heures passent sans incident. Rukha
+        maintient une allure régulière, attentive à ne pas épuiser ses
+        bêtes.</p><p>Le soleil commence à décliner lorsque le chemin s’engage
+        entre deux reliefs rocheux. Le passage se resserre.</p><p>Soudain, une
+        volée d’oiseaux noirs s’élève au-dessus des
+        rochers.</p></blockquote><h3>Conduite de la scène — MJ</h3><ul><li><p>Ne
+        prévoir ni rencontre intermédiaire ni jet de voyage systématique.
+        Demander un test uniquement lorsqu’une action entreprise par les PJ
+        présente une réelle incertitude.</p></li><li><p>Laisser les échanges
+        avec Rukha, Dorga, Zagra et Grumek naître naturellement, sans imposer de
+        scène de dialogue.</p></li><li><p>Tenir compte de l’organisation de
+        l’escorte : si Gurok part en éclaireur, si un guetteur est désigné ou si
+        les animaux font l’objet d’une surveillance, adapter les premiers signes
+        de danger à ces initiatives.</p></li><li><p>Adapter la lumière et
+        l’heure de passage au retard réellement
+        accumulé.</p></li></ul><h3>Enchaînement</h3><p>Le vol soudain des
+        oiseaux marque le début de <strong>La Ruée</strong>. Passer au journal
+        de cette scène pour décrire les signes suivants et laisser les joueurs
+        réagir.</p>
+      format: 1
+    sort: 0
+    ownership:
+      default: -1
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197445943
+      modifiedTime: 1797197445943
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!w21KtrONrLMES2PT.BI9f3QZbUBHMgzUa'
+folder: 29n3AV1nSjbbSbXb
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197445943
+  modifiedTime: 1797197464774
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: w21KtrONrLMES2PT
+sort: 400000
+_key: '!journal!w21KtrONrLMES2PT'

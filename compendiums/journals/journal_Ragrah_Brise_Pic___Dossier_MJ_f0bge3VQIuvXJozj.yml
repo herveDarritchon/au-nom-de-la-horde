@@ -1,0 +1,132 @@
+name: Ragrah Brise-Pic — Dossier MJ
+folder: eGkdUDFAWcAnPGQD
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  cof2-warbound-campaign-content:
+    rocheSecheKey: pnj-ragrah
+    importedVersion: 1.0.0
+_id: f0bge3VQIuvXJozj
+pages:
+  - name: Relations et secrets — MJ
+    type: text
+    sort: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Réservé au MJ</h2><h3>Informations connues</h3><p>Connaît le
+        fonctionnement de la mine, les équipes et les horaires. Ne sait pas au
+        départ que Krosh a substitué les caisses.</p><h3>Secrets / précautions
+        de continuité</h3><p>Elle est contrariée par la réquisition, mais n’a
+        pas organisé le détournement. Son ressentiment envers Orgrimmar ne
+        constitue pas une preuve de
+        complicité.</p><h3>Relations</h3><ul><li>@UUID[Actor.I49VmZanA2d5rtlc]{Moj’ka
+        Main-de-Graisse} — S’appuie sur lui pour les problèmes mécaniques.
+        (dossier
+        @UUID[JournalEntry.TpJVg7OJKENxlIju]{MJ})</li><li>@UUID[Actor.CstdxSFwW0ijymgr]{Krosh
+        Pèse-Charge} — Lui confie les registres de chargement, sans connaître sa
+        fraude. (dossier
+        @UUID[JournalEntry.LTqyGnqj7sthbpmB]{MJ})</li><li>@UUID[Actor.iGDQZmtNHOGvl3fT]{Rukha}
+        — Coordonne avec elle le départ du convoi. (dossier
+        @UUID[JournalEntry.92Jaaithkve53hqJ]{MJ})</li><li>@UUID[Actor.XDUgmwxrLckYvXdm]{Borka}
+        — Respecte son expérience des galeries. (dossier
+        @UUID[JournalEntry.NqoXip5E2kh0vxju]{MJ})</li></ul><p>Consulter
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{le dossier de la mine} pour le
+        déroulé du vol de Mâche-Roc.</p>
+    _id: PE3ZzcCHTF8kbh95
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327401
+      modifiedTime: 1797197327401
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!f0bge3VQIuvXJozj.PE3ZzcCHTF8kbh95'
+  - name: Portrait et histoire
+    type: text
+    sort: 0
+    text:
+      format: 1
+      content: >-
+        <p><img
+        src="modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-ragrah-brise-pic-illustration.webp"
+        alt="Ragrah Brise-Pic"
+        style="max-width:420px;width:100%;height:auto"></p><h2>Ragrah
+        Brise-Pic</h2><p><strong>Race :</strong> Orque</p><p><strong>Genre
+        :</strong> Femme</p><p><strong>Âge apparent :</strong> Mûre, cheveux
+        grisonnants</p><p><strong>Fonction :</strong> Contremaîtresse
+        générale</p><h3>Portrait</h3><p>Large carrure, cheveux grisonnants
+        attachés, poussière rouge sur les épaules. Donne des ordres avec son
+        marteau de chantier.</p><p>Dirige Roche-Sèche, connaît les équipes et
+        refuse de sacrifier ses mineurs à la production.</p><h3>Parcours
+        connu</h3><p>Ragrah dirige Roche-Sèche depuis plusieurs années. Elle
+        connaît la plupart des postes et sait distinguer une difficulté réelle
+        d’une excuse. Elle a organisé l’exploitation de la pierre, du cuivre et
+        du front de roche dure du Dos-Noir. L’arrivée de Mâche-Roc a permis
+        d’accélérer le chantier et, plus tard, de sauver six mineurs bloqués par
+        un éboulement. Elle accepte la réquisition de la foreuse pour Orgrimmar
+        par devoir envers la Horde, mais la perte de cette machine met en péril
+        l’organisation quotidienne de son site.</p><h3>Objectif</h3><p>Maintenir
+        la production sans faire mourir les ouvriers ; obtenir le retour de
+        Mâche-Roc.</p><h3>À interpréter</h3><p><em>« On me prend Mâche-Roc, je
+        dois réorganiser la montagne. »</em></p><p><strong>Fiche Actor
+        :</strong> @UUID[Actor.Wf5WrvYdCfngIvwq]{Ragrah
+        Brise-Pic}</p><p><strong>Lieu :</strong>
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{Mine de Roche-Sèche}</p>
+    _id: l7kYrOCM8ha0M7hj
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327401
+      modifiedTime: 1797197327401
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!f0bge3VQIuvXJozj.l7kYrOCM8ha0M7hj'
+categories: []
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197327401
+  modifiedTime: 1797197327401
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!f0bge3VQIuvXJozj'

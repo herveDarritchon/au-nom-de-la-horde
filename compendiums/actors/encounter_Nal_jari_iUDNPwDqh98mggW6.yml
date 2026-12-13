@@ -1,0 +1,332 @@
+name: Nal’jari
+type: encounter
+_id: iUDNPwDqh98mggW6
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/cercle-pierre-brisee/Nal-jari_illustration.webp
+system:
+  currentEffects: []
+  abilities:
+    agi:
+      superior: false
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    con:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    for:
+      superior: false
+      base: 0
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    per:
+      superior: false
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    cha:
+      superior: false
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    int:
+      superior: false
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    vol:
+      superior: false
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+  attributes:
+    movement:
+      base: 10
+      unit: m
+      bonuses:
+        sheet: 0
+        effects: 0
+      ability: null
+      details: null
+      min: null
+      max: null
+    nc: 1
+    hp:
+      base: 9
+      value: 9
+      temp: null
+      max: 9
+      tempmax: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    tempDm: 0
+  combat:
+    init:
+      base: 12
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    def:
+      base: 13
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    dr:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    crit:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    melee:
+      base: 1
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    ranged:
+      base: 3
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    magic:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+  magic: 0
+  pasteData: ''
+  details:
+    category: humanoid
+    size: medium
+    description:
+      private: >-
+        <h3>Identité et place dans le Cercle</h3><p>Rôle dans le Cercle  Relais
+        spirituel et observatrice sanitaire</p><p>Occupation  Guérisseuse,
+        herboriste ; chasse occasionnellement</p><p>Lieu de vie  Orgrimmar,
+        habitation partagée avec une apprentie.</p><p>Qualité / Défaut  Empathie
+        / Paternalisme</p><h3>Recrutement et engagement</h3><p>Qui ?  Mogreth
+        Taille-Pierre, qui l’a présentée à Kez’ran.</p><p>La guérisseuse
+        recevait des ouvriers de différents chantiers. Mogreth lui demanda si
+        leurs malaises se ressemblaient. Elle accepta de comparer les symptômes,
+        à condition de préserver le secret des patients. Kez’ran lui expliqua
+        ensuite son inquiétude, sans lui demander d’adhérer immédiatement. Elle
+        accepta après plusieurs visites et discussions.</p><p>Pourquoi
+        reste-t-elle dans le Cercle ?  Elle refuse que les ouvriers soient
+        considérés comme une ressource remplaçable. Les témoignages concordants
+        l’inquiètent, même si elle distingue les maladies ordinaires des
+        manifestations inexpliquées. Elle veut aussi que les pratiques des
+        guérisseurs trolls soient reconnues au même titre que celles de leurs
+        collègues orcs.</p>
+      public: >-
+        <p>Trolle sombrelance • 36 ans</p><p>Peau bleu-gris, pommettes
+        saillantes, nez aplati, deux défenses plus courtes que celles de
+        Kez’ran. Ses tresses dépassent d’une capuche de cuir. Elle porte un arc
+        pour ses déplacements et des fioles, des herbes et des bandes de tissu
+        pour son travail. Elle examine les mains des gens lorsqu’ils lui
+        parlent.</p>
+    notes:
+      private: >-
+        <h3>L’affaire Mâche-Roc</h3><p>Elle fournit des observations générales,
+        sans participer au détournement. Elle ignore la destination de Mâche-Roc
+        et apprend la manipulation de Borka seulement si quelqu’un lui en
+        parle.</p><h3>À exploiter en jeu</h3><p>Un de ses patients est un garde
+        loyal aux autorités. Il se croit coupable d’avoir provoqué un incident
+        et refuse que son nom apparaisse. Nal’jari peut transmettre ses
+        observations anonymisées aux PJ, mais pas les livrer à un
+        interrogatoire. Elle soigne également un adversaire blessé si l’occasion
+        se présente.</p><p>« Raconte-moi ce que tu as ressenti, pas ce que ton
+        chef pense que tu as ressenti. »</p><h3>Continuité et points
+        ouverts</h3><p>Piste : l’arc reprend l’illustration récente sans changer
+        son occupation de guérisseuse.</p><p>Source : Warbound — Le Cercle de la
+        Pierre brisée, dossier PNJ v2, fiche 3/13. Les détails proposés dans le
+        dossier ne deviennent pas des faits joués.</p>
+      public: >-
+        <p>Guérisseuse et herboriste d’Orgrimmar. Elle reçoit notamment des
+        travailleurs des chantiers et chasse à l’occasion.</p>
+    languages: []
+    properties: >-
+      <h3>Profil de combat — adaptation Warbound</h3><p>NC 1 (profil de base
+      0,5) · DEF 13 · PV 9 · RD 0 · Init. 12 · Dépl. 10 m.</p><h3>Attaques
+      (A)</h3><p><strong>Arc de chasse</strong> (30 m) : +3, DM 1d6+1. Attaque
+      [[/r 1d20+3]] · DM [[/r 1d6+1]].</p><p><strong>Couteau de travail</strong>
+      : +1, DM 1d4. Attaque [[/r 1d20+1]] · DM [[/r
+      1d4]].</p><h3>Compétences</h3><p>Herboristerie et diagnostic : +5 aux
+      tests d’INT pour reconnaître les plantes médicinales, diagnostiquer un mal
+      ou examiner des symptômes.</p><h3>Capacités de
+      rencontre</h3><p><strong>Premiers soins (A, récupération rapide)</strong>
+      Au contact, avec son matériel, rend 1d6 PV à une créature vivante blessée,
+      sans dépasser son maximum. Adaptation de rencontre, non
+      magique.</p><h3>Comportement en combat</h3><p>Priorité aux blessés.
+      Utilise son arc seulement pour se défendre ou protéger une personne
+      menacée ; évite d’achever les adversaires.</p>
+  wealth:
+    gp:
+      value: 0
+    sp:
+      value: 0
+    cp:
+      value: 0
+  companion:
+    isCompanion: false
+    master: null
+    rank: 0
+prototypeToken:
+  name: Nal’jari
+  displayName: 0
+  actorLink: true
+  width: 1
+  height: 1
+  depth: 1
+  texture:
+    src: modules/cof2-warbound-campaign-content/assets/images/tokens/cercle-pierre-brisee/Nal-jari_token.webp
+    anchorX: 0.5
+    anchorY: 0.5
+    fit: contain
+    scaleX: 1
+    scaleY: 1
+    tint: '#ffffff'
+    alphaThreshold: 0.75
+  lockRotation: false
+  rotation: 0
+  alpha: 1
+  disposition: 0
+  displayBars: 0
+  bar1:
+    attribute: attributes.hp
+  bar2:
+    attribute: null
+  light:
+    negative: false
+    priority: 0
+    alpha: 0.5
+    angle: 360
+    bright: 0
+    color: null
+    coloration: 1
+    dim: 0
+    attenuation: 0.5
+    luminosity: 0.5
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    animation:
+      type: null
+      speed: 5
+      intensity: 5
+      reverse: false
+    darkness:
+      min: 0
+      max: 1
+  sight:
+    enabled: false
+    range: 0
+    angle: 360
+    visionMode: basic
+    color: null
+    attenuation: 0.1
+    brightness: 0
+    saturation: 0
+    contrast: 0
+  detectionModes: {}
+  occludable:
+    radius: 0
+  ring:
+    enabled: false
+    colors:
+      ring: null
+      background: null
+    effects: 1
+    subject:
+      scale: 1
+      texture: null
+  turnMarker:
+    mode: 1
+    animation: null
+    src: null
+    disposition: false
+  movementAction: null
+  flags: {}
+  randomImg: false
+  appendNumber: false
+  prependAdjective: false
+items: []
+effects: []
+folder: TglSs6PL1VB1EuJM
+sort: 100000
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags: {}
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197220554
+  modifiedTime: 1797197220554
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!actors!iUDNPwDqh98mggW6'

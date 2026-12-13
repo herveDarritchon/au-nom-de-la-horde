@@ -1,0 +1,2428 @@
+name: Warbound — Affordances — Physique
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_physique-icon.webp
+description: >-
+  <p><strong>Warbound · Physique · 1d100.</strong> Objets, dispositifs, outils
+  et installations manipulables.</p><p>Propositions MJ, à adapter au lieu et à
+  l’époque. Une entrée est une possibilité d’interaction, pas une solution
+  obligatoire. Les effets et coutumes spécifiques sont des adaptations, pas des
+  affirmations de lore officiel.</p>
+replacement: true
+displayRoll: true
+folder: RgA2g5rbrLPCAjWX
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  world:
+    warboundAffordance: true
+    warboundFamily: physique
+    warboundVersion: '1.0'
+formula: 1d100
+results:
+  - type: text
+    name: Treuil de carrière
+    description: >-
+      <p>Un tambour à manivelle permet de déplacer une charge lourde ; son
+      cliquet bloque le retour.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _id: lsz7e2jnww3ozGZH
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.lsz7e2jnww3ozGZH'
+  - type: text
+    name: Cordages de kodo
+    description: >-
+      <p>De longues cordes rêches, prévues pour retenir des bêtes massives,
+      supportent de fortes tractions.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _id: Is5aE5masLPLWEFX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Is5aE5masLPLWEFX'
+  - type: text
+    name: Chariot de marchand
+    description: >-
+      <p>Les roues peuvent être calées, retirées ou réorientées ; la benne offre
+      un abri sommaire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _id: rhPEaDkilNQT7aQE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.rhPEaDkilNQT7aQE'
+  - type: text
+    name: Échafaudage orc
+    description: >-
+      <p>Des plateformes reliées par des échelles donnent accès aux hauteurs ;
+      certaines liaisons sont amovibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _id: kuIS8IyBVgsze2ZM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.kuIS8IyBVgsze2ZM'
+  - type: text
+    name: Filet de pêche sombrelance
+    description: >-
+      <p>Un filet lesté sèche au soleil ; ses mailles retiennent les objets
+      volumineux.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _id: Vkvi5d446Jx8aC2N
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Vkvi5d446Jx8aC2N'
+  - type: text
+    name: Barricade de rondins
+    description: >-
+      <p>Des pieux liés et des traverses mobiles ferment un passage ; ils
+      peuvent être déplacés à plusieurs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _id: fuIH6m4ifGpmyTzA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.fuIH6m4ifGpmyTzA'
+  - type: text
+    name: Palan de chantier
+    description: >-
+      <p>Un crochet suspendu permet de lever une charge sans la porter ; le
+      mécanisme est bruyant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _id: kuYrviKf2fc2LqyM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.kuYrviKf2fc2LqyM'
+  - type: text
+    name: Bâche de caravane
+    description: >-
+      <p>Une grande toile huilée protège de la pluie, masque une silhouette et
+      retient les liquides un moment.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _id: mCyLaMdGd2WZ0wcX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.mCyLaMdGd2WZ0wcX'
+  - type: text
+    name: Tonneaux d'eau
+    description: >-
+      <p>Des récipients lourds mais roulants contiennent une réserve précieuse ;
+      leurs bondes sont accessibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 9
+      - 9
+    drawn: false
+    flags: {}
+    _id: lV46zsQJmzu4Hp0M
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.lV46zsQJmzu4Hp0M'
+  - type: text
+    name: Meules de forge
+    description: >-
+      <p>Des pierres abrasives et des étaux permettent de modifier une pièce de
+      métal ou d'en immobiliser une.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 10
+      - 10
+    drawn: false
+    flags: {}
+    _id: 2kE3vsCqAbg8iPUN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.2kE3vsCqAbg8iPUN'
+  - type: text
+    name: Goulotte de minerai
+    description: >-
+      <p>Une rigole inclinée achemine les déblais vers le bas ; les objets ronds
+      y prennent de la vitesse.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 11
+      - 11
+    drawn: false
+    flags: {}
+    _id: BPl9UfA1aBbrCjCo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.BPl9UfA1aBbrCjCo'
+  - type: text
+    name: Porte à contrepoids
+    description: >-
+      <p>Une chaîne et un bloc de pierre équilibrent une lourde porte ; le poids
+      est visible depuis un côté.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _id: 4AqALWqombBMwl6k
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.4AqALWqombBMwl6k'
+  - type: text
+    name: Pont de cordes
+    description: >-
+      <p>Des amarres accessibles soutiennent le tablier ; le pont oscille sous
+      une charge inégale.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 13
+      - 13
+    drawn: false
+    flags: {}
+    _id: YeAiYnwrLqCiAc1I
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.YeAiYnwrLqCiAc1I'
+  - type: text
+    name: Échelle de siège
+    description: >-
+      <p>Une échelle longue, munie de crochets, est remisée près d'un mur ; elle
+      est encombrante à transporter.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 14
+      - 14
+    drawn: false
+    flags: {}
+    _id: 5hH7fjhkHxL0noPN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.5hH7fjhkHxL0noPN'
+  - type: text
+    name: Caisses de transport
+    description: >-
+      <p>Des caisses empilables portent des marques de destination et
+      contiennent parfois de la paille de calage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 15
+      - 15
+    drawn: false
+    flags: {}
+    _id: P4b8ngph7QjN3CDE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.P4b8ngph7QjN3CDE'
+  - type: text
+    name: Clous et chevilles
+    description: >-
+      <p>Un panier d'assemblages métalliques et de bois permet de fixer ou de
+      bloquer des pièces mobiles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 16
+      - 16
+    drawn: false
+    flags: {}
+    _id: stkhO8wn6nq6TUh1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.stkhO8wn6nq6TUh1'
+  - type: text
+    name: Peaux de kodo tendues
+    description: >-
+      <p>De grandes peaux solides filtrent la lumière et résistent à une
+      traction modérée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 17
+      - 17
+    drawn: false
+    flags: {}
+    _id: aqDJuUQT7ETCZskI
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.aqDJuUQT7ETCZskI'
+  - type: text
+    name: Soufflet de forge
+    description: >-
+      <p>Une poche de cuir et son tuyau produisent un puissant courant d'air
+      dirigé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 18
+      - 18
+    drawn: false
+    flags: {}
+    _id: R0BVqwsolTC4c6if
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.R0BVqwsolTC4c6if'
+  - type: text
+    name: Four à charbon
+    description: >-
+      <p>Une enceinte réfractaire garde sa chaleur longtemps ; une trappe donne
+      accès aux cendres.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 19
+      - 19
+    drawn: false
+    flags: {}
+    _id: n5ACiY5OaeKbfK73
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.n5ACiY5OaeKbfK73'
+  - type: text
+    name: Vanne d'irrigation
+    description: >-
+      <p>Une plaque coulissante redistribue l'eau entre deux canaux peu
+      profonds.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 20
+      - 20
+    drawn: false
+    flags: {}
+    _id: 4Nz3wq5LHITvVxin
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.4Nz3wq5LHITvVxin'
+  - type: text
+    name: Citerne enterrée
+    description: >-
+      <p>Un regard et une ouverture de visite donnent accès au réservoir ; son
+      niveau varie avec les prélèvements.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 21
+      - 21
+    drawn: false
+    flags: {}
+    _id: ZFLH2r6kAbhu2bax
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.ZFLH2r6kAbhu2bax'
+  - type: text
+    name: Moulin à bras
+    description: >-
+      <p>Ses engrenages transforment un mouvement rotatif en effort régulier ;
+      la trémie reçoit des matériaux friables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 22
+      - 22
+    drawn: false
+    flags: {}
+    _id: khBw9mSRIW2oLvny
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.khBw9mSRIW2oLvny'
+  - type: text
+    name: Cage de transport
+    description: >-
+      <p>Des barreaux épais et un verrou extérieur permettent de contenir une
+      créature ou de l'isoler.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 23
+      - 23
+    drawn: false
+    flags: {}
+    _id: 6E4m0Qeld56AIXAo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.6E4m0Qeld56AIXAo'
+  - type: text
+    name: Éperon de navire
+    description: >-
+      <p>Une pièce de bois ferrée, détachée d'une épave, forme une poutre solide
+      et encombrante.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 24
+      - 24
+    drawn: false
+    flags: {}
+    _id: lwJUnwOgPfopO7sA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.lwJUnwOgPfopO7sA'
+  - type: text
+    name: Lanterne à volets
+    description: >-
+      <p>Des plaques coulissantes permettent d'orienter ou d'occulter sa lumière
+      sans l'éteindre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 25
+      - 25
+    drawn: false
+    flags: {}
+    _id: b0WKHYbdBwjfAFcg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.b0WKHYbdBwjfAFcg'
+  - type: text
+    name: Miroir de signal
+    description: >-
+      <p>Une plaque de métal poli renvoie la lumière à distance si le soleil est
+      visible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 26
+      - 26
+    drawn: false
+    flags: {}
+    _id: NSReCOnYGqGJhkLU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.NSReCOnYGqGJhkLU'
+  - type: text
+    name: Cor de garde
+    description: >-
+      <p>Sa sonnerie porte au-delà des murs ; les habitants peuvent reconnaître
+      certains appels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 27
+      - 27
+    drawn: false
+    flags: {}
+    _id: 7V7PGL1tBFfdaXUW
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.7V7PGL1tBFfdaXUW'
+  - type: text
+    name: Tambour de guerre
+    description: >-
+      <p>Sa peau tendue résonne loin et couvre les sons plus faibles à
+      proximité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 28
+      - 28
+    drawn: false
+    flags: {}
+    _id: wM54l2jQbL4KEn7M
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.wM54l2jQbL4KEn7M'
+  - type: text
+    name: Cloche d'alarme
+    description: >-
+      <p>Une corde permet de la faire sonner depuis un niveau inférieur ; le
+      bruit attire l'attention.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 29
+      - 29
+    drawn: false
+    flags: {}
+    _id: Y4JPW2pvJW0B25KM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Y4JPW2pvJW0B25KM'
+  - type: text
+    name: Grille de drainage
+    description: >-
+      <p>Une grille couvre un conduit ; son cadre est retenu par des attaches
+      visibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 30
+      - 30
+    drawn: false
+    flags: {}
+    _id: cU6GJp6xvXTBd2Be
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.cU6GJp6xvXTBd2Be'
+  - type: text
+    name: Trappe de réserve
+    description: >-
+      <p>Un anneau affleurant ouvre un vide sous le plancher ; le battant est
+      lourd.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 31
+      - 31
+    drawn: false
+    flags: {}
+    _id: hErwGzxpoB20U9tx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.hErwGzxpoB20U9tx'
+  - type: text
+    name: Cadenas de coffre
+    description: >-
+      <p>Un verrou indépendant ferme la caisse ; la clé peut circuler séparément
+      de son contenu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 32
+      - 32
+    drawn: false
+    flags: {}
+    _id: Asqz5U6goahOIXki
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Asqz5U6goahOIXki'
+  - type: text
+    name: Porte à barre
+    description: >-
+      <p>Une traverse intérieure bloque l'ouverture ; la porte résiste mieux de
+      l'extérieur que du côté de la barre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 33
+      - 33
+    drawn: false
+    flags: {}
+    _id: U5Mb2GsYT8QK5NVW
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.U5Mb2GsYT8QK5NVW'
+  - type: text
+    name: Volets à claire-voie
+    description: >-
+      <p>Les lamelles laissent passer l'air et les sons tout en dissimulant les
+      détails.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 34
+      - 34
+    drawn: false
+    flags: {}
+    _id: rRZTmd8eVwNcJwwi
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.rRZTmd8eVwNcJwwi'
+  - type: text
+    name: Rideaux de perles d'os
+    description: >-
+      <p>Ils masquent partiellement une ouverture, mais s'entrechoquent au
+      moindre passage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 35
+      - 35
+    drawn: false
+    flags: {}
+    _id: utRJVBVHwrq24wUb
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.utRJVBVHwrq24wUb'
+  - type: text
+    name: Paravent de guérisseur
+    description: >-
+      <p>Des cadres légers couverts de toile créent un espace isolé des regards,
+      non des bruits.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 36
+      - 36
+    drawn: false
+    flags: {}
+    _id: dREuSLk8VIVEJDYJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.dREuSLk8VIVEJDYJ'
+  - type: text
+    name: Banc de pierre
+    description: >-
+      <p>Un siège massif est stable et offre un appui ; son poids empêche un
+      déplacement rapide.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 37
+      - 37
+    drawn: false
+    flags: {}
+    _id: jlHyTPSObhUBiI7Y
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.jlHyTPSObhUBiI7Y'
+  - type: text
+    name: Table de boucher
+    description: >-
+      <p>Le plateau porte des crochets, rainures et traces de découpe ; il
+      résiste aux chocs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 38
+      - 38
+    drawn: false
+    flags: {}
+    _id: ilM3kEp9rJLCNA5P
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.ilM3kEp9rJLCNA5P'
+  - type: text
+    name: Poutre de levage
+    description: >-
+      <p>Une poutre dépasse du bâtiment pour recevoir un palan ; elle supporte
+      les charges habituelles du lieu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 39
+      - 39
+    drawn: false
+    flags: {}
+    _id: ZzUCUtETsLpWaVxk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.ZzUCUtETsLpWaVxk'
+  - type: text
+    name: Étais de galerie
+    description: >-
+      <p>Des poteaux soutiennent un plafond fissuré ; leur état renseigne sur
+      les zones fragiles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 40
+      - 40
+    drawn: false
+    flags: {}
+    _id: CoFgFCbFV5IWXl10
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.CoFgFCbFV5IWXl10'
+  - type: text
+    name: Rail de wagonnet
+    description: >-
+      <p>Deux rails desservent une pente ; les chariots roulent facilement mais
+      déraillent sur les obstacles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 41
+      - 41
+    drawn: false
+    flags: {}
+    _id: SH4R79pUN0Oj5nkm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.SH4R79pUN0Oj5nkm'
+  - type: text
+    name: Benne basculante
+    description: >-
+      <p>Un bac de chantier pivote sur un axe pour vider son contenu ; une
+      goupille le maintient droit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 42
+      - 42
+    drawn: false
+    flags: {}
+    _id: GXONvdsBeMlZ0P2R
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.GXONvdsBeMlZ0P2R'
+  - type: text
+    name: Tamis de prospecteur
+    description: <p>Les mailles séparent les fragments grossiers des particules fines.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 43
+      - 43
+    drawn: false
+    flags: {}
+    _id: CL1NLIDH698AbOQO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.CL1NLIDH698AbOQO'
+  - type: text
+    name: Pelles et pioches
+    description: >-
+      <p>Les outils locaux conviennent à la terre dure, au gravier ou aux
+      assemblages de bois.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 44
+      - 44
+    drawn: false
+    flags: {}
+    _id: xbPxtnbRuq8dTBem
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.xbPxtnbRuq8dTBem'
+  - type: text
+    name: Coin de carrier
+    description: >-
+      <p>De petites pièces robustes maintiennent un écart ou stabilisent un bloc
+      sous pression.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 45
+      - 45
+    drawn: false
+    flags: {}
+    _id: fPXhynHpEcAbPyM5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.fPXhynHpEcAbPyM5'
+  - type: text
+    name: Gros rocher fendu
+    description: >-
+      <p>Un bloc présente une fissure naturelle et repose sur un lit de gravier
+      meuble.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 46
+      - 46
+    drawn: false
+    flags: {}
+    _id: 49WYQAdz3zDs2n98
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.49WYQAdz3zDs2n98'
+  - type: text
+    name: Pavés descellés
+    description: >-
+      <p>Plusieurs dalles bougent sous le poids ; les soulever révèle le sol ou
+      le vide qui les supporte.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 47
+      - 47
+    drawn: false
+    flags: {}
+    _id: zjKdOnyJwOyTudAL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.zjKdOnyJwOyTudAL'
+  - type: text
+    name: Sacs de sable
+    description: >-
+      <p>Des sacs empilés absorbent les chocs, font barrage à l'eau et se
+      déplacent individuellement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 48
+      - 48
+    drawn: false
+    flags: {}
+    _id: tAg74mHBxt31f7wA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.tAg74mHBxt31f7wA'
+  - type: text
+    name: Briques crues
+    description: >-
+      <p>Des blocs de terre séchée s'empilent facilement mais se désagrègent
+      s'ils restent mouillés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 49
+      - 49
+    drawn: false
+    flags: {}
+    _id: 0VUgC6wCCfgvnBr9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.0VUgC6wCCfgvnBr9'
+  - type: text
+    name: Pieux de tente
+    description: >-
+      <p>Des tiges de bois ou de métal, accompagnées de maillets, servent à
+      fixer des cordages dans le sol.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 50
+      - 50
+    drawn: false
+    flags: {}
+    _id: S9ZMfAEWToj7VkE6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.S9ZMfAEWToj7VkE6'
+  - type: text
+    name: Mât de bannière
+    description: >-
+      <p>Un long support maintenu par des haubans porte un tissu reconnaissable
+      à distance.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 51
+      - 51
+    drawn: false
+    flags: {}
+    _id: Yadr8OmscLYBMhgA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Yadr8OmscLYBMhgA'
+  - type: text
+    name: Bourriche à crabes
+    description: >-
+      <p>Un panier ajouré doté d'un clapet retient de petites créatures tout en
+      laissant passer l'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 52
+      - 52
+    drawn: false
+    flags: {}
+    _id: rj2GjzSzhB09fwry
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.rj2GjzSzhB09fwry'
+  - type: text
+    name: Nasse à poissons
+    description: >-
+      <p>Une entrée en entonnoir laisse pénétrer les poissons et rend leur
+      sortie difficile.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 53
+      - 53
+    drawn: false
+    flags: {}
+    _id: mcyKD72wjQdCE29f
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.mcyKD72wjQdCE29f'
+  - type: text
+    name: Harpons de pêche
+    description: >-
+      <p>Des pointes à hampe et leurs lignes sont conçues pour accrocher et
+      ramener des prises.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 54
+      - 54
+    drawn: false
+    flags: {}
+    _id: Pm0S68UoreMRb9o5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Pm0S68UoreMRb9o5'
+  - type: text
+    name: Perches de halage
+    description: >-
+      <p>De longues perches permettent de pousser une embarcation ou d'atteindre
+      un objet hors de portée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 55
+      - 55
+    drawn: false
+    flags: {}
+    _id: Vi7XCudivg8pJFj6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Vi7XCudivg8pJFj6'
+  - type: text
+    name: Radeau de fortune
+    description: >-
+      <p>Des flotteurs liés soutiennent une petite charge ; une répartition
+      inégale le rend instable.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 56
+      - 56
+    drawn: false
+    flags: {}
+    _id: 6cExQj6TtOxJYaIM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.6cExQj6TtOxJYaIM'
+  - type: text
+    name: Ancre de barque
+    description: >-
+      <p>Une masse reliée à une chaîne ou une corde tient une embarcation contre
+      le courant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 57
+      - 57
+    drawn: false
+    flags: {}
+    _id: BA0QCFKSCCaDnWpz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.BA0QCFKSCCaDnWpz'
+  - type: text
+    name: Bouée de liège
+    description: >-
+      <p>Un flotteur attaché à une ligne indique la position d'un objet
+      immergé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 58
+      - 58
+    drawn: false
+    flags: {}
+    _id: d4pKLMQVzqShb1F1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.d4pKLMQVzqShb1F1'
+  - type: text
+    name: Fûts de résine
+    description: >-
+      <p>Une substance collante sert au calfatage et au traitement du cuir ;
+      elle durcit lentement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 59
+      - 59
+    drawn: false
+    flags: {}
+    _id: mgOhRzMoYKpcL8Nd
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.mgOhRzMoYKpcL8Nd'
+  - type: text
+    name: Graisse d'atelier
+    description: >-
+      <p>Une graisse destinée aux essieux réduit les frottements et laisse des
+      traces visibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 60
+      - 60
+    drawn: false
+    flags: {}
+    _id: XJ6lbz82oskhI1o6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.XJ6lbz82oskhI1o6'
+  - type: text
+    name: Poudre de craie
+    description: >-
+      <p>Une poudre claire révèle les empreintes, marque une surface ou dessine
+      des repères.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 61
+      - 61
+    drawn: false
+    flags: {}
+    _id: xgZIfKBr1qolRZhA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.xgZIfKBr1qolRZhA'
+  - type: text
+    name: Pigments de guerre
+    description: >-
+      <p>Des couleurs minérales se mélangent à l'huile ; certaines sont
+      immédiatement reconnaissables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 62
+      - 62
+    drawn: false
+    flags: {}
+    _id: mwKV5JBfUH3u2hxB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.mwKV5JBfUH3u2hxB'
+  - type: text
+    name: Sacs de farine
+    description: >-
+      <p>Une poudre fine se disperse à la moindre secousse et conserve les
+      empreintes sur une surface sombre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 63
+      - 63
+    drawn: false
+    flags: {}
+    _id: CAlaVXmLlSHqPazR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.CAlaVXmLlSHqPazR'
+  - type: text
+    name: Outres de cuir
+    description: >-
+      <p>Souples et fermées par un lien, elles transportent des liquides sans
+      récipient rigide.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 64
+      - 64
+    drawn: false
+    flags: {}
+    _id: BsepUm5Q1HgLLxA7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.BsepUm5Q1HgLLxA7'
+  - type: text
+    name: Gourdes percées
+    description: >-
+      <p>Une fuite régulière goutte sur le sol et permet de suivre le
+      déplacement du récipient.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 65
+      - 65
+    drawn: false
+    flags: {}
+    _id: bHn5p2PYY60ZxEuU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.bHn5p2PYY60ZxEuU'
+  - type: text
+    name: Mortier d'apothicaire
+    description: >-
+      <p>Un bol épais permet de broyer des ingrédients et de distinguer leur
+      texture.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 66
+      - 66
+    drawn: false
+    flags: {}
+    _id: bH8flt4R3trn48ab
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.bH8flt4R3trn48ab'
+  - type: text
+    name: Alambic de gobelin
+    description: >-
+      <p>Des conduits, joints et récipients séparent les liquides selon leur
+      volatilité ; l'appareil est fragile.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 67
+      - 67
+    drawn: false
+    flags: {}
+    _id: aFGjvVfz7vQZtukz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.aFGjvVfz7vQZtukz'
+  - type: text
+    name: Pompe manuelle
+    description: >-
+      <p>Un piston aspire ou refoule l'eau via un tuyau ; le débit dépend de
+      l'effort fourni.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 68
+      - 68
+    drawn: false
+    flags: {}
+    _id: BaKeHWEofWBEl433
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.BaKeHWEofWBEl433'
+  - type: text
+    name: Compresseur gobelin
+    description: >-
+      <p>Une machine d'atelier produit de l'air sous pression et vibre avant de
+      fonctionner correctement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 69
+      - 69
+    drawn: false
+    flags: {}
+    _id: tb06FgJSDbltMztR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.tb06FgJSDbltMztR'
+  - type: text
+    name: Tuyau flexible
+    description: >-
+      <p>Un conduit armé relie deux équipements ; il peut dévier un écoulement
+      dans sa longueur disponible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 70
+      - 70
+    drawn: false
+    flags: {}
+    _id: UD57iqRy5yR9quaB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.UD57iqRy5yR9quaB'
+  - type: text
+    name: Jauge à flotteur
+    description: >-
+      <p>Une tige graduée indique la quantité de liquide présente dans une cuve
+      inaccessible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 71
+      - 71
+    drawn: false
+    flags: {}
+    _id: XtDPI9CQNTPWl610
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.XtDPI9CQNTPWl610'
+  - type: text
+    name: Soupape sifflante
+    description: >-
+      <p>Une valve évacue la pression excédentaire ; son bruit varie selon le
+      débit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 72
+      - 72
+    drawn: false
+    flags: {}
+    _id: RUoKRWJ1xPnGkEBQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.RUoKRWJ1xPnGkEBQ'
+  - type: text
+    name: Mécanisme d'horlogerie
+    description: >-
+      <p>Un ressort et des roues dentées commandent un mouvement répétitif tant
+      que le ressort reste tendu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 73
+      - 73
+    drawn: false
+    flags: {}
+    _id: 92qaceEzbesF4lRo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.92qaceEzbesF4lRo'
+  - type: text
+    name: Manivelle de portail
+    description: >-
+      <p>Une transmission ouvre progressivement un lourd panneau ; plusieurs
+      tours sont nécessaires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 74
+      - 74
+    drawn: false
+    flags: {}
+    _id: 8aKtv8MuqtxobGeR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.8aKtv8MuqtxobGeR'
+  - type: text
+    name: Passerelle pivotante
+    description: >-
+      <p>Un tablier tourne autour d'un axe et dessert alternativement deux
+      plateformes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 75
+      - 75
+    drawn: false
+    flags: {}
+    _id: q3Ybudda8DiO9ULC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.q3Ybudda8DiO9ULC'
+  - type: text
+    name: Plateforme de monte-charge
+    description: >-
+      <p>Une cabine ouverte monte et descend entre deux niveaux ; elle accepte
+      une charge limitée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 76
+      - 76
+    drawn: false
+    flags: {}
+    _id: pK8lokhYyGWk6Fts
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.pK8lokhYyGWk6Fts'
+  - type: text
+    name: Convoyeur à rouleaux
+    description: >-
+      <p>Des cylindres rapprochés facilitent le déplacement horizontal des
+      caisses lourdes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 77
+      - 77
+    drawn: false
+    flags: {}
+    _id: ZgZVb4tdEp6kdGxl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.ZgZVb4tdEp6kdGxl'
+  - type: text
+    name: Cuve de teinture
+    description: >-
+      <p>Un bain colore les tissus ou les peaux immergés ; la teinte est
+      difficile à dissimuler ensuite.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 78
+      - 78
+    drawn: false
+    flags: {}
+    _id: Rd69LCY8SCGZ9RRg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Rd69LCY8SCGZ9RRg'
+  - type: text
+    name: Tonneau de goudron
+    description: >-
+      <p>Une matière visqueuse protège les coques et joints de l'humidité ; elle
+      adhère fortement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 79
+      - 79
+    drawn: false
+    flags: {}
+    _id: qP3Ra0qYuHikrRz6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.qP3Ra0qYuHikrRz6'
+  - type: text
+    name: Paniers de coquillages
+    description: >-
+      <p>Le contenu craque bruyamment sous les pas et peut être dispersé ou
+      trié.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 80
+      - 80
+    drawn: false
+    flags: {}
+    _id: kwKwNSepfybL16TF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.kwKwNSepfybL16TF'
+  - type: text
+    name: Tas d'ossements
+    description: >-
+      <p>Des os de tailles variées fournissent des pièces rigides, légères et
+      parfois reconnaissables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 81
+      - 81
+    drawn: false
+    flags: {}
+    _id: sGDU0DEMuEDCEz7e
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.sGDU0DEMuEDCEz7e'
+  - type: text
+    name: Râtelier d'armes
+    description: >-
+      <p>Les hampes et boucliers sont accessibles depuis un même côté ; le
+      support peut être déplacé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 82
+      - 82
+    drawn: false
+    flags: {}
+    _id: uNLYTSSkP692DdZc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.uNLYTSSkP692DdZc'
+  - type: text
+    name: Bouclier de palissade
+    description: >-
+      <p>Un panneau de bois épais se transporte à deux et se cale dans des
+      rainures prévues à cet effet.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 83
+      - 83
+    drawn: false
+    flags: {}
+    _id: WjvH9pbFyx38EHOT
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.WjvH9pbFyx38EHOT'
+  - type: text
+    name: Chaudron suspendu
+    description: >-
+      <p>Un grand récipient pivote sur une chaîne au-dessus d'un foyer ; son
+      contenu peut être transvasé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 84
+      - 84
+    drawn: false
+    flags: {}
+    _id: Y61JtdKEpCkdoM4v
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Y61JtdKEpCkdoM4v'
+  - type: text
+    name: Rigole de cuisine
+    description: >-
+      <p>Un canal peu profond évacue les eaux sales vers l'extérieur du
+      bâtiment.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 85
+      - 85
+    drawn: false
+    flags: {}
+    _id: Jfto8dCxHqHH4hZL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.Jfto8dCxHqHH4hZL'
+  - type: text
+    name: Brasero sur pieds
+    description: >-
+      <p>Un foyer métallique portable dispense chaleur et lumière ; ses pieds
+      sont peu stables sur sol incliné.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 86
+      - 86
+    drawn: false
+    flags: {}
+    _id: M8sB1vnb9KtZoim4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.M8sB1vnb9KtZoim4'
+  - type: text
+    name: Tuiles de couverture
+    description: >-
+      <p>Des éléments superposés se soulèvent séparément et laissent apparaître
+      les liteaux du toit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 87
+      - 87
+    drawn: false
+    flags: {}
+    _id: BNYWRS4SaoT1l3UL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.BNYWRS4SaoT1l3UL'
+  - type: text
+    name: Tonnelet à robinet
+    description: <p>Une petite vanne règle précisément le débit du liquide stocké.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 88
+      - 88
+    drawn: false
+    flags: {}
+    _id: hXlAKE5bCduQ9ot6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.hXlAKE5bCduQ9ot6'
+  - type: text
+    name: Plan de chantier
+    description: >-
+      <p>Un dessin taché indique conduits, structures et accès prévus ;
+      certaines annotations corrigent le projet initial.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 89
+      - 89
+    drawn: false
+    flags: {}
+    _id: ssc8zUrH9dHlhZe7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.ssc8zUrH9dHlhZe7'
+  - type: text
+    name: Registre de livraison
+    description: >-
+      <p>Les marques, dates et quantités permettent de vérifier où un matériel a
+      été déplacé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 90
+      - 90
+    drawn: false
+    flags: {}
+    _id: SRTQoTDJbxUPHUmT
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.SRTQoTDJbxUPHUmT'
+  - type: text
+    name: Serrure à combinaison
+    description: >-
+      <p>Un mécanisme à disques possède des repères usés par les manipulations
+      habituelles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 91
+      - 91
+    drawn: false
+    flags: {}
+    _id: tRAf2xdpuraP0UKo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.tRAf2xdpuraP0UKo'
+  - type: text
+    name: Piège de capture désarmé
+    description: >-
+      <p>Un dispositif de chasse démonté montre son ressort, ses attaches et ses
+      pièces réutilisables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 92
+      - 92
+    drawn: false
+    flags: {}
+    _id: vTg8jZGIzUewKBtk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.vTg8jZGIzUewKBtk'
+  - type: text
+    name: Balai de branchages
+    description: >-
+      <p>Il déplace poussière et petits débris ; les traces ainsi effacées
+      contrastent avec le reste du sol.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 93
+      - 93
+    drawn: false
+    flags: {}
+    _id: jD64ct2HtMd0wuoB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.jD64ct2HtMd0wuoB'
+  - type: text
+    name: Balance de négociant
+    description: >-
+      <p>Ses plateaux comparent des masses ; ses poids étalonnés permettent de
+      vérifier une cargaison.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 94
+      - 94
+    drawn: false
+    flags: {}
+    _id: PlSHdEAO5FBfl1Pn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.PlSHdEAO5FBfl1Pn'
+  - type: text
+    name: Tablettes d'argile fraîche
+    description: <p>La matière malléable conserve une empreinte jusqu'à son séchage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 95
+      - 95
+    drawn: false
+    flags: {}
+    _id: 0Ad4NYV2FZJi5CkG
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.0Ad4NYV2FZJi5CkG'
+  - type: text
+    name: Coffrage en bois
+    description: >-
+      <p>Les planches qui maintenaient une construction récente sont encore
+      assemblées par des chevilles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 96
+      - 96
+    drawn: false
+    flags: {}
+    _id: YZ9Jm7UYOw2QzsKg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.YZ9Jm7UYOw2QzsKg'
+  - type: text
+    name: Poulie de store
+    description: >-
+      <p>Le cordon fait monter ou descendre une toile qui règle lumière et
+      ventilation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 97
+      - 97
+    drawn: false
+    flags: {}
+    _id: 4Ui73ex0WvQnKORy
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.4Ui73ex0WvQnKORy'
+  - type: text
+    name: Seaux suspendus
+    description: >-
+      <p>Plusieurs récipients sont accrochés à une perche, prêts à être remplis
+      ou transportés ensemble.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 98
+      - 98
+    drawn: false
+    flags: {}
+    _id: 4PaGvBukPakwy0ei
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.4PaGvBukPakwy0ei'
+  - type: text
+    name: Bottes de roseaux
+    description: >-
+      <p>Des tiges sèches et creuses servent au tressage, au calage et au
+      passage de petites quantités d'air.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 99
+      - 99
+    drawn: false
+    flags: {}
+    _id: orhZkwK2dBD3xJgc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.orhZkwK2dBD3xJgc'
+  - type: text
+    name: Civière de campagne
+    description: >-
+      <p>Deux hampes et une toile solide répartissent une charge entre plusieurs
+      porteurs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 100
+      - 100
+    drawn: false
+    flags: {}
+    _id: wpZD4xsyqm6PLBu7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157549
+      modifiedTime: 1797197157549
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!jHR76hR7AiLweoGH.wpZD4xsyqm6PLBu7'
+_id: jHR76hR7AiLweoGH
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197157549
+  modifiedTime: 1797197157549
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!tables!jHR76hR7AiLweoGH'

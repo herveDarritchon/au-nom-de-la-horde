@@ -1,0 +1,2430 @@
+name: Warbound — Affordances — Animale
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_animale-icon.webp
+description: >-
+  <p><strong>Warbound · Animale · 1d100.</strong> Comportements, besoins,
+  rythmes et réactions de la faune.</p><p>Propositions MJ, à adapter au lieu et
+  à l’époque. Une entrée est une possibilité d’interaction, pas une solution
+  obligatoire. Les effets et coutumes spécifiques sont des adaptations, pas des
+  affirmations de lore officiel.</p>
+replacement: true
+displayRoll: true
+folder: RgA2g5rbrLPCAjWX
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  world:
+    warboundAffordance: true
+    warboundFamily: animale
+    warboundVersion: '1.0'
+formula: 1d100
+results:
+  - type: text
+    name: Raptor territorial
+    description: >-
+      <p>Il défend un secteur de chasse délimité par des traces et réagit
+      vivement aux intrusions proches du nid.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _id: lGd7pjvwGYkUBvxz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.lGd7pjvwGYkUBvxz'
+  - type: text
+    name: Raptor qui couve
+    description: >-
+      <p>Le parent reste près de sa ponte et privilégie la protection des œufs à
+      la poursuite lointaine.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _id: lrm35kbg1u4c6Kd2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.lrm35kbg1u4c6Kd2'
+  - type: text
+    name: Raptors en meute
+    description: >-
+      <p>Les individus communiquent par des cris et réagissent aux mouvements de
+      leurs congénères.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _id: 3FEbufwTg7ap3FYj
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.3FEbufwTg7ap3FYj'
+  - type: text
+    name: Jeune raptor séparé
+    description: >-
+      <p>Ses appels attirent parfois un adulte ; il cherche un abri plutôt qu'un
+      affrontement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _id: DflLAF3HaU7ZL3Af
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.DflLAF3HaU7ZL3Af'
+  - type: text
+    name: Sanglier tacheté
+    description: >-
+      <p>Il fouille le sol pour se nourrir et emprunte les mêmes passages entre
+      les broussailles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _id: rHsbCZO2ZlDj0okd
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.rHsbCZO2ZlDj0okd'
+  - type: text
+    name: Laie et marcassins
+    description: >-
+      <p>La femelle défend les petits ; la harde se disperse si elle dispose
+      d'une issue.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _id: mf62PR4ax1nX8RTw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.mf62PR4ax1nX8RTw'
+  - type: text
+    name: Vieux sanglier blessé
+    description: >-
+      <p>Il évite les terrains où il s'est blessé et laisse des traces
+      facilement reconnaissables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _id: K9Mc4bTJmMLSdtmK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.K9Mc4bTJmMLSdtmK'
+  - type: text
+    name: Sangliers au point d'eau
+    description: >-
+      <p>La harde revient à certaines heures et réagit aux odeurs étrangères
+      près de la mare.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _id: yTc3rJ8ES4Efypm9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.yTc3rJ8ES4Efypm9'
+  - type: text
+    name: Scorpide sous la roche
+    description: >-
+      <p>Il cherche l'ombre durant les fortes chaleurs et sort lorsque le sol se
+      refroidit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 9
+      - 9
+    drawn: false
+    flags: {}
+    _id: 9X79r4DY9irOY7GE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.9X79r4DY9irOY7GE'
+  - type: text
+    name: Scorpides juvéniles
+    description: >-
+      <p>Les petits occupent les interstices proches d'une zone de ponte ; leurs
+      mouvements révèlent ces refuges.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 10
+      - 10
+    drawn: false
+    flags: {}
+    _id: 85Z2tt9Tm6oVvOOR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.85Z2tt9Tm6oVvOOR'
+  - type: text
+    name: Scorpide en mue
+    description: >-
+      <p>Sa carapace récente est fragile ; il préfère rester dans une cache
+      protégée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 11
+      - 11
+    drawn: false
+    flags: {}
+    _id: MWBQvnwhTiTCWJ0v
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.MWBQvnwhTiTCWJ0v'
+  - type: text
+    name: Scorpide chasseur
+    description: >-
+      <p>Il reste immobile à l'affût et réagit surtout aux vibrations et
+      déplacements proches.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _id: BSZ3AHzjVkMbm1ue
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.BSZ3AHzjVkMbm1ue'
+  - type: text
+    name: Kodo domestiqué
+    description: >-
+      <p>Il répond aux habitudes de son conducteur, peut porter de lourdes
+      charges et hésite devant un passage instable.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 13
+      - 13
+    drawn: false
+    flags: {}
+    _id: HMhdFDVatRJV1QRz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.HMhdFDVatRJV1QRz'
+  - type: text
+    name: Kodo de caravane nerveux
+    description: >-
+      <p>L'odeur d'un prédateur ou un bruit inhabituel suffit à interrompre sa
+      marche.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 14
+      - 14
+    drawn: false
+    flags: {}
+    _id: ABtP88cap5WVWRFc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.ABtP88cap5WVWRFc'
+  - type: text
+    name: Troupeau de kodos sauvages
+    description: >-
+      <p>Il suit des itinéraires de pâture et de boisson ; ses déplacements
+      ouvrent de larges pistes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 15
+      - 15
+    drawn: false
+    flags: {}
+    _id: BOVpf8AzAmBWlVYe
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.BOVpf8AzAmBWlVYe'
+  - type: text
+    name: Kodo épuisé
+    description: >-
+      <p>Il refuse d'avancer sur une pente difficile mais accepte de suivre
+      après repos ou allègement du bât.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 16
+      - 16
+    drawn: false
+    flags: {}
+    _id: 0NPQPKSvM3R3ARfB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.0NPQPKSvM3R3ARfB'
+  - type: text
+    name: Kodo protecteur
+    description: >-
+      <p>Un adulte se place entre son petit et une menace ; il s'éloigne si le
+      petit peut suivre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 17
+      - 17
+    drawn: false
+    flags: {}
+    _id: psH7H6jASljx5eWx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.psH7H6jASljx5eWx'
+  - type: text
+    name: Loup de monte orc
+    description: >-
+      <p>Il connaît les ordres et les odeurs de son cavalier ; son comportement
+      change en présence d'un inconnu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 18
+      - 18
+    drawn: false
+    flags: {}
+    _id: yJjD6DBZOGOfWYBm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.yJjD6DBZOGOfWYBm'
+  - type: text
+    name: Loup pisteur
+    description: >-
+      <p>Il suit une odeur récente et marque ses hésitations lorsque plusieurs
+      pistes se croisent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 19
+      - 19
+    drawn: false
+    flags: {}
+    _id: hdv3jZzyEe4FbKGx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.hdv3jZzyEe4FbKGx'
+  - type: text
+    name: Meute de loups sauvages
+    description: >-
+      <p>Elle évalue une proie, communique à distance et peut renoncer face à
+      une résistance trop coûteuse.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 20
+      - 20
+    drawn: false
+    flags: {}
+    _id: rttG6UMkYvPGNELE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.rttG6UMkYvPGNELE'
+  - type: text
+    name: Loup affamé
+    description: >-
+      <p>Il s'intéresse aux restes de viande et évite les groupes qui ne lui
+      offrent aucune proie facile.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 21
+      - 21
+    drawn: false
+    flags: {}
+    _id: WAOKszoHEOxtdmRk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.WAOKszoHEOxtdmRk'
+  - type: text
+    name: Hyène des savanes
+    description: >-
+      <p>Elle surveille les carcasses et s'approche lorsque les concurrents
+      s'éloignent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 22
+      - 22
+    drawn: false
+    flags: {}
+    _id: n7W5Y3dv6s4NHAxh
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.n7W5Y3dv6s4NHAxh'
+  - type: text
+    name: Meute de hyènes
+    description: >-
+      <p>Les cris se répondent entre individus dispersés ; l'apparition d'une
+      ressource les rassemble.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 23
+      - 23
+    drawn: false
+    flags: {}
+    _id: kJfGedsiAYS3Kg4l
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.kJfGedsiAYS3Kg4l'
+  - type: text
+    name: Lion des plaines
+    description: >-
+      <p>Il chasse depuis un couvert et privilégie une cible isolée ; les
+      troupeaux le repèrent souvent avant les voyageurs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 24
+      - 24
+    drawn: false
+    flags: {}
+    _id: rftVbbWlMsLbvcwF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.rftVbbWlMsLbvcwF'
+  - type: text
+    name: Lionne et petits
+    description: >-
+      <p>Elle choisit les zones abritées et se méfie des êtres qui approchent de
+      sa tanière.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 25
+      - 25
+    drawn: false
+    flags: {}
+    _id: n5Qr3YM86oD4xxvl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.n5Qr3YM86oD4xxvl'
+  - type: text
+    name: Grand félin en chasse
+    description: >-
+      <p>Ses traces contournent les proies par les zones couvertes plutôt que
+      par leur trajet direct.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 26
+      - 26
+    drawn: false
+    flags: {}
+    _id: RIOJZkWnMH7BW8Ny
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.RIOJZkWnMH7BW8Ny'
+  - type: text
+    name: Guépard des Tarides
+    description: >-
+      <p>Il privilégie les espaces dégagés et interrompt une poursuite coûteuse
+      s'il perd sa cible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 27
+      - 27
+    drawn: false
+    flags: {}
+    _id: U9xMb8EsoZ0qbnJu
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.U9xMb8EsoZ0qbnJu'
+  - type: text
+    name: Zèbre de savane (zhévra)
+    description: >-
+      <p>Son troupeau s'écarte des dangers en ordre dispersé ; ses pistes
+      rejoignent les points d'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 28
+      - 28
+    drawn: false
+    flags: {}
+    _id: fr44hDWKkynHfQCH
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.fr44hDWKkynHfQCH'
+  - type: text
+    name: Trotteur des plaines
+    description: >-
+      <p>Ce grand oiseau coureur s'éloigne rapidement à découvert ; ses appels
+      renseignent sur la présence d'un groupe.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 29
+      - 29
+    drawn: false
+    flags: {}
+    _id: ptwroiZET78nI77X
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.ptwroiZET78nI77X'
+  - type: text
+    name: Trotteur gardant son nid
+    description: >-
+      <p>Il parade et menace avant de charger ; la présence de jeunes fixe sa
+      zone de défense.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 30
+      - 30
+    drawn: false
+    flags: {}
+    _id: s2dGVNB2xSeXpXM3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.s2dGVNB2xSeXpXM3'
+  - type: text
+    name: Gazelles en alerte
+    description: >-
+      <p>Plusieurs têtes se tournent vers la même direction avant la fuite
+      collective.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 31
+      - 31
+    drawn: false
+    flags: {}
+    _id: 5RFxm4ohdyYXv6Zh
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.5RFxm4ohdyYXv6Zh'
+  - type: text
+    name: Antilope solitaire
+    description: >-
+      <p>Elle suit une ligne de fuite vers un terrain dégagé dès qu'elle repère
+      un mouvement menaçant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 32
+      - 32
+    drawn: false
+    flags: {}
+    _id: j5VTOJaw0XJ0fcYl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.j5VTOJaw0XJ0fcYl'
+  - type: text
+    name: Tortue marine
+    description: >-
+      <p>Elle retourne à l'eau si elle dispose d'un trajet libre et se protège
+      sous sa carapace lorsqu'elle est coincée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 33
+      - 33
+    drawn: false
+    flags: {}
+    _id: jFkvJIXlnFbYg8Qe
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.jFkvJIXlnFbYg8Qe'
+  - type: text
+    name: Tortue qui vient pondre
+    description: >-
+      <p>Ses traces relient la mer à une zone sableuse ; son comportement varie
+      selon l'heure et la fréquentation de la plage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 34
+      - 34
+    drawn: false
+    flags: {}
+    _id: AV5LvA4Uwfla73WH
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.AV5LvA4Uwfla73WH'
+  - type: text
+    name: Crocilisque à l'affût
+    description: >-
+      <p>Il se confond avec la surface près des berges et préfère les accès
+      faciles à l'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 35
+      - 35
+    drawn: false
+    flags: {}
+    _id: pX70adq4GfGTZ4q4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.pX70adq4GfGTZ4q4'
+  - type: text
+    name: Crocilisque au soleil
+    description: >-
+      <p>Il se réchauffe sur une rive dégagée et regagne généralement l'eau s'il
+      se sent menacé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 36
+      - 36
+    drawn: false
+    flags: {}
+    _id: cBYu5If8t2YHGLKU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.cBYu5If8t2YHGLKU'
+  - type: text
+    name: Crocilisques autour d'une carcasse
+    description: >-
+      <p>Les individus se disputent la nourriture et se surveillent
+      mutuellement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 37
+      - 37
+    drawn: false
+    flags: {}
+    _id: OEEjZJXHu5lgCb1L
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.OEEjZJXHu5lgCb1L'
+  - type: text
+    name: Crabe côtier
+    description: >-
+      <p>Il se retire dans les fissures et transporte parfois de petits objets
+      organiques jusqu'à son refuge.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 38
+      - 38
+    drawn: false
+    flags: {}
+    _id: vmiJyxLY8EKKbiJm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.vmiJyxLY8EKKbiJm'
+  - type: text
+    name: Crabes de marée
+    description: >-
+      <p>Ils sortent des abris lorsque l'eau recule et disparaissent à mesure
+      qu'elle remonte.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 39
+      - 39
+    drawn: false
+    flags: {}
+    _id: ibZnJn7sEnQq67Rp
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.ibZnJn7sEnQq67Rp'
+  - type: text
+    name: Crabe géant
+    description: >-
+      <p>Ses pinces puissantes peuvent saisir des objets ; il protège surtout
+      les abris et ressources qu'il occupe.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 40
+      - 40
+    drawn: false
+    flags: {}
+    _id: lKEAsX401Stp7hZl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.lKEAsX401Stp7hZl'
+  - type: text
+    name: Banc de poissons
+    description: >-
+      <p>Les mouvements collectifs changent brusquement lorsqu'un prédateur ou
+      un obstacle perturbe l'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 41
+      - 41
+    drawn: false
+    flags: {}
+    _id: e2ruEZIvkUv4j51k
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.e2ruEZIvkUv4j51k'
+  - type: text
+    name: Poisson attiré par les insectes
+    description: >-
+      <p>Il se rassemble sous les zones où des insectes tombent à l'eau,
+      révélant certains courants.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 42
+      - 42
+    drawn: false
+    flags: {}
+    _id: 4Dpz43ZJPgGp1Ch0
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.4Dpz43ZJPgGp1Ch0'
+  - type: text
+    name: Poissons des cavernes
+    description: >-
+      <p>Ils suivent les vibrations de l'eau plus que la lumière et se
+      rassemblent autour des apports alimentaires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 43
+      - 43
+    drawn: false
+    flags: {}
+    _id: U1c4gTUug4SAHCFy
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.U1c4gTUug4SAHCFy'
+  - type: text
+    name: Murène de récif
+    description: >-
+      <p>Elle occupe une fente rocheuse et jaillit surtout vers les proies qui
+      passent tout près.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 44
+      - 44
+    drawn: false
+    flags: {}
+    _id: PF92F9UcU6IS307P
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.PF92F9UcU6IS307P'
+  - type: text
+    name: Requin côtier
+    description: >-
+      <p>Il suit des proies et des signaux olfactifs ; sa présence modifie les
+      déplacements des autres poissons.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 45
+      - 45
+    drawn: false
+    flags: {}
+    _id: OfK90pYOu91J9L3U
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.OfK90pYOu91J9L3U'
+  - type: text
+    name: Raie des fonds sableux
+    description: >-
+      <p>Elle se dissimule sous le sable et s'éloigne si le fond est perturbé à
+      proximité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 46
+      - 46
+    drawn: false
+    flags: {}
+    _id: ADokJadPw9Nm8AAg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.ADokJadPw9Nm8AAg'
+  - type: text
+    name: Tortue de rivière massive
+    description: >-
+      <p>Elle fréquente les eaux calmes et peut faire obstacle dans un chenal
+      étroit sans chercher à combattre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 47
+      - 47
+    drawn: false
+    flags: {}
+    _id: nTylao3bObqzu9Dw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.nTylao3bObqzu9Dw'
+  - type: text
+    name: Mouettes opportunistes
+    description: >-
+      <p>Elles suivent les pêcheurs et les embarcations susceptibles de laisser
+      de la nourriture.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 48
+      - 48
+    drawn: false
+    flags: {}
+    _id: Q24GA3ob7DAUopLl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.Q24GA3ob7DAUopLl'
+  - type: text
+    name: Vautours en cercle
+    description: >-
+      <p>Leur rassemblement indique une ressource ou une créature affaiblie,
+      sans en préciser la nature.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 49
+      - 49
+    drawn: false
+    flags: {}
+    _id: aY6AEVun1x7FrWgw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.aY6AEVun1x7FrWgw'
+  - type: text
+    name: Vautour posé
+    description: <p>Il attend à distance d'une carcasse tant qu'un prédateur la défend.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 50
+      - 50
+    drawn: false
+    flags: {}
+    _id: ukiJbeB3vW3zVVJ2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.ukiJbeB3vW3zVVJ2'
+  - type: text
+    name: Faucon de chasse
+    description: >-
+      <p>Il revient au leurre ou au perchoir s'il a été dressé ; ses réactions
+      révèlent ce qu'il aperçoit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 51
+      - 51
+    drawn: false
+    flags: {}
+    _id: Zg2Tn5AxRn5M146F
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.Zg2Tn5AxRn5M146F'
+  - type: text
+    name: Aigle des falaises
+    description: >-
+      <p>Il utilise les courants ascendants et rejoint régulièrement un perchoir
+      dominant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 52
+      - 52
+    drawn: false
+    flags: {}
+    _id: D2pgQxMYB8UlgzxX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.D2pgQxMYB8UlgzxX'
+  - type: text
+    name: Hibou nocturne
+    description: >-
+      <p>Ses appels changent lorsqu'il quitte son poste de chasse ou réagit à un
+      autre individu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 53
+      - 53
+    drawn: false
+    flags: {}
+    _id: cGb7E0IYtVT2NGQS
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.cGb7E0IYtVT2NGQS'
+  - type: text
+    name: Chauves-souris de caverne
+    description: >-
+      <p>Elles gagnent la sortie au crépuscule et signalent les perturbations de
+      leurs perchoirs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 54
+      - 54
+    drawn: false
+    flags: {}
+    _id: zOJSKx9u9Zj6sdaw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.zOJSKx9u9Zj6sdaw'
+  - type: text
+    name: Chauve-souris géante
+    description: >-
+      <p>Elle réagit aux sons et utilise des passages hauts dans les cavités ;
+      elle évite les encombrements.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 55
+      - 55
+    drawn: false
+    flags: {}
+    _id: UQ37PXY9sDNgSiNL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.UQ37PXY9sDNgSiNL'
+  - type: text
+    name: Vol d'oiseaux migrateurs
+    description: >-
+      <p>Leur trajectoire suit des ressources et des reliefs saisonniers ; elle
+      indique une direction générale, pas une destination certaine.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 56
+      - 56
+    drawn: false
+    flags: {}
+    _id: VZ5AT9df04rFPttW
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.VZ5AT9df04rFPttW'
+  - type: text
+    name: Corbeaux curieux
+    description: >-
+      <p>Ils inspectent les objets inhabituels et déplacent parfois les petites
+      choses laissées sans surveillance.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 57
+      - 57
+    drawn: false
+    flags: {}
+    _id: WTvQRTueKsC6RTdK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.WTvQRTueKsC6RTdK'
+  - type: text
+    name: Perroquet domestiqué
+    description: >-
+      <p>Il reproduit certains sons familiers et s'agite à l'approche de
+      personnes qu'il connaît.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 58
+      - 58
+    drawn: false
+    flags: {}
+    _id: yFhvoqZXQSRqqBSo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.yFhvoqZXQSRqqBSo'
+  - type: text
+    name: Poules de ferme
+    description: >-
+      <p>Elles se regroupent autour des nourrisseurs habituels et alertent le
+      voisinage en cas de perturbation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 59
+      - 59
+    drawn: false
+    flags: {}
+    _id: ZzyF8DYO0BnQfIds
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.ZzyF8DYO0BnQfIds'
+  - type: text
+    name: Coq agressif
+    description: >-
+      <p>Il défend sa cour et se manifeste avant de laisser passer un
+      inconnu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 60
+      - 60
+    drawn: false
+    flags: {}
+    _id: AyPaPPkNAhsmeGZz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.AyPaPPkNAhsmeGZz'
+  - type: text
+    name: Rat de réserve
+    description: >-
+      <p>Il emprunte les mêmes ouvertures et laisse des fragments rongés sur ses
+      trajets.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 61
+      - 61
+    drawn: false
+    flags: {}
+    _id: XctxJLDYgWjRTj9s
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.XctxJLDYgWjRTj9s'
+  - type: text
+    name: Colonie de rats
+    description: >-
+      <p>Elle quitte les espaces inondés ou enfumés et se replie vers les
+      cavités accessibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 62
+      - 62
+    drawn: false
+    flags: {}
+    _id: rElL4fUvImpCc2LC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.rElL4fUvImpCc2LC'
+  - type: text
+    name: Souris des champs
+    description: >-
+      <p>Ses galeries relient les herbes aux stocks de graines et trahissent de
+      petits espaces creux.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 63
+      - 63
+    drawn: false
+    flags: {}
+    _id: HdNpLOpnOFdwGtTx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.HdNpLOpnOFdwGtTx'
+  - type: text
+    name: Lièvre de plaine
+    description: <p>Il se fige avant de prendre la fuite vers un couvert connu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 64
+      - 64
+    drawn: false
+    flags: {}
+    _id: 6R5Ddogc8ihcAAbY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.6R5Ddogc8ihcAAbY'
+  - type: text
+    name: Renard de lisière
+    description: >-
+      <p>Il prospecte les déchets et suit des trajets discrets entre les
+      abris.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 65
+      - 65
+    drawn: false
+    flags: {}
+    _id: BQ0WANFE0p63hzEO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.BQ0WANFE0p63hzEO'
+  - type: text
+    name: Ours des forêts
+    description: >-
+      <p>Il cherche nourriture et tranquillité ; il évite généralement une
+      confrontation qu'il peut contourner.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 66
+      - 66
+    drawn: false
+    flags: {}
+    _id: YHg6YvJZuZIehUOA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.YHg6YvJZuZIehUOA'
+  - type: text
+    name: Ourse et petits
+    description: >-
+      <p>Sa réaction dépend surtout de la distance entre l'intrus et ses
+      petits.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 67
+      - 67
+    drawn: false
+    flags: {}
+    _id: GMGlxcfnvUfrq87p
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.GMGlxcfnvUfrq87p'
+  - type: text
+    name: Sanglier géant de forêt
+    description: >-
+      <p>Il ouvre des passages dans les fourrés et retourne le sol sur ses lieux
+      de nourrissage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 68
+      - 68
+    drawn: false
+    flags: {}
+    _id: HyePDPPpXrS0L9EE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.HyePDPPpXrS0L9EE'
+  - type: text
+    name: Cerf aux aguets
+    description: >-
+      <p>Il interrompt son alimentation et oriente ses oreilles vers les bruits
+      inhabituels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 69
+      - 69
+    drawn: false
+    flags: {}
+    _id: TaBIPVTTwABgytuN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.TaBIPVTTwABgytuN'
+  - type: text
+    name: Chèvre de montagne
+    description: >-
+      <p>Elle gagne des corniches impraticables pour les grandes créatures ; ses
+      traces révèlent des appuis possibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 70
+      - 70
+    drawn: false
+    flags: {}
+    _id: tcFU87qnrrfFA6af
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.tcFU87qnrrfFA6af'
+  - type: text
+    name: Bélier domestique
+    description: >-
+      <p>Il connaît les itinéraires de son berger et hésite à quitter son
+      troupeau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 71
+      - 71
+    drawn: false
+    flags: {}
+    _id: jlNP5KCIfB7SWkSR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.jlNP5KCIfB7SWkSR'
+  - type: text
+    name: Moutons serrés
+    description: >-
+      <p>Le troupeau se regroupe face au danger et suit les congénères qui
+      ouvrent la marche.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 72
+      - 72
+    drawn: false
+    flags: {}
+    _id: zAPnF4cuBh9jOknn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.zAPnF4cuBh9jOknn'
+  - type: text
+    name: Cheval de garnison
+    description: >-
+      <p>Il reconnaît les routines de son cavalier et les bruits du camp ; un
+      équipement familier le rassure parfois.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 73
+      - 73
+    drawn: false
+    flags: {}
+    _id: GLzVyLntbUKP1teW
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.GLzVyLntbUKP1teW'
+  - type: text
+    name: Cheval échappé
+    description: >-
+      <p>Il revient volontiers vers ses congénères, son eau ou son lieu de
+      nourrissage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 74
+      - 74
+    drawn: false
+    flags: {}
+    _id: JvEPpQ1mhocoyb8R
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.JvEPpQ1mhocoyb8R'
+  - type: text
+    name: Mule de bât
+    description: >-
+      <p>Elle résiste aux ordres qui l'amènent sur un sol instable et garde en
+      mémoire un trajet familier.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 75
+      - 75
+    drawn: false
+    flags: {}
+    _id: o7pdRwF2SO5Z8nka
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.o7pdRwF2SO5Z8nka'
+  - type: text
+    name: Âne de marchand
+    description: >-
+      <p>Ses braiments portent loin lorsqu'il est isolé ou inquiet ; il
+      recherche ses habitudes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 76
+      - 76
+    drawn: false
+    flags: {}
+    _id: qpyx9PazPhhzBAfB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.qpyx9PazPhhzBAfB'
+  - type: text
+    name: Chien de garde
+    description: >-
+      <p>Il alerte sur les odeurs ou mouvements inconnus ; il se calme avec une
+      personne reconnue.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 77
+      - 77
+    drawn: false
+    flags: {}
+    _id: hBMqAssGFJXstwvB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.hBMqAssGFJXstwvB'
+  - type: text
+    name: Chien errant
+    description: >-
+      <p>Il suit les sources de nourriture et peut renseigner indirectement sur
+      les zones fréquentées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 78
+      - 78
+    drawn: false
+    flags: {}
+    _id: tEyzn1uUNJ1gbxe3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.tEyzn1uUNJ1gbxe3'
+  - type: text
+    name: Chien de troupeau
+    description: >-
+      <p>Il rassemble les bêtes selon les ordres appris et les sépare des
+      intrus.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 79
+      - 79
+    drawn: false
+    flags: {}
+    _id: N8MLJqgvupOfcuxe
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.N8MLJqgvupOfcuxe'
+  - type: text
+    name: Araignée de caverne
+    description: >-
+      <p>Les fils vibrent au contact d'une proie ou d'un intrus ; ils relient
+      les points d'ancrage de son territoire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 80
+      - 80
+    drawn: false
+    flags: {}
+    _id: pDxHR8lWArSvScTd
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.pDxHR8lWArSvScTd'
+  - type: text
+    name: Araignées regroupées
+    description: >-
+      <p>Elles occupent les zones où les insectes abondent et leurs toiles
+      signalent les endroits peu traversés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 81
+      - 81
+    drawn: false
+    flags: {}
+    _id: e19xS2JlUL0w81hI
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.e19xS2JlUL0w81hI'
+  - type: text
+    name: Insectes charognards
+    description: >-
+      <p>Ils colonisent les restes organiques et indiquent des zones riches en
+      déchets ou carcasses.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 82
+      - 82
+    drawn: false
+    flags: {}
+    _id: mUwXSZs8YYwGxLEz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.mUwXSZs8YYwGxLEz'
+  - type: text
+    name: Termites
+    description: >-
+      <p>Leurs galeries affaiblissent certains bois morts et révèlent des pièces
+      humides ou anciennes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 83
+      - 83
+    drawn: false
+    flags: {}
+    _id: 952MFIf4QJSjqhUk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.952MFIf4QJSjqhUk'
+  - type: text
+    name: Fourmis en colonne
+    description: >-
+      <p>Elles suivent une piste olfactive entre un nid et une ressource ; les
+      obstacles dévient leur trajet.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 84
+      - 84
+    drawn: false
+    flags: {}
+    _id: Pk1wupx3Lkmz6vpg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.Pk1wupx3Lkmz6vpg'
+  - type: text
+    name: Guêpes sauvages
+    description: >-
+      <p>Elles défendent leur nid plus vigoureusement que les zones de
+      butinage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 85
+      - 85
+    drawn: false
+    flags: {}
+    _id: miEN832tVSQ9pCwW
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.miEN832tVSQ9pCwW'
+  - type: text
+    name: Abeilles de rucher
+    description: >-
+      <p>Elles se concentrent sur les fleurs et rejoignent la ruche par des
+      trajectoires répétées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 86
+      - 86
+    drawn: false
+    flags: {}
+    _id: 4v7nZlUArRrd4Yp7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.4v7nZlUArRrd4Yp7'
+  - type: text
+    name: Nuée de sauterelles
+    description: >-
+      <p>Elle se déplace selon les ressources végétales et le vent, attirant les
+      oiseaux insectivores.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 87
+      - 87
+    drawn: false
+    flags: {}
+    _id: RJctgaGllXzraBB5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.RJctgaGllXzraBB5'
+  - type: text
+    name: Serpent de roche
+    description: >-
+      <p>Il se chauffe sur les surfaces exposées et cherche rapidement une
+      fissure lorsqu'il est dérangé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 88
+      - 88
+    drawn: false
+    flags: {}
+    _id: 4TYlKMC3rrJaMmeJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.4TYlKMC3rrJaMmeJ'
+  - type: text
+    name: Serpent des marais
+    description: >-
+      <p>Il se déplace dans les zones humides et évite généralement les
+      vibrations importantes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 89
+      - 89
+    drawn: false
+    flags: {}
+    _id: 3I229DkCBPKqGOCq
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.3I229DkCBPKqGOCq'
+  - type: text
+    name: Lézard des terres sèches
+    description: >-
+      <p>Il alterne soleil et ombre ; sa fuite révèle les petites anfractuosités
+      proches.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 90
+      - 90
+    drawn: false
+    flags: {}
+    _id: b6psI55CBg0Z1xPe
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.b6psI55CBg0Z1xPe'
+  - type: text
+    name: Grenouilles du marais
+    description: >-
+      <p>Leurs chants s'interrompent lorsqu'un mouvement important trouble la
+      mare.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 91
+      - 91
+    drawn: false
+    flags: {}
+    _id: 1fmWKhzqJPf9cP5e
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.1fmWKhzqJPf9cP5e'
+  - type: text
+    name: Crapaud nocturne
+    description: >-
+      <p>Il se rassemble près des zones humides et chasse les insectes autour
+      des lumières.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 92
+      - 92
+    drawn: false
+    flags: {}
+    _id: YtKjRxOG3aazhXhZ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.YtKjRxOG3aazhXhZ'
+  - type: text
+    name: Vers fouisseurs
+    description: >-
+      <p>Leurs monticules signalent un sol meuble ou riche en matière
+      organique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 93
+      - 93
+    drawn: false
+    flags: {}
+    _id: jH4e4Zk6jxXmBtif
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.jH4e4Zk6jxXmBtif'
+  - type: text
+    name: Ver géant du sous-sol
+    description: >-
+      <p>Des vibrations précèdent ses émergences ; il suit préférentiellement
+      les couches de terrain meubles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 94
+      - 94
+    drawn: false
+    flags: {}
+    _id: yCJx0EozxtVlkSTj
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.yCJx0EozxtVlkSTj'
+  - type: text
+    name: Poulpe de récif
+    description: >-
+      <p>Il se retire dans les crevasses, manipule de petits objets et change
+      d'apparence selon son abri.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 95
+      - 95
+    drawn: false
+    flags: {}
+    _id: UUoiIdzUzguZkKtp
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.UUoiIdzUzguZkKtp'
+  - type: text
+    name: Jeune wyverne
+    description: >-
+      <p>Elle apprend à utiliser les ascendances et cherche des perchoirs sûrs ;
+      elle appelle si elle est isolée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 96
+      - 96
+    drawn: false
+    flags: {}
+    _id: K8QcSFoOVRTASpBe
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.K8QcSFoOVRTASpBe'
+  - type: text
+    name: Wyverne de monte dressée
+    description: >-
+      <p>Elle reconnaît les signaux de son maître et les zones habituelles
+      d'atterrissage ; sa charge influe sur son comportement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 97
+      - 97
+    drawn: false
+    flags: {}
+    _id: JVnLHv4Dg8VxDXtO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.JVnLHv4Dg8VxDXtO'
+  - type: text
+    name: Griffon de transport
+    description: >-
+      <p>Il réagit au harnachement, aux ordres appris et aux conditions de vol ;
+      un inconnu ne gagne pas automatiquement sa confiance.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 98
+      - 98
+    drawn: false
+    flags: {}
+    _id: NokijTzu3rPaNUwA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.NokijTzu3rPaNUwA'
+  - type: text
+    name: Chimère sauvage
+    description: >-
+      <p>Elle occupe un vaste territoire et se replie sur des hauteurs
+      difficiles d'accès ; ses mouvements sont visibles depuis la plaine.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 99
+      - 99
+    drawn: false
+    flags: {}
+    _id: FaxoNTzSAG6wVf4w
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.FaxoNTzSAG6wVf4w'
+  - type: text
+    name: Hippogriffe des bois
+    description: >-
+      <p>Il alterne repos en hauteur et recherche de nourriture ; les
+      perturbations de son domaine le rendent méfiant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 100
+      - 100
+    drawn: false
+    flags: {}
+    _id: CkEPtkrRV3bA9q1M
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157578
+      modifiedTime: 1797197157578
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!AQQv4397B4kWXOb2.CkEPtkrRV3bA9q1M'
+_id: AQQv4397B4kWXOb2
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197157578
+  modifiedTime: 1797197157578
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!tables!AQQv4397B4kWXOb2'

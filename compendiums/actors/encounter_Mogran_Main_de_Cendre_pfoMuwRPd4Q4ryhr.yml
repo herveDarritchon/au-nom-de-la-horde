@@ -1,0 +1,1474 @@
+name: Mogran Main-de-Cendre
+type: encounter
+img: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/halte-des-3-roches/Mogran_Main-de-Cendre.webp
+ownership:
+  default: 1
+  TjbWhMczNyKieD8D: 3
+prototypeToken:
+  disposition: 0
+  texture:
+    src: modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/halte-des-3-roches/Mogran_Main-de-Cendre.webp
+    anchorX: 0.5
+    anchorY: 0.5
+    fit: contain
+    scaleX: 1
+    scaleY: 1
+    tint: '#ffffff'
+    alphaThreshold: 0.75
+  name: Mogran Main-de-Cendre
+  displayName: 0
+  actorLink: false
+  width: 1
+  height: 1
+  depth: 1
+  lockRotation: false
+  rotation: 0
+  alpha: 1
+  displayBars: 0
+  bar1:
+    attribute: attributes.hp
+  bar2:
+    attribute: resources.mana
+  light:
+    negative: false
+    priority: 0
+    alpha: 0.5
+    angle: 360
+    bright: 0
+    color: null
+    coloration: 1
+    dim: 0
+    attenuation: 0.5
+    luminosity: 0.5
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    animation:
+      type: null
+      speed: 5
+      intensity: 5
+      reverse: false
+    darkness:
+      min: 0
+      max: 1
+  sight:
+    enabled: false
+    range: 0
+    angle: 360
+    visionMode: basic
+    color: null
+    attenuation: 0.1
+    brightness: 0
+    saturation: 0
+    contrast: 0
+  detectionModes: {}
+  occludable:
+    radius: 0
+  ring:
+    enabled: false
+    colors:
+      ring: null
+      background: null
+    effects: 1
+    subject:
+      scale: 1
+      texture: null
+  turnMarker:
+    mode: 1
+    animation: null
+    src: null
+    disposition: false
+  movementAction: null
+  flags: {}
+  randomImg: false
+  appendNumber: false
+  prependAdjective: false
+flags:
+  core:
+    sheetClass: cof2-business-is-business.COVendorSheet
+  cof2-business-is-business:
+    vendorGenerator:
+      levelMin: 1
+      levelMax: 5
+      series: expert
+      peoples:
+        - - Compendium.cof2-base.cof-2-base-items.Item.PnuTuNEpqapsNSXP
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.sjf4NnY1i9sAZp6d
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.y3nwd8cYX6tlafGq
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.8F72FIIbuOar5FEq
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.aCJgY50A8AjqTBAh
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.OyxuCyCG6FOjoobP
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.18FasattJI9iCZ1t
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.4jv9GNRY9bueOb1E
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.4xPAgHxhSOWw4Zwh
+          - false
+        - - Compendium.cof2-base.cof-2-base-items.Item.OFhNnwqqK0OjWaiO
+          - false
+        - - Compendium.cof2-warbound-campaign-content.items.Item.k5hPsJBWpex0nofr
+          - true
+    vendor:
+      people:
+        uuid: Item.k5hPsJBWpex0nofr
+        name: Orc
+        img: modules/cof2-warbound-campaign-content/assets/images/icons/races/coa-orc.webp
+        applied:
+          - target: for
+            value: 1
+          - target: agi
+            value: -1
+      mood: reserved
+      crafts:
+        - uuid: Compendium.cof2-advanced.voies.Item.d4c2793aafa132a7
+          name: Voie du marchand
+          img: modules/cof2-advanced/assets/voies/caravanier_voie.webp
+          rank: 3
+        - uuid: Compendium.cof2-advanced.voies.Item.08a1b9fa51210d54
+          name: Voie du façonneur
+          img: icons/tools/hand/awl.webp
+          rank: 1
+        - uuid: Compendium.cof2-advanced.voies.Item.a23ade5a4b7f03b5
+          name: Voie du lapidaire
+          img: icons/commodities/gems/gem-faceted-diamond-blue.webp
+          rank: 1
+      mode: trade
+      profile:
+        id: aftermath
+        name: Après la guerre
+        categories:
+          food:
+            pct: 250
+            zeroBase: 5
+          weapons:
+            pct: 60
+            zeroBase: 0
+          protections:
+            pct: 70
+            zeroBase: 0
+          healing:
+            pct: 200
+            zeroBase: 0
+          potions:
+            pct: 120
+            zeroBase: 0
+          poisons:
+            pct: 80
+            zeroBase: 0
+          tools:
+            pct: 150
+            zeroBase: 0
+          mounts:
+            pct: 150
+            zeroBase: 0
+          knowledge:
+            pct: 60
+            zeroBase: 0
+          precious:
+            pct: 120
+            zeroBase: 0
+      saleRate: 100
+      buyRate: 50
+    stockGenerator:
+      minItems: 10
+      maxItems: 30
+      level: 5
+      setting: classic
+      power: minor
+      categories:
+        common:
+          enabled: true
+          pct: 75
+        uncommon:
+          enabled: true
+          pct: 15
+        exceptional:
+          enabled: true
+          pct: 7
+        magic:
+          enabled: true
+          pct: 3
+_id: pfoMuwRPd4Q4ryhr
+system:
+  currentEffects: []
+  abilities:
+    agi:
+      superior: false
+      base: 0
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    con:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    for:
+      superior: false
+      base: 2
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    per:
+      superior: false
+      base: -1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    cha:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    int:
+      superior: false
+      base: 1
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    vol:
+      superior: false
+      base: 0
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+  attributes:
+    movement:
+      base: 10
+      unit: m
+      bonuses:
+        sheet: 0
+        effects: 0
+      ability: null
+      details: null
+      min: null
+      max: null
+    nc: 3
+    hp:
+      base: 50
+      value: 50
+      temp: null
+      max: 0
+      tempmax: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    tempDm: 0
+  combat:
+    init:
+      base: 10
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    def:
+      base: 18
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    dr:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    crit:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    melee:
+      base: 8
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    ranged:
+      base: 8
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+    magic:
+      base: 0
+      ability: null
+      details: null
+      unit: null
+      min: null
+      max: null
+      bonuses:
+        sheet: 0
+        effects: 0
+      formula: ''
+  magic: 0
+  pasteData: ''
+  details:
+    category: humanoid
+    size: medium
+    description:
+      private: ''
+      public: ''
+    notes:
+      private: ''
+      public: ''
+    languages: []
+    properties: ''
+  wealth:
+    gp:
+      value: 0
+    sp:
+      value: 0
+    cp:
+      value: 0
+  companion:
+    isCompanion: false
+    master: null
+    rank: 0
+items:
+  - folder: ebdf4e9e48451221
+    name: Deux pour le prix d'un
+    type: capacity
+    img: icons/environment/settlement/market-stall.webp
+    _id: ogUjnAHXFZ7Tfdnj
+    system:
+      description: >-
+        <p>Le caravanier ajoute son rang + 2 à tous les tests de négoce, de
+        marchandage ou d'évaluation. S'il dépense 1 PC, il divise par 2 le prix
+        d'un bien à l'achat.</p>
+      source: ''
+      origin: Le Compagnon du joueur
+      slug: deux-pour-le-prix-dun
+      gmNotes: ''
+      inGame: >-
+        <p>La dépense de 1 PC pour diviser par 2 le prix d'achat d'un bien n'est
+        pas automatisée.</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 3
+      frequency: none
+      charges:
+        current: null
+        max: null
+      properties:
+        spell: false
+      path: null
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.ogUjnAHXFZ7Tfdnj
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          type: buff
+          actionType: none
+          img: icons/svg/d20-highlight.svg
+          properties:
+            activable: false
+            enabled: true
+            temporary: false
+            visible: false
+            noManaCost: true
+            noChargesUsed: true
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.pfoMuwRPd4Q4ryhr.Item.ogUjnAHXFZ7Tfdnj
+              subtype: skill
+              target: cha
+              value: '@rang + 2'
+              apply: self
+              additionalInfos: négoce, marchandage, évaluation
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+    effects: []
+    sort: 100000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-business-is-business:
+        craftCapacity:
+          path: Compendium.cof2-advanced.voies.Item.d4c2793aafa132a7
+          capacity: Compendium.cof2-advanced.voies.Item.b2df6b39c87d264b
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.ogUjnAHXFZ7Tfdnj'
+  - folder: ebdf4e9e48451221
+    name: En réserve
+    type: capacity
+    img: icons/containers/bags/pack-leather-brown.webp
+    _id: 3P9hdQuutNLwKqMs
+    system:
+      description: >-
+        <p>Le caravanier a probablement ce qu'il lui faut en réserve, ou pas
+        loin. En ville, une fois par jour, il peut prétendre avoir (ou trouver
+        rapidement) un objet qui lui manque. Lancez [1d4° + CHA] : si le bien
+        recherché a une valeur en pa inférieure à cette somme, il l'a sur lui ou
+        le trouve en 5 min. Si le bien vaut jusqu'à 10 fois cette somme, il lui
+        faut 1 h. Cet argent n'est pas retranché à ses dépenses.</p>
+      source: ''
+      origin: Le Compagnon du joueur
+      slug: en-réserve
+      gmNotes: ''
+      inGame: >-
+        <p>Résolution narrative d'un objet trouvé en ville, une fois par jour :
+        non automatisée.</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 3
+      frequency: none
+      charges:
+        current: null
+        max: null
+      properties:
+        spell: false
+      path: null
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.3P9hdQuutNLwKqMs
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          type: buff
+          actionType: none
+          img: icons/svg/d20-highlight.svg
+          properties:
+            activable: false
+            enabled: true
+            temporary: false
+            visible: false
+            noManaCost: true
+            noChargesUsed: true
+          conditions:
+            - predicate: isLearned
+          modifiers: []
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+    effects: []
+    sort: 200000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-business-is-business:
+        craftCapacity:
+          path: Compendium.cof2-advanced.voies.Item.d4c2793aafa132a7
+          capacity: Compendium.cof2-advanced.voies.Item.a93f48e4a1496258
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.3P9hdQuutNLwKqMs'
+  - folder: ebdf4e9e48451221
+    name: Outils de qualité
+    type: capacity
+    img: icons/containers/bags/case-embossed-leather-tan.webp
+    _id: bni5BDkS49e2ue2w
+    system:
+      description: "<p>Le caravanier choisit un objet, puis un autre à chaque rang suivant, et lui applique le bonus indiqué selon sa nature\_:</p><p>Arme\_: augmente la plage de critique d’une arme de 1 point et +1d4° DM en cas de critique.</p><p>Armure\_: +1 en DEF et réduit de 1 la pénalité d’armure.</p><p>Vêtements\_: +3 aux choix en discrétion (tenue camouflage), aux tests de récupération (tenue confortable) ou aux tests de séduction/baratin (tenue de luxe).</p><p>Ces bonus peuvent se cumuler à ceux apportés par un objet magique si c’est le cas de l’équipement du PJ. S’il se sépare d’un outil de qualité (perdu ou vendu), il devra attendre de progresser de 2 niveaux avant de pouvoir s’en procurer un nouveau.</p>"
+      source: ''
+      origin: Le Compagnon du joueur
+      slug: outils-de-qualité
+      gmNotes: ''
+      inGame: >-
+        <p>Choix d'objets à améliorer parmi plusieurs branches
+        (arme/armure/vêtements), avec règle de remplacement en cas de perte :
+        non automatisé.</p>
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 3
+      frequency: none
+      charges:
+        current: null
+        max: null
+      properties:
+        spell: false
+      path: null
+      cost: -1
+      manaCost: -1
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.bni5BDkS49e2ue2w
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          type: buff
+          actionType: none
+          img: icons/svg/d20-highlight.svg
+          properties:
+            activable: false
+            enabled: true
+            temporary: false
+            visible: false
+            noManaCost: true
+            noChargesUsed: true
+          conditions:
+            - predicate: isLearned
+          modifiers: []
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+    effects: []
+    sort: 300000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-business-is-business:
+        craftCapacity:
+          path: Compendium.cof2-advanced.voies.Item.d4c2793aafa132a7
+          capacity: Compendium.cof2-advanced.voies.Item.4a8cffbe787e42bd
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.bni5BDkS49e2ue2w'
+  - folder: 955b61cf12203ff7
+    name: Apprenti façonneur
+    type: capacity
+    img: icons/tools/hand/needle-thread-spool.webp
+    _id: v5XrVlyreqTQsiFM
+    system:
+      description: >-
+        <p>Le personnage obtient un bonus égal au rang + 2 à tous les tests de
+        façonnage (AGI) et 3 rangs à répartir dans une ou plusieurs voies de
+        recettes (chaque recette doit obligatoirement nécessiter un test de
+        façonnage). De plus, il bénéficie de +3 aux tests destinés à comprendre
+        des mécanismes, crocheter des serrures ou désamorcer des pièges.</p>
+      source: ''
+      origin: Le Compagnon du joueur
+      slug: apprenti-façonneur
+      gmNotes: ''
+      inGame: >-
+        3 rangs à répartir dans une ou plusieurs voies de recettes de façonnage.
+        +3 aux tests destinés à comprendre des mécanismes, crocheter des
+        serrures ou désamorcer des pièges.
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 1
+      frequency: none
+      charges:
+        current: null
+        max: null
+      properties:
+        spell: false
+      path: null
+      cost: 1
+      manaCost: -1
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.v5XrVlyreqTQsiFM
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          type: buff
+          actionType: none
+          img: icons/svg/d20-highlight.svg
+          properties:
+            activable: false
+            enabled: true
+            temporary: false
+            visible: false
+            noManaCost: true
+            noChargesUsed: true
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.pfoMuwRPd4Q4ryhr.Item.v5XrVlyreqTQsiFM
+              subtype: skill
+              target: agi
+              value: '@rang + 2'
+              apply: self
+              additionalInfos: Tests de façonnage
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.pfoMuwRPd4Q4ryhr.Item.v5XrVlyreqTQsiFM
+              subtype: skill
+              target: all
+              value: '3'
+              apply: self
+              additionalInfos: >-
+                comprendre un mécanisme, crocheter une serrure, désamorcer un
+                piège
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+    effects: []
+    sort: 100000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-business-is-business:
+        craftCapacity:
+          path: Compendium.cof2-advanced.voies.Item.08a1b9fa51210d54
+          capacity: Compendium.cof2-advanced.voies.Item.e40e190423381623
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.v5XrVlyreqTQsiFM'
+  - folder: b7adec41849e2d79
+    name: Apprenti lapidaire
+    type: capacity
+    img: icons/commodities/gems/gem-raw-rough-purple.webp
+    _id: M3kdElNrIxSbKlYS
+    system:
+      description: >-
+        <p>Le personnage obtient un bonus égal au rang + 2 à tous les tests de
+        lapidage (PER) et 3 rangs à répartir dans une ou plusieurs voies de
+        recettes (chaque recette doit obligatoirement nécessiter un test de
+        lapidage). De plus, il bénéficie de +3 à tous les tests effectués pour
+        estimer la valeur d’un objet ou faire du commerce.</p>
+      source: ''
+      origin: Le Compagnon du joueur
+      slug: apprenti-lapidaire
+      gmNotes: ''
+      inGame: >-
+        3 rangs à répartir dans une ou plusieurs voies de recettes de lapidage.
+        +3 à tous les tests effectués pour estimer la valeur d’un objet ou faire
+        du commerce.
+      subtype: ''
+      actionType: none
+      learned: true
+      rank: 1
+      frequency: none
+      charges:
+        current: null
+        max: null
+      properties:
+        spell: false
+      path: null
+      cost: 1
+      manaCost: -1
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.M3kdElNrIxSbKlYS
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          type: buff
+          actionType: none
+          img: icons/svg/d20-highlight.svg
+          properties:
+            activable: false
+            enabled: true
+            temporary: false
+            visible: false
+            noManaCost: true
+            noChargesUsed: true
+          conditions:
+            - predicate: isLearned
+          modifiers:
+            - type: capacity
+              source: Actor.pfoMuwRPd4Q4ryhr.Item.M3kdElNrIxSbKlYS
+              subtype: skill
+              target: per
+              value: '@rang + 2'
+              apply: self
+              additionalInfos: Tests de lapidage
+              choiceGroup: 0
+            - type: capacity
+              source: Actor.pfoMuwRPd4Q4ryhr.Item.M3kdElNrIxSbKlYS
+              subtype: skill
+              target: all
+              value: '3'
+              apply: self
+              additionalInfos: estimer la valeur d'un objet, commerce
+              choiceGroup: 0
+          resolvers: []
+      allowLinkedCapacity: false
+      linkedCapacity: null
+      parentCapacity: null
+    effects: []
+    sort: 100000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-business-is-business:
+        craftCapacity:
+          path: Compendium.cof2-advanced.voies.Item.a23ade5a4b7f03b5
+          capacity: Compendium.cof2-advanced.voies.Item.7118d6403ea69c28
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.M3kdElNrIxSbKlYS'
+  - name: Tissu
+    type: equipment
+    img: modules/cof2-artisanat/assets/matieres/tissu.svg
+    system:
+      description: >-
+        <p>Lot de tissu, tiré de la laine.</p><p>Prix d'un lot : Forbidden
+        Lands, converti pièce à pièce.</p>
+      source: ''
+      origin: Dark Shadows
+      slug: tissu
+      tags: []
+      subtype: misc
+      martialCategory: ''
+      damagetype: ''
+      quantity:
+        current: 6
+        max: null
+        destroyIfEmpty: false
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 0
+        unit: kg
+      price:
+        value: 8
+        unit: pc
+      rarity: common
+      equipped: false
+      properties:
+        equipable: false
+        reloadable: false
+        stackable: true
+      usage:
+        oneHand: false
+        twoHand: false
+        preferOneHand: false
+      actions: []
+      gmNotes: ''
+      container: null
+      range: null
+    effects: []
+    sort: 5000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-artisanat:
+        matiere: tissu
+      cof2-custom-sheet: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+    _id: eKlwB1TYRxMlYoof
+    folder: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.eKlwB1TYRxMlYoof'
+  - name: Hache
+    type: equipment
+    img: icons/weapons/axes/axe-battle-black.webp
+    system:
+      description: ''
+      source: ''
+      origin: ''
+      slug: hache
+      tags: []
+      subtype: weapon
+      martialCategory: axe
+      damagetype: slashing
+      quantity:
+        current: 1
+        max: 1
+        destroyIfEmpty: false
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 1
+        unit: kg
+      price:
+        value: 6
+        unit: pa
+      rarity: common
+      equipped: false
+      properties:
+        equipable: true
+        reloadable: false
+        stackable: false
+      usage:
+        oneHand: true
+        twoHand: false
+        preferOneHand: false
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.0uFM8XfCiRAnjas3
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: melee
+          actionType: a
+          properties:
+            visible: false
+            enabled: false
+            activable: true
+            temporary: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isEquipped
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atc'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: 1d8 + @for
+              target:
+                type: none
+                number: '0'
+                scope: all
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              halfDmgOnSave: true
+              hasAttackSuccessThreshold: false
+          modifiers: []
+      range:
+        unit: ''
+        base: 0
+        ability: null
+        details: null
+        min: null
+        max: null
+        bonuses:
+          sheet: 0
+          effects: 0
+      gmNotes: ''
+      container: null
+    effects: []
+    sort: 100098
+    ownership:
+      default: 0
+      dkGm1qUrVLQeAKiY: 3
+      jIzGuOO5YsHUKjek: 3
+      NtWLwYh2n5cs6XtB: 3
+      lrkjhQ5x0RUWRHSa: 3
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-custom-sheet: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+      exportSource: null
+    _id: 0uFM8XfCiRAnjas3
+    folder: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.0uFM8XfCiRAnjas3'
+  - name: Antitoxine
+    type: equipment
+    img: icons/consumables/potions/potion-tube-corked-labeled-cyan.webp
+    system:
+      description: >-
+        <p>Un dé bonus aux tests de CON contre les poisons pendant une
+        heure.</p><p>Prix : Pathfinder 2, converti selon la règle du projet (po
+        en pa) (antidote inférieur, 3 po, Player Core 2 p.286).</p>
+      source: ''
+      origin: Dark Shadows
+      slug: antitoxine
+      tags: []
+      subtype: consumable
+      martialCategory: ''
+      damagetype: ''
+      quantity:
+        current: 5
+        max: null
+        destroyIfEmpty: true
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 0
+        unit: kg
+      price:
+        value: 3
+        unit: pa
+      rarity: common
+      equipped: false
+      properties:
+        equipable: false
+        reloadable: false
+        stackable: true
+      usage:
+        oneHand: false
+        twoHand: false
+        preferOneHand: false
+      actions: []
+      gmNotes: ''
+      container: null
+      range: null
+    effects: []
+    sort: 7000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-custom-sheet: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+    _id: T0nMmihPCLzG69PX
+    folder: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.T0nMmihPCLzG69PX'
+  - name: Cimeterre
+    type: equipment
+    img: icons/weapons/swords/scimitar-guard-red.webp
+    system:
+      description: ''
+      source: ''
+      origin: ''
+      slug: cimeterre
+      subtype: weapon
+      tags: []
+      martialCategory: longSword
+      damagetype: slashing
+      defense: null
+      magicalDefense: null
+      quantity:
+        current: 1
+        max: null
+        destroyIfEmpty: false
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 2
+        unit: kg
+      price:
+        value: 8
+        unit: pa
+      rarity: common
+      equipped: false
+      properties:
+        equipable: true
+        reloadable: false
+        stackable: false
+      usage:
+        oneHand: true
+        twoHand: false
+        preferOneHand: false
+      range:
+        base: 0
+        ability: null
+        details: null
+        unit: ''
+        min: null
+        max: null
+        bonuses:
+          sheet: 0
+          effects: 0
+        value: null
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.PN5k6kurDZLoYKbt
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: melee
+          actionType: a
+          properties:
+            visible: false
+            enabled: false
+            activable: true
+            temporary: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isEquipped
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atc'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: 1d8 + @for
+              target:
+                type: none
+                number: '0'
+                scope: all
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              halfDmgOnSave: true
+              hasAttackSuccessThreshold: false
+          modifiers: []
+      gmNotes: ''
+      container: null
+    effects: []
+    sort: 0
+    ownership:
+      default: 0
+      dkGm1qUrVLQeAKiY: 3
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-custom-sheet: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+      exportSource: null
+    _id: PN5k6kurDZLoYKbt
+    folder: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.PN5k6kurDZLoYKbt'
+  - name: Torche (x3)
+    type: equipment
+    img: icons/sundries/lights/torch-brown.webp
+    system:
+      description: >-
+        <p>Une torche ou une lanterne éclairent dans un rayon de 10 m pendant 1
+        h pour une torche ou 6 h pour une lanterne (1 dose d’huile).</p>
+      source: ''
+      origin: ''
+      slug: torche
+      tags: []
+      subtype: misc
+      martialCategory: paddedClothFur
+      damagetype: ''
+      quantity:
+        current: 3
+        max: null
+        destroyIfEmpty: false
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 0
+        unit: kg
+      price:
+        value: 1
+        unit: pa
+      rarity: common
+      equipped: false
+      properties:
+        equipable: false
+        reloadable: false
+        stackable: true
+      usage:
+        oneHand: false
+        twoHand: false
+        preferOneHand: false
+      actions: []
+      gmNotes: ''
+      container: null
+      range: null
+    effects: []
+    ownership:
+      default: 0
+      4gcOOjKurxbUr7TO: 3
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-custom-sheet:
+        lotSize: 3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    sort: 2200000
+    _id: M86T3dxwCfrdCbXi
+    folder: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.M86T3dxwCfrdCbXi'
+  - name: Pétoire
+    type: equipment
+    img: icons/weapons/guns/gun-topbarrel.webp
+    system:
+      description: >-
+        <p>Armes à poudre, soumises à l’autorisation du MJ, nécessite une action
+        limitée pour être rechargée</p>
+      source: ''
+      origin: ''
+      slug: petoire
+      tags: []
+      subtype: weapon
+      martialCategory: handCannon
+      damagetype: piercing
+      quantity:
+        current: 1
+        max: 1
+        destroyIfEmpty: false
+      charges:
+        current: 1
+        max: 1
+        destroyIfEmpty: false
+      weight:
+        value: 0
+        unit: kg
+      price:
+        value: 50
+        unit: pa
+      rarity: common
+      equipped: false
+      properties:
+        equipable: true
+        reloadable: true
+        stackable: false
+      usage:
+        oneHand: true
+        twoHand: false
+        preferOneHand: false
+      range:
+        base: 0
+        ability: null
+        details: null
+        unit: m
+        min: null
+        max: null
+        bonuses:
+          sheet: 0
+          effects: 0
+        value: 20
+      actions:
+        - source: Actor.pfoMuwRPd4Q4ryhr.Item.yHDITFEylRrvH8ms
+          indice: 0
+          label: ''
+          chatFlavor: ''
+          img: icons/svg/d20-highlight.svg
+          type: ranged
+          actionType: a
+          properties:
+            visible: false
+            enabled: false
+            activable: true
+            temporary: false
+            noManaCost: false
+            noChargesUsed: false
+          conditions:
+            - predicate: isEquipped
+          resolvers:
+            - type: attack
+              bonusDiceAdd: false
+              malusDiceAdd: false
+              skill:
+                formula: '@atd'
+                crit: ''
+                difficulty: '@cible.def'
+              dmg:
+                formula: 1d10
+              target:
+                type: none
+                number: '0'
+                scope: all
+              additionalEffect:
+                active: false
+                applyOn: success
+                statuses: []
+                duration: '0'
+                unit: round
+              halfDmgOnSave: true
+              hasAttackSuccessThreshold: false
+          modifiers: []
+      gmNotes: ''
+      container: null
+    effects: []
+    sort: 1100000
+    ownership:
+      default: 0
+      dkGm1qUrVLQeAKiY: 3
+      jIzGuOO5YsHUKjek: 3
+      NtWLwYh2n5cs6XtB: 3
+      lrkjhQ5x0RUWRHSa: 3
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-custom-sheet: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+      exportSource: null
+    _id: yHDITFEylRrvH8ms
+    folder: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.yHDITFEylRrvH8ms'
+  - name: Carquois de flèches
+    type: equipment
+    img: icons/weapons/ammunition/arrows-fletching.webp
+    system:
+      description: ''
+      source: ''
+      origin: ''
+      slug: carquois-de-fleches
+      tags: []
+      subtype: misc
+      martialCategory: ''
+      damagetype: ''
+      quantity:
+        current: 80
+        max: 20
+        destroyIfEmpty: false
+      charges:
+        current: null
+        max: null
+        destroyIfEmpty: false
+      weight:
+        value: 0
+        unit: kg
+      price:
+        value: 3
+        unit: pa
+      rarity: common
+      equipped: false
+      properties:
+        equipable: false
+        reloadable: false
+        stackable: true
+      usage:
+        oneHand: false
+        twoHand: false
+        preferOneHand: false
+      actions: []
+      gmNotes: ''
+      container: null
+      range: null
+    effects: []
+    sort: 200000
+    ownership:
+      default: 0
+      dkGm1qUrVLQeAKiY: 3
+      jIzGuOO5YsHUKjek: 3
+      NtWLwYh2n5cs6XtB: 3
+      lrkjhQ5x0RUWRHSa: 3
+      TjbWhMczNyKieD8D: 3
+    flags:
+      cof2-custom-sheet:
+        lotSize: 20
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+      exportSource: null
+    _id: JT3LhuCXNbAA9jQ8
+    folder: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.JT3LhuCXNbAA9jQ8'
+  - folder: ZU8jQk7j2jqAuJbV
+    name: Orc
+    type: feature
+    img: modules/cof2-warbound-campaign-content/assets/images/icons/races/coa-orc.webp
+    _id: k5hPsJBWpex0nofr
+    system:
+      description: >-
+        <blockquote><p><span><strong>« Tenir. Imposer sa présence. Frapper plus
+        brutalement que l’adversaire. »</strong></span></p></blockquote><p
+        class="MsoNormal"><span style="mso-ansi-language:FR">Les Orcs de
+        Warbound sont des survivants de Draenor qui ont échappé à la corruption
+        démoniaque et cherchent à bâtir une nouvelle patrie. Leur identité
+        mécanique repose sur l’endurance, une violence maîtrisée qui peut
+        exploser au moment décisif, et une culture martiale qui varie selon les
+        clans et les individus.</span></p>
+      source: ''
+      origin: warbound
+      slug: ''
+      gmNotes: ''
+      subtype: people
+      modifiers:
+        - type: feature
+          source: Item.k5hPsJBWpex0nofr
+          subtype: ability
+          target: for
+          value: '1'
+          choiceGroup: 1
+          additionalInfos: ''
+          apply: self
+        - type: feature
+          source: Item.k5hPsJBWpex0nofr
+          subtype: ability
+          target: con
+          value: '1'
+          choiceGroup: 1
+          additionalInfos: ''
+          apply: self
+        - type: feature
+          source: Item.k5hPsJBWpex0nofr
+          subtype: ability
+          target: agi
+          value: '-1'
+          choiceGroup: 2
+          additionalInfos: ''
+          apply: self
+        - type: feature
+          source: Item.k5hPsJBWpex0nofr
+          subtype: ability
+          target: cha
+          value: '-1'
+          choiceGroup: 2
+          additionalInfos: ''
+          apply: self
+      paths:
+        - Item.m1jV9Cl6INROPREZ
+      capacities:
+        - Item.MJ3KDauouJXSsSED
+        - Item.1uh8CzK7ojxKJQho
+        - Item.Vknb84JVHRnwKiva
+    effects: []
+    sort: 0
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197241057
+      modifiedTime: 1797197241057
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!actors.items!pfoMuwRPd4Q4ryhr.k5hPsJBWpex0nofr'
+effects: []
+folder: 2mvfqti8MgWWAMR3
+sort: 100000
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197241057
+  modifiedTime: 1797197241057
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!actors!pfoMuwRPd4Q4ryhr'

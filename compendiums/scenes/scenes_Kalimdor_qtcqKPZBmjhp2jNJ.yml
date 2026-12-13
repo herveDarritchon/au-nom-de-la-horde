@@ -92,6 +92,16 @@ levels:
       levels: []
     sort: 0
     flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
     _key: '!scenes.levels!qtcqKPZBmjhp2jNJ.defaultLevel0000'
 lights: []
 notes: []
@@ -116,7 +126,7 @@ flags:
   baileywiki-landing-page:
     labelInterface: true
 _stats:
-  coreVersion: '14.367'
+  coreVersion: '14.371'
   systemId: co2
   systemVersion: 2.3.12
   createdTime: 1793022583184
@@ -129,5 +139,5 @@ navName: ''
 active: false
 navOrder: 0
 sort: 0
-templates: []
 _key: '!scenes!qtcqKPZBmjhp2jNJ'
+templates: []

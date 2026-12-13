@@ -1,0 +1,127 @@
+name: Borka — Dossier MJ
+folder: eGkdUDFAWcAnPGQD
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  cof2-warbound-campaign-content:
+    rocheSecheKey: pnj-borka
+    importedVersion: 1.0.0
+_id: NqoXip5E2kh0vxju
+pages:
+  - name: Portrait et histoire
+    type: text
+    sort: 0
+    text:
+      format: 1
+      content: >-
+        <p><img
+        src="modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-borka-illustration.webp"
+        alt="Borka"
+        style="max-width:420px;width:100%;height:auto"></p><h2>Borka</h2><p><strong>Race
+        :</strong> Orc</p><p><strong>Genre :</strong> Homme</p><p><strong>Âge
+        apparent :</strong> Âgé</p><p><strong>Fonction :</strong> Mineur
+        vétéran</p><h3>Portrait</h3><p>Vieux mineur orc voûté, barbe grise,
+        casque, pioche usée et lanterne.</p><p>Ancien mineur de Roche-Sèche,
+        témoin du sauvetage des six ouvriers par Mâche-Roc.</p><h3>Parcours
+        connu</h3><p>Borka travaille à Roche-Sèche depuis longtemps. Il était
+        présent lors du sauvetage de six mineurs bloqués par un éboulement :
+        Mâche-Roc a percé depuis une galerie parallèle pour ouvrir un passage.
+        Depuis, la machine a une place particulière dans la mémoire des
+        ouvriers. Borka fait partie de ceux qui frappent deux fois sur son
+        châssis avant de descendre au fond. Le départ de la foreuse pour
+        Orgrimmar le rend fier pour la Horde et amer pour la
+        mine.</p><h3>Objectif</h3><p>Qu’on respecte les travailleurs, la mémoire
+        du sauvetage et la machine qui leur a servi.</p><h3>À
+        interpréter</h3><p><em>« Ramenez-la-nous entière, hein ?
+        »</em></p><p><strong>Fiche Actor :</strong>
+        @UUID[Actor.XDUgmwxrLckYvXdm]{Borka}</p><p><strong>Lieu :</strong>
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{Mine de Roche-Sèche}</p>
+    _id: Vk2hzzOdomjnEpv5
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327403
+      modifiedTime: 1797197327403
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!NqoXip5E2kh0vxju.Vk2hzzOdomjnEpv5'
+  - name: Relations et secrets — MJ
+    type: text
+    sort: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Réservé au MJ</h2><h3>Informations connues</h3><p>Peut raconter
+        l’éboulement et expliquer l’importance sociale de Mâche-Roc. Rien
+        n’établit qu’il ait vu la substitution.</p><h3>Secrets / précautions de
+        continuité</h3><p>Aucune complicité connue. Borka est un témoin du
+        quotidien de la mine, non un oracle sur le complot. Il ne faut pas lui
+        prêter des indices qu’il n’a pas
+        obtenus.</p><h3>Relations</h3><ul><li>@UUID[Actor.Wf5WrvYdCfngIvwq]{Ragrah
+        Brise-Pic} — Connaît ses exigences et les conditions de travail.
+        (dossier
+        @UUID[JournalEntry.f0bge3VQIuvXJozj]{MJ})</li><li>@UUID[Actor.I49VmZanA2d5rtlc]{Moj’ka
+        Main-de-Graisse} — Reconnaît le mécanicien comme celui qui comprend la
+        foreuse. (dossier
+        @UUID[JournalEntry.TpJVg7OJKENxlIju]{MJ})</li><li>@UUID[Actor.iGDQZmtNHOGvl3fT]{Rukha}
+        — Lui confie son inquiétude au moment du départ. (dossier
+        @UUID[JournalEntry.92Jaaithkve53hqJ]{MJ})</li></ul><p>Consulter
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{le dossier de la mine} pour le
+        déroulé du vol de Mâche-Roc.</p>
+    _id: L8fHCBjA2fj6ZRwL
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327403
+      modifiedTime: 1797197327403
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!NqoXip5E2kh0vxju.L8fHCBjA2fj6ZRwL'
+categories: []
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197327403
+  modifiedTime: 1797197327403
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!NqoXip5E2kh0vxju'

@@ -1,0 +1,20 @@
+type: Actor
+folder: RA6kX1urXEwvf3Lf
+name: Cercle de la Pierre Brisée
+color: '#3d443f'
+sorting: a
+_id: TglSs6PL1VB1EuJM
+description: ''
+sort: 200000
+flags: {}
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197220498
+  modifiedTime: 1797197220571
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!TglSs6PL1VB1EuJM'

@@ -1,0 +1,20 @@
+type: JournalEntry
+folder: null
+name: Temp
+color: null
+sorting: a
+_id: 29n3AV1nSjbbSbXb
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197436205
+  modifiedTime: 1797197436205
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!29n3AV1nSjbbSbXb'

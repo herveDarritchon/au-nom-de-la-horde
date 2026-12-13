@@ -2,7 +2,7 @@ folder: mFjmSR0rCp0W3bgK
 name: Attaque Kolkar
 _id: uzphzarC0uT2jRX9
 navigation: false
-thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-SD-dsyDV5tQt1UFT3QsoZw.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-Q2fTHuBfbWEe_y0l2oh6iQ.webp
 width: 1672
 height: 941
 padding: 0.25
@@ -672,6 +672,16 @@ levels:
       levels: []
     sort: 0
     flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
     _key: '!scenes.levels!uzphzarC0uT2jRX9.defaultLevel0000'
 lights: []
 notes: []
@@ -3880,11 +3890,11 @@ flags:
   baileywiki-landing-page:
     labelInterface: true
 _stats:
-  coreVersion: '14.369'
+  coreVersion: '14.371'
   systemId: co2
   systemVersion: 2.3.12
   createdTime: 1794780378040
-  modifiedTime: 1794780378064
+  modifiedTime: 1797197066107
   lastModifiedBy: TjbWhMczNyKieD8D
   compendiumSource: null
   duplicateSource: null

@@ -95,6 +95,16 @@ levels:
       levels: []
     sort: 0
     flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
     _key: '!scenes.levels!bHOtETzPJHvH4IiV.defaultLevel0000'
 lights: []
 notes:
@@ -303,7 +313,7 @@ flags:
   wall-height:
     advancedVision: true
 _stats:
-  coreVersion: '14.369'
+  coreVersion: '14.371'
   systemId: co2
   systemVersion: 2.3.12
   createdTime: 1794780378060

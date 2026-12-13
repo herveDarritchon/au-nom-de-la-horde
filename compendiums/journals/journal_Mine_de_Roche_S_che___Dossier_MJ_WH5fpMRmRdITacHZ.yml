@@ -1,0 +1,146 @@
+name: Mine de Roche-Sèche — Dossier MJ
+folder: eGkdUDFAWcAnPGQD
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  cof2-warbound-campaign-content:
+    rocheSecheKey: mine-roche-seche
+    importedVersion: 1.0.0
+_id: WH5fpMRmRdITacHZ
+pages:
+  - name: Secrets de la foreuse — MJ
+    type: text
+    sort: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Secret MJ — Le vol de Mâche-Roc</h2><p>Mâche-Roc, foreuse mécanique
+        gobeline, est réquisitionnée pour Orgrimmar. Elle a permis de sauver six
+        mineurs. Avant l’arrivée des PJ,
+        <strong>@UUID[Actor.CstdxSFwW0ijymgr]{Krosh}</strong> a fait substituer
+        à quatre caisses de composants quatre caisses lestées de pierres, contre
+        paiement d’un intermédiaire du Cercle de la Pierre Brisée. Krosh n’en
+        est pas membre.</p><p>La vraie cargaison a quitté le secteur par
+        l’ancien chemin de service, après passage dans la réserve arrière et
+        enlèvement par une équipe extérieure. Les Kolkar ne sont pas impliqués
+        dans ce vol.</p><p><strong>Indices :</strong>
+        @UUID[Actor.I49VmZanA2d5rtlc]{Moj’ka} n’a pas participé au chargement
+        final ; pesées modifiées ; treuil utilisé durant la nuit ; marques de
+        roues sur l’ancien chemin ; richesse inexpliquée de Krosh.</p><p>Les
+        joueurs peuvent découvrir la substitution à la mine même. Le vol est
+        déjà réalisé et ne dépend pas d’un événement de route
+        imposé.</p><p><strong>Liens utiles :</strong>
+        </p><ul><li>@UUID[JournalEntry.f0bge3VQIuvXJozj]{Ragrah Brise-Pic} —
+        Contremaîtresse générale
+        (@UUID[Actor.Wf5WrvYdCfngIvwq]{Actor})</li><li>@UUID[JournalEntry.TpJVg7OJKENxlIju]{Moj’ka
+        Main-de-Graisse} — Mécanicien de Mâche-Roc
+        (@UUID[Actor.I49VmZanA2d5rtlc]{Actor})</li><li>@UUID[JournalEntry.LTqyGnqj7sthbpmB]{Krosh
+        Pèse-Charge} — Responsable des cargaisons et bordereaux
+        (@UUID[Actor.CstdxSFwW0ijymgr]{Actor})</li><li>@UUID[JournalEntry.92Jaaithkve53hqJ]{Rukha}
+        — Cheffe des convoyeurs
+        (@UUID[Actor.iGDQZmtNHOGvl3fT]{Actor})</li><li>@UUID[JournalEntry.NqoXip5E2kh0vxju]{Borka}
+        — Mineur vétéran
+        (@UUID[Actor.XDUgmwxrLckYvXdm]{Actor})</li><li>@UUID[JournalEntry.awzLezii4coZp6id]{Brazzik
+        Main-Froide} — Ingénieur du Cartel Baille-Fonds
+        (@UUID[Actor.88OlVryzhUQaGTG5]{Actor})</li></ul><p></p>
+    _id: vQ0h7b126iMOXrra
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327401
+      modifiedTime: 1797197327401
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!WH5fpMRmRdITacHZ.vQ0h7b126iMOXrra'
+  - name: Présentation et personnel
+    type: text
+    sort: 0
+    text:
+      format: 1
+      content: >-
+        <h2>Mine de Roche-Sèche — La Sèche</h2><p><img
+        src="modules/cof2-warbound-campaign-content/assets/images/illustrations/coa-mine-de-roche-seche.webp"
+        alt="Mine de Roche-Sèche"
+        style="max-width:100%;height:auto"></p><p><strong>Statut :</strong>
+        création de campagne Warbound, non lieu officiel de WoW Classic. Petite
+        mine et carrière de la Horde au sud de la Vallée des Épreuves, vers
+        Sen’jin.</p><p><strong>Population :</strong> environ 60 personnes selon
+        les rotations. Orcs, Trolls sombrelance et quelques spécialistes
+        gobelins.</p><p><strong>Production :</strong> pierre de construction,
+        granulats, cuivre et petites veines ferrugineuses ; front du Dos-Noir,
+        particulièrement dur.</p><p>Cour de chargement, forge et atelier,
+        cantine, baraquements, bureau des registres, infirmerie, citerne, enclos
+        des kodos, réserve de poudre et galeries.</p><p>La mine sert à
+        construire un foyer durable pour la nouvelle Horde. Il n’y a
+        <strong>pas</strong> de menace surnaturelle cachée dans ses
+        galeries.</p><h3>Les
+        habitants</h3><ul><li>@UUID[JournalEntry.f0bge3VQIuvXJozj]{Ragrah
+        Brise-Pic} — Contremaîtresse générale
+        (@UUID[Actor.Wf5WrvYdCfngIvwq]{Actor})</li><li>@UUID[JournalEntry.TpJVg7OJKENxlIju]{Moj’ka
+        Main-de-Graisse} — Mécanicien de Mâche-Roc
+        (@UUID[Actor.I49VmZanA2d5rtlc]{Actor})</li><li>@UUID[JournalEntry.LTqyGnqj7sthbpmB]{Krosh
+        Pèse-Charge} — Responsable des cargaisons et bordereaux
+        (@UUID[Actor.CstdxSFwW0ijymgr]{Actor})</li><li>@UUID[JournalEntry.92Jaaithkve53hqJ]{Rukha}
+        — Cheffe des convoyeurs
+        (@UUID[Actor.iGDQZmtNHOGvl3fT]{Actor})</li><li>@UUID[JournalEntry.NqoXip5E2kh0vxju]{Borka}
+        — Mineur vétéran
+        (@UUID[Actor.XDUgmwxrLckYvXdm]{Actor})</li><li>@UUID[JournalEntry.awzLezii4coZp6id]{Brazzik
+        Main-Froide} — Ingénieur du Cartel Baille-Fonds
+        (@UUID[Actor.88OlVryzhUQaGTG5]{Actor})</li></ul>
+    _id: TWCa5BR9l9Hsr1NY
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327401
+      modifiedTime: 1797197327401
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!WH5fpMRmRdITacHZ.TWCa5BR9l9Hsr1NY'
+categories: []
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197327401
+  modifiedTime: 1797197327401
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!WH5fpMRmRdITacHZ'

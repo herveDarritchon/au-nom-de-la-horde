@@ -1,0 +1,504 @@
+folder: hceti2JfggrQc0p5
+name: Medley-2
+_id: sxwe6igqjj1dQEyf
+sounds:
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/A_Place_to_Call_Home_feat._%40AuroraMusic.ogg
+    name: A Place To Call Home Feat @auroramusic
+    _id: cKVZaxHbiLtd8zdR
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.cKVZaxHbiLtd8zdR'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/A_Thousand_Years_of_War_-_Part_One_-_Two_Bright_Lights.ogg
+    name: A Thousand Years Of War Part One Two Bright Lights
+    _id: n4kwhPowYWhNPPYW
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.n4kwhPowYWhNPPYW'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/A_Thousand_Years_of_War_-_Part_Three_-_Shadow_and_Light.ogg
+    name: A Thousand Years Of War Part Three Shadow And Light
+    _id: VpRjulUIlbOZzeER
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.VpRjulUIlbOZzeER'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/A_Thousand_Years_of_War_-_Part_Two_-_The_Emerald_Star.ogg
+    name: A Thousand Years Of War Part Two The Emerald Star
+    _id: O8RcEiUvBLhDcV56
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.O8RcEiUvBLhDcV56'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/A_Toast_to_15_Years.ogg
+    name: A Toast To 15 Years
+    _id: iiCS1YDkrk8qNihU
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.iiCS1YDkrk8qNihU'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Arthas_My_Son_-_Herman_Li_Wrath_of_the_Lich_King_Cover.ogg
+    name: Arthas My Son Herman Li Wrath Of The Lich King Cover
+    _id: eYfvkOIyX67pmw9S
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.eYfvkOIyX67pmw9S'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Arthas_My_Son_-_Mike_Shinoda_Wrath_of_the_Lich_King_Cover.ogg
+    name: Arthas My Son Mike Shinoda Wrath Of The Lich King Cover
+    _id: 7Q100vL1Q94v4NEX
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.7Q100vL1Q94v4NEX'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Azeroth_Housing_Soundtrack_World_of_Warcraft.ogg
+    name: Azeroth Housing Soundtrack World Of Warcraft
+    _id: ajYZm0KuoMAEgB1B
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.ajYZm0KuoMAEgB1B'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Battle_for_Azeroth_-_The_Music_of_Warbringers_Azshara.ogg
+    name: Battle For Azeroth The Music Of Warbringers Azshara
+    _id: Js4ojI300GIcP91j
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.Js4ojI300GIcP91j'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Burning_Crusade_Classic_-_An_Ode_to_Returning_Heroes.ogg
+    name: Burning Crusade Classic An Ode To Returning Heroes
+    _id: 85nq1hpqPwhYWNza
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.85nq1hpqPwhYWNza'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Chilling_Sounds_of_Azeroth_World_of_Warcraft.ogg
+    name: Chilling Sounds Of Azeroth World Of Warcraft
+    _id: 315G1tRFfQxlqtTR
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.315G1tRFfQxlqtTR'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Dragonflight_Original_Soundtrack_World_of_Warcraft.ogg
+    name: Dragonflight Original Soundtrack World Of Warcraft
+    _id: BAfPU6OwgwTsm3Og
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.BAfPU6OwgwTsm3Og'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Fear_the_Fel_Reaver_ft._%40Venjent.ogg
+    name: Fear The Fel Reaver Ft @venjent
+    _id: n1mtZTzatkas3875
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.n1mtZTzatkas3875'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Guardian_Spirits_of_Pandaria.ogg
+    name: Guardian Spirits Of Pandaria
+    _id: HxTCZ6BEI0BjzmxW
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.HxTCZ6BEI0BjzmxW'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Halfhill_EDM_Track_WoW_Remix.ogg
+    name: Halfhill Edm Track Wow Remix
+    _id: HabljdHzfFsyfAuc
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.HabljdHzfFsyfAuc'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Lament_of_the_Highborne.ogg
+    name: Lament Of The Highborne
+    _id: HcOB4SCV53E4v3rl
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.HcOB4SCV53E4v3rl'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Music_from_Battle_for_Azeroth_-_Rise_of_Azshara.ogg
+    name: Music From Battle For Azeroth Rise Of Azshara
+    _id: vEYcmB0z8CLbvvvP
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.vEYcmB0z8CLbvvvP'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Music_from_Battle_for_Azeroth_-_Tides_of_Vengeance.ogg
+    name: Music From Battle For Azeroth Tides Of Vengeance
+    _id: BEMjrHOavuvuySDL
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.BEMjrHOavuvuySDL'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Music_from_Battle_for_Azeroth_-_Visions_of_N_Zoth.ogg
+    name: Music From Battle For Azeroth Visions Of N Zoth
+    _id: rJ28tgV51veCZQ69
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.rJ28tgV51veCZQ69'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Music_from_Shadowlands_-_Chains_of_Domination.ogg
+    name: Music From Shadowlands Chains Of Domination
+    _id: Fy6VI3mMtUerqgsh
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.Fy6VI3mMtUerqgsh'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Music_from_Shadowlands_-_Eternity_s_End.ogg
+    name: Music From Shadowlands Eternity S End
+    _id: zoq2TzQSRwbD5WeH
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.zoq2TzQSRwbD5WeH'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Music_from_Warbringers_-_Jaina.ogg
+    name: Music From Warbringers Jaina
+    _id: 0tdcPuoCQsMwlpGz
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.0tdcPuoCQsMwlpGz'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Music_from_Warbringers_-_Sylvanas.ogg
+    name: Music From Warbringers Sylvanas
+    _id: xp19qnaPhXrwVEla
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.xp19qnaPhXrwVEla'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Shadowlands_Lo-Fi_Remix_-_Ardenweald_Eevee.ogg
+    name: Shadowlands Lo Fi Remix Ardenweald Eevee
+    _id: 3oAoIhvTj6nHtYVj
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.3oAoIhvTj6nHtYVj'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Shadowlands_Lo-Fi_Remix_-_Bastion_Bishop_Nehru.ogg
+    name: Shadowlands Lo Fi Remix Bastion Bishop Nehru
+    _id: ANccuYAW9dwnHbFo
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.ANccuYAW9dwnHbFo'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Shadowlands_Lo-Fi_Remix_-_Maldraxxus_Casiio.ogg
+    name: Shadowlands Lo Fi Remix Maldraxxus Casiio
+    _id: CfmrrN8hGSeRH7YX
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.CfmrrN8hGSeRH7YX'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Shadowlands_Lo-Fi_Remix_-_Revendreth_Josh_Carter.ogg
+    name: Shadowlands Lo Fi Remix Revendreth Josh Carter
+    _id: tQ5uC47LuDpQnrrm
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.tQ5uC47LuDpQnrrm'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Shadowlands_Lo-Fi_Remixes_-_4-Hour_Compilation.ogg
+    name: Shadowlands Lo Fi Remixes 4 Hour Compilation
+    _id: cLNsjwHPR7scyQdg
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.cLNsjwHPR7scyQdg'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Tavern_Music_Soundtrack_World_of_Warcraft.ogg
+    name: Tavern Music Soundtrack World Of Warcraft
+    _id: oNKOj3S3fuUHHtAS
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.oNKOj3S3fuUHHtAS'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/The_Smooth_Goblin_Jazz_of_Undermine_d_World_of_Warcraft.ogg
+    name: The Smooth Goblin Jazz Of Undermine D World Of Warcraft
+    _id: EIUTuoRozrjZDR5P
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.EIUTuoRozrjZDR5P'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/The_Tomb_of_Sargeras_-_Part_Four_-_Standing_Alone.ogg
+    name: The Tomb Of Sargeras Part Four Standing Alone
+    _id: drfr6AdsnUxeQqKC
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.drfr6AdsnUxeQqKC'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/The_Tomb_of_Sargeras_-_Part_One_-_The_Fate_of_Another.ogg
+    name: The Tomb Of Sargeras Part One The Fate Of Another
+    _id: BzvIsvYho7iSELzR
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.BzvIsvYho7iSELzR'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/The_Tomb_of_Sargeras_-_Part_Three_-_The_Tomb_s_Fury.ogg
+    name: The Tomb Of Sargeras Part Three The Tomb S Fury
+    _id: OmEGroNcNVoRhPtw
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.OmEGroNcNVoRhPtw'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/The_Tomb_of_Sargeras_-_Part_Two_-_Old_Friends.ogg
+    name: The Tomb Of Sargeras Part Two Old Friends
+    _id: 8qOMPbScwZsVu1gm
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.8qOMPbScwZsVu1gm'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/The_War_Within_Original_Soundtrack_World_of_Warcraft.ogg
+    name: The War Within Original Soundtrack World Of Warcraft
+    _id: i52ctaV2S8TC4OTT
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.i52ctaV2S8TC4OTT'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Video_Games_Live_360_video_WOW_-_Lament_of_the_Highborne.ogg
+    name: Video Games Live 360 Video Wow Lament Of The Highborne
+    _id: YEkiU7U5dErmrzhC
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.YEkiU7U5dErmrzhC'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Video_Games_Live_360_video_World_of_Warcraft_-_Legion_Trailer.ogg
+    name: Video Games Live 360 Video World Of Warcraft Legion Trailer
+    _id: Ytb5T0LsjRfNRPxW
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.Ytb5T0LsjRfNRPxW'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/WARPATH_World_of_Warcraft_-_Forever_AMV_Launch_Trailer.ogg
+    name: Warpath World Of Warcraft Forever Amv Launch Trailer
+    _id: 2tubntO5yqLFxysb
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.2tubntO5yqLFxysb'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Warcraft_Holiday_Music_Mix.ogg
+    name: Warcraft Holiday Music Mix
+    _id: PFl2ob9v5BsWhOWR
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.PFl2ob9v5BsWhOWR'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Watchers_On_The_Wall.ogg
+    name: Watchers On The Wall
+    _id: rrhGoFP8YInxnMRw
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.rrhGoFP8YInxnMRw'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/When_you_make_a_Fel-fueled_thumping_DnB_track_with_%40Venjent....ogg
+    name: When You Make A Fel Fueled Thumping Dnb Track With @venjent
+    _id: MDk5T66i2xR8xKvm
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.MDk5T66i2xR8xKvm'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/WoW_Esports_Anthem_Remix.ogg
+    name: Wow Esports Anthem Remix
+    _id: aUIoYeoWnkHZcIeZ
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.aUIoYeoWnkHZcIeZ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/WoW_Lofi_Beats_To_Chill_To_Waiting_for_BlizzCon.ogg
+    name: Wow Lofi Beats To Chill To Waiting For Blizzcon
+    _id: o2R9zjAM6Fb9KrhQ
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.o2R9zjAM6Fb9KrhQ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/WoW_Synthwave_Beats_to_Chill_To_Journey_to_BlizzCon.ogg
+    name: Wow Synthwave Beats To Chill To Journey To Blizzcon
+    _id: cuYzQhNMjHVrrZt8
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.cuYzQhNMjHVrrZt8'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/World_of_Warcraft_-_Battle_for_Azeroth_Main_Title_Before_the_Storm.ogg
+    name: World Of Warcraft Battle For Azeroth Main Title Before The Storm
+    _id: U8OUXdz1np9rFW9M
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.U8OUXdz1np9rFW9M'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/World_of_Warcraft_-_Forever_Original_Soundtrack.ogg
+    name: World Of Warcraft Forever Original Soundtrack
+    _id: 4TUsbKobQBBt4qS3
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.4TUsbKobQBBt4qS3'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/World_of_Warcraft_-_Shadowlands_Main_Title_Through_the_Roof_of_the_World.ogg
+    name: World Of Warcraft Shadowlands Main Title Through The Roof Of The World
+    _id: 8jk7ulzREIDgFji3
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.8jk7ulzREIDgFji3'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Music_Soundtracks_World_of_Warcraft/Wrath_of_the_Lich_King_Original_Soundtrack_World_of_Warcraft.ogg
+    name: Wrath Of The Lich King Original Soundtrack World Of Warcraft
+    _id: s6bGvLgcx4rK3OXc
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!sxwe6igqjj1dQEyf.s6bGvLgcx4rK3OXc'
+channel: music
+mode: 0
+playing: false
+sorting: a
+sort: 0
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags: {}
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797200232559
+  modifiedTime: 1797200232559
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!playlists!sxwe6igqjj1dQEyf'

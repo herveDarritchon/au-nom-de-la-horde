@@ -1,0 +1,453 @@
+name: La mine de Roche-Sèche — Dossier MJ
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+pages:
+  - _id: nbiTdRHQpsh63koR
+    name: 01 — Le lieu et son histoire
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <p><strong>DOSSIER DE CONTINUITÉ • CONFIDENTIEL
+        MJ</strong></p><p><em>Durotar • Au Nom de la Horde • Warbound
+        (COF2)</em></p><p><em>Consolidation des échanges de préparation du 2
+        septembre au 28 novembre 2026. Mise à jour : 29 novembre
+        2026.</em></p><p>Roche-Sèche, surnommée « la Sèche », est une mine en
+        activité au sud de Durotar, dans le secteur de la vallée des Épreuves et
+        du village de Sen’jin. Création propre à Warbound, elle participe à
+        l’effort de construction de la jeune Horde. C’est une exploitation
+        ordinaire, peuplée d’Orcs, de Trolls et de Gobelins. Elle n’abrite pas
+        une seconde menace surnaturelle.</p><h2>Le front du Dos-Noir</h2><p>Un
+        secteur de roche particulièrement dure, le front du Dos-Noir, freinait
+        l’exploitation. La foreuse gobeline <strong>Mâche-Roc</strong> a permis
+        de s’attaquer à cet obstacle. Sa réputation tient aussi au fait qu'il
+        n'y a pas eu de mort ou blessé depuis son arrivée contrairement à avant.
+        <strong>@UUID[Actor.NCPLhfMo4N80d8FV]{Borka}</strong> garde la mémoire
+        de cet événement.</p><p>La réquisition de la foreuse pour Orgrimmar est
+        mal vécue sur place : son départ ralentit le travail au Dos-Noir et
+        oblige à recourir davantage à la poudre, avec les risques associés. La
+        machine a donc une valeur concrète pour les ouvriers, indépendamment de
+        son importance pour la campagne.</p><h2>Organisation des
+        lieux</h2><ul><li><p><strong>Cour et enclos à kodos</strong> — Accueil
+        des attelages, circulation des convoyeurs et préparation des
+        transports.</p></li><li><p><strong>Entrepôt, atelier et bureau</strong>
+        — Stockage, entretien mécanique, gestion de l’exploitation et des
+        chargements.</p></li><li><p><strong>Baraquements, cantine et
+        infirmerie</strong> — Espaces de vie des
+        ouvriers.</p></li><li><p><strong>Carrières, galeries et ancien chemin de
+        service</strong> — Zones de travail ; le chemin de service est aussi lié
+        au secret du vol (voir « 05 — Le vol de Mâche-Roc [MJ]
+        »).</p></li></ul><p><em>Le plan exact, les effectifs et la date de
+        fondation ne sont pas retrouvés. Les fonctions des espaces ci-dessus
+        résument les lieux déjà nommés, sans créer de nouvelles salles.</em></p>
+      format: 1
+      markdown: ''
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.nbiTdRHQpsh63koR'
+  - _id: DiiPXZEyoKLZmoRk
+    name: 02 — Les personnages de la mine
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <p>Les six figures ci-dessous sont retrouvées dans les échanges. Les
+        informations confidentielles sont signalées ; les détails non documentés
+        ne sont pas complétés par de nouveaux traits.</p><h2>Ragrah
+        Brise-Pic</h2><p>Orque, contremaîtresse de Roche-Sèche. Elle dirige
+        l’exploitation et a supervisé le sauvetage des six mineurs du troisième
+        puits. Elle incarne les besoins concrets de la mine. Aucun rôle dans le
+        vol n’est établi.</p><h2>Moj’ka Main-de-Graisse</h2><p>Troll
+        sombrelance, mécanicien chargé de Mâche-Roc. Il entretient la foreuse et
+        connaît son fonctionnement. Il reste à Roche-Sèche : il n’appartient pas
+        au convoi. Ses éventuelles connaissances du prototype de Brazzik ne sont
+        pas établies.</p><h2>Krosh Pèse-Charge</h2><p>Orc, responsable des
+        cargaisons et des registres. Il reste à la
+        mine.</p><h2>Borka</h2><p>Vieux mineur, attaché à Mâche-Roc et
+        dépositaire du souvenir du sauvetage. Son rôle est de donner une
+        dimension humaine à la foreuse et à son départ. Son appartenance raciale
+        et sa participation personnelle au sauvetage ne sont pas confirmées dans
+        les éléments retrouvés.</p><h2>Brazzik Main-Froide</h2><p>Ingénieur
+        gobelin du Cartel Baille-Fonds, inventeur de Mâche-Roc. Les notes du 4
+        septembre le décrivent comme perfectionniste, froid et méthodique. Il ne
+        fait pas partie du convoi. Son installation permanente à Roche-Sèche
+        n’est pas établie. Une ancienne piste le lie au Dérivateur sismique
+        (voir « 05 — Le vol de Mâche-Roc [MJ] »).</p><h2>Rukha</h2><p>Maîtresse
+        des convois, responsable des attelages et de leurs équipes.
+        Expérimentée, honnête, pragmatique, attentive à ses gens et à ses kodos.
+        Elle ignore le vol. Elle commande le convoi, pas le détachement
+        d’escorte. Voir « 04 — Le convoi vers Tranchecolline » pour son
+        équipe.</p>
+      format: 1
+      markdown: ''
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.DiiPXZEyoKLZmoRk'
+  - _id: YnrJbTcgpVQugzx2
+    name: 03 — Mâche-Roc
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <h2>La foreuse</h2><p>Mâche-Roc est une foreuse mécanique de conception
+        gobeline, capable de travailler la roche dure et le métal. Elle a fait
+        ses preuves à Roche-Sèche. Officiellement, Orgrimmar la réquisitionne
+        pour poursuivre les excavations sous la capitale sans multiplier les
+        explosions. La foreuse n’est pas présentée aux ouvriers comme un objet
+        magique.</p>
+      format: 1
+      markdown: ''
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.YnrJbTcgpVQugzx2'
+  - _id: utEkLTvbknUD9bcK
+    name: 04 — Le convoi vers Tranchecolline
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <p>Mission : escorter depuis Roche-Sèche jusqu’à Tranchecolline une
+        cargaison stratégique réquisitionnée pour les travaux sous Orgrimmar.
+        Les PJ pensent protéger Mâche-Roc. Le second convoi les attend
+        indépendamment des conditions de leur arrivée à la
+        mine.</p><h2>Composition retenue les 26 et 28
+        novembre</h2><ul><li><strong>Rukha</strong> — Maîtresse des convois et
+        guide ; responsable des transports et de la sécurité de ses
+        attelages.</li><li><strong>Dorga Tire-Rêne</strong> — Péon orque,
+        conductrice calme et patiente, particulièrement à l’aise avec les
+        kodos.</li><li><strong>Zagra Poussière-Rouge</strong> — Péon orc,
+        conducteur débrouillard, sociable, bavard et
+        plaisantin.</li><li><strong>Grumek Gros-Bras</strong> — Péon orc,
+        manutentionnaire et garde, costaud, pragmatique, bourru et
+        taiseux.</li></ul><p>L’ensemble comprend un kodo lourd pour les quatre
+        caisses et un kodo de bât. Les quatre PNJ nommés ci-dessus sont les
+        convoyeurs ; les quatre PJ forment le détachement d’escorte distinct.
+        Les anciens effectifs à cinq convoyeurs, Gorvak Tient-la-Route et Jarkh
+        Dent-Cassée sont écartés par la sélection du 26 novembre. Les noms des
+        kodos et leur affectation détaillée restent à harmoniser (voir « 08 —
+        Points ouverts et sources »).</p><h2>Le détachement des
+        PJ</h2><ul><li><strong>Jazti de Buzet</strong> — Chef du détachement,
+        chargé de la sûreté ; Gornek lui a confié la
+        mission.</li><li><strong>Gurok Flèche-d’Os</strong> — Éclaireur du
+        groupe.</li><li><strong>Sorkez et Vol’kar</strong> — Autres membres du
+        détachement ; aucune fonction de voyage supplémentaire n’est retrouvée
+        comme décision ferme.</li></ul><h2>Les quatre caisses : contenu
+        déclaré</h2><ul><li><strong>Caisse 1</strong> — Moteur et
+        transmission</li><li><strong>Caisse 2</strong> — Tête de
+        forage</li><li><strong>Caisse 3</strong> —
+        Châssis</li><li><strong>Caisse 4</strong> — Tuyaux, accessoires et
+        pièces de rechange</li></ul><p><em>Le détail ci-dessus reconstitue le
+        manifeste à partir des résumés de septembre et novembre ; il ne
+        constitue pas la transcription d’un manifeste original
+        retrouvé.</em></p>
+      format: 1
+      markdown: ''
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.utEkLTvbknUD9bcK'
+  - _id: 0PTChYIQsX06KoBk
+    name: 05 — Le vol de Mâche-Roc [MJ]
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <blockquote><p><em>Directive du 26 novembre : ne pas amorcer l’enquête à
+        Roche-Sèche en rendant les PJ artificiellement méfiants. La priorité est
+        l’escorte. La substitution doit être révélée à Tranchecolline ;
+        l’enquête pourra suivre cette
+        découverte.</em></p></blockquote><h2>Vérité MJ : le vol est déjà
+        commis</h2><p>Avant l’arrivée des PJ, Krosh Pèse-Charge a contribué à
+        faire sortir les véritables éléments de la machine par l’ancien chemin
+        de service. Quatre caisses identiques, lestées de pierres, de remblai et
+        de rebuts métalliques, ont remplacé les caisses officielles. Il agit
+        pour l’argent, pas par adhésion idéologique établie. Rukha et le
+        détachement escortent donc un leurre sans le savoir.</p><p>Le Cercle de
+        la Pierre Brisée veut entraver les excavations sous Orgrimmar : il
+        redoute les conséquences des travaux dans un sous-sol tellurique et
+        volcanique dangereux. Son objectif de protection de la Horde n’innocente
+        pas ses méthodes. Le vol de Mâche-Roc appartient à ce fil rouge ; la
+        destination exacte des pièces et l’identité de l’intermédiaire ne sont
+        pas retrouvées.</p><h2>Krosh Pèse-Charge —
+        Complicité</h2><p><strong>Secret MJ :</strong> il a participé à la
+        substitution des quatre caisses contre de l’argent. Il a été acheté par
+        un intermédiaire du Cercle de la Pierre Brisée, sans connaître la
+        destination finale du matériel ni l’ensemble du complot.</p><h2>Indices
+        pour une enquête ultérieure</h2><p>Registre de chargement corrigé ;
+        sceaux récents ; utilisation nocturne du treuil ; traces de roues vers
+        l’ancien chemin de service ; argent suspect chez Krosh. Ces indices ont
+        été préparés, pas encore découverts en jeu. Leur localisation précise et
+        leurs modalités de découverte restent à vérifier.</p><h2>Le Dérivateur
+        sismique : ancienne piste MJ</h2><p>Les notes du 4 septembre décrivent
+        un prototype de Brazzik, cylindre de la taille d’un tonneau produisant
+        des ondes de résonance pour disloquer la pierre. En modifiant ses
+        fréquences, il pourrait servir d’arme tectonique contre des
+        fortifications ou des mines. Brazzik l’aurait emporté et dissimulé dans
+        Mâche-Roc avant de vendre la foreuse à la Horde. Le concept est
+        retrouvé, mais sa validation définitive, son état actuel et son rôle
+        exact dans la fraude ne sont pas confirmés. À ne pas révéler ni utiliser
+        comme fait acquis sans arbitrage.</p>
+      format: 1
+      markdown: ''
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.0PTChYIQsX06KoBk'
+  - _id: o9TIUl8Zo1c9s6Bj
+    name: 06 — Reprise de la campagne [MJ]
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <h2>Où reprendre la campagne</h2><p><strong>Établi en jeu</strong> — La
+        première partie, « Le mât rouge » et l’embuscade Kolkar, a été jouée.
+        Les PJ sont arrivés à Roche-Sèche pour prendre en charge le kodo lourd
+        et les quatre caisses.</p><p><strong>Préparation de la suite</strong> —
+        Départ vers Tranchecolline, voyage initial monotone et échanges avec les
+        convoyeurs. La harde de sangliers est provoquée volontairement par un
+        dispositif rituel à l’origine chamanique ; enquête facultative après la
+        ruée. Les détails de ce dispositif restent à finaliser. La halte des
+        Trois-Roches est préparée, mais son statut définitif n’est pas confirmé
+        dans tous les échanges.</p><p><strong>Tiragarde</strong> — La décision
+        du 28 novembre au soir établit que la patrouille est innocente : le
+        Cercle lui a signalé le convoi et sa composition (« deux trolls, un
+        orque et un elfe de sang »), sans intention d’attaque. Ne pas confondre
+        cette rencontre avec la fraude.</p><p><strong>Arrivée prévue</strong> —
+        Rapport à Takrin Cherche-voie, puis révélation du contenu des caisses à
+        Tranchecolline. Aucun résultat de cette scène n’est encore établi dans
+        les informations retrouvées.</p>
+      format: 1
+      markdown: ''
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.o9TIUl8Zo1c9s6Bj'
+  - _id: CJOFXwTwDEES3Vxp
+    name: 07 — Poussière ne rentre pas
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <p>Un jeune ouvrier est parti chercher de l’eau avec le vieux kodo
+        Poussière. Blessé après un effondrement dans une dépression, il est
+        resté au sol ; le kodo refuse de l’abandonner et deux scorpides rôdent.
+        Les PJ peuvent secourir l’ouvrier, éloigner les scorpides ou les
+        combattre, calmer Poussière et organiser leur retour. Les récompenses
+        sociales et la récupération de venin ou de chitine avaient été
+        envisagées. Rien n’établit que la scène a été jouée.</p>
+      format: 1
+      markdown: ''
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.CJOFXwTwDEES3Vxp'
+  - _id: JH0JnWRy0VL33Y7a
+    name: 08 — Points ouverts et sources
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      content: >-
+        <h2>À vérifier avant de figer le dossier</h2><p>Table originale des
+        douze rumeurs non retrouvée ; noms des attelages contradictoires
+        (Brise-Rangs ou Ruk pour le kodo lourd) ; affectation précise des
+        convoyeurs aux deux kodos ; récompense finale non validée (anciennes
+        propositions de 5 ou 10 po par PJ). Les fiches originales Foundry et les
+        documents S1/S2 complets n’ont pas pu être relus ici.</p><h2>Sources de
+        continuité</h2><p><em>Échanges du projet : 2–6 septembre (mine, foreuse,
+        fraude), 8 novembre (consolidation des PNJ), 26 novembre (état de partie
+        et sélection des convoyeurs), 28 novembre (arbitrages séance 2).
+        Extraits et synthèses de ces conversations retrouvés, pas de
+        transcription intégrale. Documents du projet consultés : Charte de
+        direction narrative, 14 octobre, §1–2 ; Vol’kar, v1.2, §III (création et
+        objectif du Cercle). Les arbitrages récents priment sur les anciens
+        cadrages.</em></p>
+      format: 1
+      markdown: ''
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197455129
+      modifiedTime: 1797197455129
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!yRiuvlgAtQwrUaWf.JH0JnWRy0VL33Y7a'
+folder: 29n3AV1nSjbbSbXb
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197455129
+  modifiedTime: 1797197464774
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: yRiuvlgAtQwrUaWf
+sort: 500000
+_key: '!journal!yRiuvlgAtQwrUaWf'

@@ -1,0 +1,92 @@
+name: Roche-Sèche
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+pages:
+  - _id: Fd8y5Q6RYeAMmwLN
+    name: Roche-Sèche — Fiche MJ
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><strong>AU NOM DE LA HORDE / WARBOUND</strong></p><p><strong>CONTEXTE
+        MJ :</strong> Reprise après l’embuscade des Kolkars. Prise en charge de
+        Mâche-Roc, puis départ vers Tranchecolline. Environ 5 à 10 min de
+        jeu.</p><h2>01 — Arrivée et accueil</h2><p><strong>À
+        LIRE</strong></p><blockquote><p>Au pied des falaises rouges de Durotar,
+        une trentaine de travailleurs orcs, trolls et gobelins s’affairent dans
+        une grande cour poussiéreuse, bordée de baraquements, d’une cantine,
+        d’entrepôts et d’ateliers. Les coups de pioche résonnent, les marteaux
+        frappent, les treuils grincent. L’air sent la poussière et la graisse
+        chaude.</p><p>Au centre de la cour, trois péons vérifient les sangles
+        des quatre grandes caisses cerclées de fer que porte un imposant kodo
+        lourd. Rukha s’avance vers toi, Jazti. « C’est toi qui commandes
+        l’escorte ? Viens, je te présente l’équipe.
+        »</p></blockquote><p><strong>MJ :</strong> Passer la main à Jazti.
+        Laisser les PJ poser leurs questions.</p><h2>02 — Prise en charge du
+        convoi</h2><p><strong>À JOUER</strong></p><blockquote><p>Rukha : « Ces
+        trois-là viennent avec nous. On s’occupe du gros kodo et du chargement.
+        Vous gardez votre kodo de bât et vous assurez notre protection.
+        »</p><p>Elle interpelle un péon qui passe : « Hé ! T’as vu Krosh, le
+        maître du chargement ? »</p><p>« Je sais pas, chef. Je l’ai pas vu.
+        »</p></blockquote><p><strong>MJ :</strong> Rukha hausse les épaules et
+        reprend la conversation. Krosh a participé à la substitution des caisses
+        ; ne pas souligner son absence.</p><h2>03 — Deux instants de
+        vie</h2><p><strong>À JOUER</strong></p><blockquote><p>Un jeune mineur
+        montre fièrement son premier morceau de minerai à Ragrah, la
+        contremaîtresse. « Pas mal pour une première journée. Garde-le,
+        celui-là. »</p></blockquote><p><strong>À
+        JOUER</strong></p><blockquote><p>Au moment du départ, Borka frappe
+        doucement du plat de la main sur une caisse. « Six gars. Cette machine
+        nous a sorti six gars de dessous la montagne. Prenez-en soin.
+        »</p></blockquote><h2>04 — Départ vers Tranchecolline</h2><p><strong>À
+        LIRE</strong></p><blockquote><p>Les deux kodos s’ébranlent. Derrière
+        vous, le bruit des marteaux s’estompe tandis que le convoi reprend la
+        piste de Tranchecolline.</p></blockquote><p><strong>RÈGLES :</strong>
+        Aucun test imposé. Les échanges sont libres ; aucune enquête n’est
+        attendue à ce stade.</p>
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197461296
+      modifiedTime: 1797197461296
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!C1WrBlELNn4DZIee.Fd8y5Q6RYeAMmwLN'
+folder: 29n3AV1nSjbbSbXb
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197461296
+  modifiedTime: 1797197464773
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: C1WrBlELNn4DZIee
+sort: 300000
+_key: '!journal!C1WrBlELNn4DZIee'

@@ -1,0 +1,2434 @@
+name: Warbound — Affordances — Sociale
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_sociale-icon.webp
+description: >-
+  <p><strong>Warbound · Sociale · 1d100.</strong> Intérêts, relations,
+  connaissances, tensions et vulnérabilités des acteurs.</p><p>Propositions MJ,
+  à adapter au lieu et à l’époque. Une entrée est une possibilité d’interaction,
+  pas une solution obligatoire. Les effets et coutumes spécifiques sont des
+  adaptations, pas des affirmations de lore officiel.</p>
+replacement: true
+displayRoll: true
+folder: RgA2g5rbrLPCAjWX
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  world:
+    warboundAffordance: true
+    warboundFamily: sociale
+    warboundVersion: '1.0'
+formula: 1d100
+results:
+  - type: text
+    name: Rivalité de commandement
+    description: >-
+      <p>Deux chefs veulent être reconnus par les mêmes guerriers ; chacun
+      surveille les réussites de l'autre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _id: oTyOqAdgpJsD97Lx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.oTyOqAdgpJsD97Lx'
+  - type: text
+    name: Dette de vie
+    description: >-
+      <p>Un personnage a été sauvé par quelqu'un qu'il méprise aujourd'hui ; il
+      ne souhaite pas renier cette obligation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _id: oVhtDQvUBrRNOvyo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.oVhtDQvUBrRNOvyo'
+  - type: text
+    name: Solde en retard
+    description: >-
+      <p>Des soldats attendent leur paie depuis longtemps et distinguent mal le
+      service de leur propre survie.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _id: WPJ9K60chGDfzAAn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.WPJ9K60chGDfzAAn'
+  - type: text
+    name: Promesse à un mourant
+    description: >-
+      <p>Une personne s'est engagée à protéger quelqu'un ou à remettre un objet
+      ; elle ne peut agir librement tant que l'engagement subsiste.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _id: SZWCIFQkSpYHwEH3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.SZWCIFQkSpYHwEH3'
+  - type: text
+    name: Ancien compagnon d'armes
+    description: >-
+      <p>Deux adversaires actuels ont combattu ensemble autrefois et connaissent
+      leurs limites respectives.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _id: M9774YjMs1a8qFrg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.M9774YjMs1a8qFrg'
+  - type: text
+    name: Fratrie divisée
+    description: >-
+      <p>Des frères ou sœurs appartiennent à deux camps opposés mais refusent
+      encore de se dénoncer.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _id: NqnJ169XsH9HnQFB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.NqnJ169XsH9HnQFB'
+  - type: text
+    name: Apprenti négligé
+    description: >-
+      <p>Un jeune artisan connaît les habitudes de son maître et rêve de voir
+      ses compétences reconnues.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _id: HYQiNStG1TWb0opr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.HYQiNStG1TWb0opr'
+  - type: text
+    name: Officier désavoué
+    description: >-
+      <p>Un vétéran estime que son supérieur compromet l'honneur ou la sécurité
+      de ses hommes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _id: 0Tsx2AKVWe3WymEO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.0Tsx2AKVWe3WymEO'
+  - type: text
+    name: Ambition de promotion
+    description: >-
+      <p>Un subalterne cherche une réussite visible qu'il pourra présenter à son
+      commandement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 9
+      - 9
+    drawn: false
+    flags: {}
+    _id: anlSDlWwve0SWLLP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.anlSDlWwve0SWLLP'
+  - type: text
+    name: Garde aux obligations familiales
+    description: >-
+      <p>Une sentinelle a besoin de s'absenter à une heure précise pour prendre
+      soin d'un proche.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 10
+      - 10
+    drawn: false
+    flags: {}
+    _id: pRuEpaeFE6WHbB0C
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.pRuEpaeFE6WHbB0C'
+  - type: text
+    name: Mère inquiète
+    description: >-
+      <p>Elle connaît les fréquentations et les habitudes d'un disparu mieux que
+      ses supérieurs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 11
+      - 11
+    drawn: false
+    flags: {}
+    _id: HJLLKdhQ2lTCuyp8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.HJLLKdhQ2lTCuyp8'
+  - type: text
+    name: Enfant observateur
+    description: >-
+      <p>Il circule entre des adultes qui l'ignorent et connaît les changements
+      récents dans le quartier.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _id: LgqsTmm6PnEp1Gu4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.LgqsTmm6PnEp1Gu4'
+  - type: text
+    name: Ancien péon devenu contremaître
+    description: >-
+      <p>Il possède des liens avec les ouvriers et connaît les injustices qu'ils
+      ne disent pas aux officiers.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 13
+      - 13
+    drawn: false
+    flags: {}
+    _id: 79vWtRZt93GAb4i3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.79vWtRZt93GAb4i3'
+  - type: text
+    name: Marchand surendetté
+    description: >-
+      <p>Un négociant dépend d'un créancier et cherche une autre manière de
+      maintenir son activité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 14
+      - 14
+    drawn: false
+    flags: {}
+    _id: fzD6DJlXlqqJtiSL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.fzD6DJlXlqqJtiSL'
+  - type: text
+    name: Créancier patient
+    description: >-
+      <p>Il préfère obtenir un service durable plutôt qu'un remboursement
+      immédiat, si la contrepartie est crédible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 15
+      - 15
+    drawn: false
+    flags: {}
+    _id: 0EUPKQHZ7EmBWH9f
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.0EUPKQHZ7EmBWH9f'
+  - type: text
+    name: Cartel concurrent
+    description: >-
+      <p>Deux entreprises gobelines se disputent un contrat ; elles possèdent
+      chacune des informations sur les défauts de l'autre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 16
+      - 16
+    drawn: false
+    flags: {}
+    _id: DQoBXVonb850vrYB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.DQoBXVonb850vrYB'
+  - type: text
+    name: Contrat litigieux
+    description: >-
+      <p>Des clauses différentes peuvent être invoquées par deux parties ; un
+      témoin ou une copie fait pencher le rapport de force.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 17
+      - 17
+    drawn: false
+    flags: {}
+    _id: IEv5vtnfgY1T4IXa
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.IEv5vtnfgY1T4IXa'
+  - type: text
+    name: Intermédiaire indispensable
+    description: >-
+      <p>Une seule personne parle aux deux parties d'un conflit et tient à
+      conserver cette position.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 18
+      - 18
+    drawn: false
+    flags: {}
+    _id: blUSWkCq61xDIRLs
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.blUSWkCq61xDIRLs'
+  - type: text
+    name: Artisan jaloux
+    description: >-
+      <p>Il sait reconnaître les techniques d'un concurrent et veut prouver
+      qu'il produit mieux que lui.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 19
+      - 19
+    drawn: false
+    flags: {}
+    _id: EDEPhPeTRRuW7ZNJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.EDEPhPeTRRuW7ZNJ'
+  - type: text
+    name: Fournisseur lésé
+    description: >-
+      <p>Un marchand a livré des matériaux jamais payés ; il peut identifier les
+      bénéficiaires réels de la commande.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 20
+      - 20
+    drawn: false
+    flags: {}
+    _id: aRt3KsoRH6FMpsVq
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.aRt3KsoRH6FMpsVq'
+  - type: text
+    name: Marché clandestin
+    description: >-
+      <p>Un revendeur connaît ceux qui écoulent des biens interdits, mais
+      protège ses sources par intérêt.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 21
+      - 21
+    drawn: false
+    flags: {}
+    _id: oUSCQVJhsfLyzCAj
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.oUSCQVJhsfLyzCAj'
+  - type: text
+    name: Transporteur indépendant
+    description: >-
+      <p>Il connaît des routes et horaires ignorés du commandement ; sa priorité
+      est la sécurité de ses bêtes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 22
+      - 22
+    drawn: false
+    flags: {}
+    _id: LuBCUm4aQ8zdFJt5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.LuBCUm4aQ8zdFJt5'
+  - type: text
+    name: Guide local sous-estimé
+    description: >-
+      <p>Un habitant connaît la région mieux que l'officier chargé de
+      l'expédition et souhaite être entendu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 23
+      - 23
+    drawn: false
+    flags: {}
+    _id: tZyAOpYSuJo7cQvs
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.tZyAOpYSuJo7cQvs'
+  - type: text
+    name: Guérisseur impartial
+    description: >-
+      <p>Il soigne les blessés des deux camps et dispose d'une confiance rare, à
+      condition de préserver sa neutralité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 24
+      - 24
+    drawn: false
+    flags: {}
+    _id: vjywByIbMzZVAOM3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.vjywByIbMzZVAOM3'
+  - type: text
+    name: Guérisseur débordé
+    description: >-
+      <p>Il a besoin de bras, de médicaments ou de protection et sait quels
+      blessés ont récemment été amenés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 25
+      - 25
+    drawn: false
+    flags: {}
+    _id: hBMPpOS78gEgUAsO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.hBMPpOS78gEgUAsO'
+  - type: text
+    name: Réfugié méfiant
+    description: >-
+      <p>Il possède des renseignements précieux sur un lieu abandonné mais
+      craint d'être renvoyé vers le danger.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 26
+      - 26
+    drawn: false
+    flags: {}
+    _id: 9T0T9DAPDmOMTh7Y
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.9T0T9DAPDmOMTh7Y'
+  - type: text
+    name: Témoin honteux
+    description: >-
+      <p>Il a vu un événement sans intervenir ; il souhaite être entendu sans
+      perdre la face.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 27
+      - 27
+    drawn: false
+    flags: {}
+    _id: 24p5CcomG31OM3vz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.24p5CcomG31OM3vz'
+  - type: text
+    name: Témoin intéressé
+    description: >-
+      <p>Il connaît un fait exact mais cache une information susceptible de
+      compromettre ses affaires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 28
+      - 28
+    drawn: false
+    flags: {}
+    _id: 9feETcXrEapWTRr7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.9feETcXrEapWTRr7'
+  - type: text
+    name: Accusé commode
+    description: >-
+      <p>Un individu supporte la responsabilité publique d'une faute commise par
+      d'autres ; il peut produire des éléments contradictoires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 29
+      - 29
+    drawn: false
+    flags: {}
+    _id: rJ6LCxvbrB1Ue0PK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.rJ6LCxvbrB1Ue0PK'
+  - type: text
+    name: Faux allié par nécessité
+    description: >-
+      <p>Une personne sert un camp pour protéger un proche, non par
+      conviction.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 30
+      - 30
+    drawn: false
+    flags: {}
+    _id: yDIsk47hkC20d3sF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.yDIsk47hkC20d3sF'
+  - type: text
+    name: Déserteur prudent
+    description: >-
+      <p>Il connaît les positions de son ancienne unité et cherche une manière
+      de vivre sans être repris.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 31
+      - 31
+    drawn: false
+    flags: {}
+    _id: 0FEB4esHhyYfLCFN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.0FEB4esHhyYfLCFN'
+  - type: text
+    name: Soldat loyal aux camarades
+    description: >-
+      <p>Il obéit tant que ses compagnons ne sont pas sacrifiés pour une
+      décision qu'il juge inutile.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 32
+      - 32
+    drawn: false
+    flags: {}
+    _id: rgFJPglJmr4ATfIA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.rgFJPglJmr4ATfIA'
+  - type: text
+    name: Vétéran de Hyjal
+    description: >-
+      <p>Il se souvient d'une coopération inattendue avec d'autres peuples et
+      peut reconnaître des signes ou témoins de cette époque.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 33
+      - 33
+    drawn: false
+    flags: {}
+    _id: 2IVxL4Ek3skVHzHI
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.2IVxL4Ek3skVHzHI'
+  - type: text
+    name: Ancien interné
+    description: >-
+      <p>Il réagit fortement aux pratiques rappelant les camps humains ;
+      d'autres survivants lui accordent du crédit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 34
+      - 34
+    drawn: false
+    flags: {}
+    _id: KQHF5JiJ9PM2L423
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.KQHF5JiJ9PM2L423'
+  - type: text
+    name: Orc d'un clan minoritaire
+    description: >-
+      <p>Il veut préserver l'identité de son clan sans rompre avec la nouvelle
+      Horde ; il connaît ses réseaux d'entraide.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 35
+      - 35
+    drawn: false
+    flags: {}
+    _id: I23RKXhJ4FaO2PgM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.I23RKXhJ4FaO2PgM'
+  - type: text
+    name: Nouveau venu sans appui
+    description: >-
+      <p>Il cherche des protecteurs ou un métier et accepte des tâches que les
+      habitants établis refusent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 36
+      - 36
+    drawn: false
+    flags: {}
+    _id: BJcib0C2bW0M9aFX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.BJcib0C2bW0M9aFX'
+  - type: text
+    name: Héros local contesté
+    description: >-
+      <p>Une personne admirée du public a un rival qui connaît le prix réel de
+      son exploit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 37
+      - 37
+    drawn: false
+    flags: {}
+    _id: Ge2BJSHoJ24BH5NQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.Ge2BJSHoJ24BH5NQ'
+  - type: text
+    name: Vieil éclaireur à la retraite
+    description: >-
+      <p>Il ne participe plus aux opérations mais garde une connaissance intime
+      des chemins et des anciens conflits.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 38
+      - 38
+    drawn: false
+    flags: {}
+    _id: 871XEePp3YS5vF5H
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.871XEePp3YS5vF5H'
+  - type: text
+    name: Jeune guerrier impatient
+    description: >-
+      <p>Il veut faire ses preuves et accepte un défi qu'un vétéran jugerait
+      inutile.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 39
+      - 39
+    drawn: false
+    flags: {}
+    _id: vEI8Hk5gHfPZ7uvu
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.vEI8Hk5gHfPZ7uvu'
+  - type: text
+    name: Champion lassé des duels
+    description: >-
+      <p>Il souhaite mettre un terme à une rivalité sans perdre son
+      prestige.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 40
+      - 40
+    drawn: false
+    flags: {}
+    _id: aXlLbhf4DC3HYvca
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.aXlLbhf4DC3HYvca'
+  - type: text
+    name: Chef sous pression
+    description: >-
+      <p>Il doit montrer une victoire à ses partisans ; une concession discrète
+      lui est plus acceptable qu'une humiliation publique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 41
+      - 41
+    drawn: false
+    flags: {}
+    _id: KNVqqlxeDKiBfm7W
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.KNVqqlxeDKiBfm7W'
+  - type: text
+    name: Conseiller écarté
+    description: >-
+      <p>Ses recommandations ont été rejetées et il conserve des preuves des
+      risques annoncés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 42
+      - 42
+    drawn: false
+    flags: {}
+    _id: 2DwSVLct0vSXJ40p
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.2DwSVLct0vSXJ40p'
+  - type: text
+    name: Assemblées concurrentes
+    description: >-
+      <p>Deux groupes prétendent représenter la même communauté ; chacun
+      recherche des témoins légitimes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 43
+      - 43
+    drawn: false
+    flags: {}
+    _id: 0dkRYZmI4qhUmphq
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.0dkRYZmI4qhUmphq'
+  - type: text
+    name: Conseil divisé
+    description: >-
+      <p>Une décision nécessite plusieurs voix ; des membres hésitants ont des
+      préoccupations différentes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 44
+      - 44
+    drawn: false
+    flags: {}
+    _id: tPCv8fM945QxcS86
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.tPCv8fM945QxcS86'
+  - type: text
+    name: Chef de famille isolé
+    description: >-
+      <p>Il conserve une influence domestique mais a perdu ses appuis auprès du
+      chef politique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 45
+      - 45
+    drawn: false
+    flags: {}
+    _id: xi2rQdXP9VtksuxO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.xi2rQdXP9VtksuxO'
+  - type: text
+    name: Mariage entre communautés
+    description: >-
+      <p>Une union a créé des liens d'entraide que les rivalités collectives
+      menacent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 46
+      - 46
+    drawn: false
+    flags: {}
+    _id: lKjIXXDwLGVqThS4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.lKjIXXDwLGVqThS4'
+  - type: text
+    name: Héritage contesté
+    description: >-
+      <p>Plusieurs personnes revendiquent un bien, un titre ou un nom ; chacune
+      connaît une partie de l'histoire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 47
+      - 47
+    drawn: false
+    flags: {}
+    _id: LvhaShm9CiAx0H9K
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.LvhaShm9CiAx0H9K'
+  - type: text
+    name: Tuteur protecteur
+    description: >-
+      <p>Un adulte veut empêcher son protégé de s'engager dans une affaire
+      dangereuse et contrôle ses déplacements.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 48
+      - 48
+    drawn: false
+    flags: {}
+    _id: NeKwR1B7NOqwz7L3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.NeKwR1B7NOqwz7L3'
+  - type: text
+    name: Mentor déçu
+    description: >-
+      <p>Il connaît les capacités d'un ancien élève et espère le voir réparer
+      une faute passée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 49
+      - 49
+    drawn: false
+    flags: {}
+    _id: Ql3cGV7wrbmlHdW6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.Ql3cGV7wrbmlHdW6'
+  - type: text
+    name: Élève reconnaissant
+    description: >-
+      <p>Il répond aux conseils de son ancien maître même lorsqu'il appartient à
+      une organisation différente.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 50
+      - 50
+    drawn: false
+    flags: {}
+    _id: 3ProjP7Pp1pnfj7R
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.3ProjP7Pp1pnfj7R'
+  - type: text
+    name: Rumeur de mauvais augure
+    description: >-
+      <p>Une partie des habitants interprète un incident comme un signe et
+      modifie ses comportements avant toute preuve.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 51
+      - 51
+    drawn: false
+    flags: {}
+    _id: TAECAXJCMqWgkCQ8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.TAECAXJCMqWgkCQ8'
+  - type: text
+    name: Peur d'une malédiction
+    description: >-
+      <p>Un groupe évite un lieu que d'autres continuent de fréquenter ; une
+      explication crédible peut changer cette habitude.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 52
+      - 52
+    drawn: false
+    flags: {}
+    _id: 4OMHm2dv7ACMFMb7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.4OMHm2dv7ACMFMb7'
+  - type: text
+    name: Tabou exploité par un imposteur
+    description: >-
+      <p>Un personnage profite d'une croyance locale pour maintenir son autorité
+      ; des témoins doutent déjà de lui.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 53
+      - 53
+    drawn: false
+    flags: {}
+    _id: Pkh93cNI0mVJ0R4k
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.Pkh93cNI0mVJ0R4k'
+  - type: text
+    name: Culte en dissension
+    description: >-
+      <p>Deux membres d'un même cercle ne s'accordent pas sur le prix à payer
+      pour atteindre leur objectif.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 54
+      - 54
+    drawn: false
+    flags: {}
+    _id: i3tSmmz5RUIWjoci
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.i3tSmmz5RUIWjoci'
+  - type: text
+    name: Adepte repenti
+    description: >-
+      <p>Il connaît les gestes, mots de passe et obligations de son ancien
+      groupe, mais craint les représailles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 55
+      - 55
+    drawn: false
+    flags: {}
+    _id: 65TgITquKPEnrtWJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.65TgITquKPEnrtWJ'
+  - type: text
+    name: Fanatique désillusionné
+    description: >-
+      <p>Il reste fidèle à une cause tout en rejetant certains moyens employés
+      par ses chefs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 56
+      - 56
+    drawn: false
+    flags: {}
+    _id: iYl0UpctcTSnXnCB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.iYl0UpctcTSnXnCB'
+  - type: text
+    name: Prisonnier informé
+    description: >-
+      <p>Il connaît les routines de ses gardiens et peut négocier un
+      renseignement contre sa sécurité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 57
+      - 57
+    drawn: false
+    flags: {}
+    _id: p2PuB1lSvLzVjtr1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.p2PuB1lSvLzVjtr1'
+  - type: text
+    name: Geôlier compatissant
+    description: >-
+      <p>Il traite certains captifs avec davantage d'égards et désapprouve les
+      abus de ses camarades.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 58
+      - 58
+    drawn: false
+    flags: {}
+    _id: 0FEXeTzCPjGIaSqo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.0FEXeTzCPjGIaSqo'
+  - type: text
+    name: Otage de négociation
+    description: >-
+      <p>Sa valeur politique dépend de sa survie ; plusieurs factions refusent
+      qu'il soit sacrifié.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 59
+      - 59
+    drawn: false
+    flags: {}
+    _id: 7i9DvG0VIY6lYBcQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.7i9DvG0VIY6lYBcQ'
+  - type: text
+    name: Témoin protégé
+    description: >-
+      <p>Une personne possède un témoignage décisif mais ne parlera qu'en
+      présence d'un protecteur crédible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 60
+      - 60
+    drawn: false
+    flags: {}
+    _id: blz7UCpVSYvkHx9C
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.blz7UCpVSYvkHx9C'
+  - type: text
+    name: Espion présumé
+    description: >-
+      <p>Sa réputation d'espion attire la surveillance ; il peut être innocent
+      et connaître ceux qui l'observent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 61
+      - 61
+    drawn: false
+    flags: {}
+    _id: EFFlboZFbHIUf2o5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.EFFlboZFbHIUf2o5'
+  - type: text
+    name: Informateur à double fidélité
+    description: >-
+      <p>Il transmet des informations à deux camps pour empêcher l'un de
+      détruire l'autre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 62
+      - 62
+    drawn: false
+    flags: {}
+    _id: XsqMZC6xwDzBKChu
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.XsqMZC6xwDzBKChu'
+  - type: text
+    name: Messager mécontent
+    description: >-
+      <p>Il connaît les destinataires et les délais habituels des ordres qu'il
+      transporte.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 63
+      - 63
+    drawn: false
+    flags: {}
+    _id: GaYK46BOjYi6QpLi
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.GaYK46BOjYi6QpLi'
+  - type: text
+    name: Traducteur influent
+    description: >-
+      <p>Il peut préciser les nuances d'un échange entre peuples et s'intéresse
+      aux termes employés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 64
+      - 64
+    drawn: false
+    flags: {}
+    _id: RXk7wUESawr8AQmm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.RXk7wUESawr8AQmm'
+  - type: text
+    name: Négociateur discrédité
+    description: >-
+      <p>Il possède des contacts utiles mais a besoin d'un tiers pour rétablir
+      sa crédibilité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 65
+      - 65
+    drawn: false
+    flags: {}
+    _id: E4hq9uSWWaH0sFd6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.E4hq9uSWWaH0sFd6'
+  - type: text
+    name: Garnison isolée
+    description: >-
+      <p>Une unité éloignée de son commandement dépend des ressources et
+      relations du voisinage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 66
+      - 66
+    drawn: false
+    flags: {}
+    _id: iFz1tp7SUo86HSzy
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.iFz1tp7SUo86HSzy'
+  - type: text
+    name: Patrouille en désaccord
+    description: >-
+      <p>Ses membres ne s'entendent pas sur la conduite à tenir en cas de
+      rencontre imprévue.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 67
+      - 67
+    drawn: false
+    flags: {}
+    _id: 1douhmZSLS7hACMn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.1douhmZSLS7hACMn'
+  - type: text
+    name: Trêve officieuse
+    description: >-
+      <p>Des adversaires locaux ont cessé de se nuire sur un secteur précis,
+      sans accord public.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 68
+      - 68
+    drawn: false
+    flags: {}
+    _id: z7de9w0S3M6a1y4W
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.z7de9w0S3M6a1y4W'
+  - type: text
+    name: Échange de prisonniers suspendu
+    description: >-
+      <p>Les deux camps attendent une preuve de bonne foi ou la résolution d'un
+      incident préalable.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 69
+      - 69
+    drawn: false
+    flags: {}
+    _id: dk9WsTvYmH9ApNI8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.dk9WsTvYmH9ApNI8'
+  - type: text
+    name: Frontière disputée
+    description: >-
+      <p>Les habitants utilisent des repères territoriaux contradictoires ; une
+      enquête peut rendre les revendications comparables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 70
+      - 70
+    drawn: false
+    flags: {}
+    _id: 34wr4AttyDcZI0hK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.34wr4AttyDcZI0hK'
+  - type: text
+    name: Ressource commune
+    description: >-
+      <p>Deux communautés dépendent du même lieu de pêche, de chasse ou d'eau et
+      risquent de le perdre ensemble.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 71
+      - 71
+    drawn: false
+    flags: {}
+    _id: 4v68LNQrUTQrBUH6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.4v68LNQrUTQrBUH6'
+  - type: text
+    name: Prédateur commun
+    description: >-
+      <p>Une menace animale frappe les deux camps ; leurs connaissances et
+      moyens se complètent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 72
+      - 72
+    drawn: false
+    flags: {}
+    _id: VMaudtLau9y4yAbL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.VMaudtLau9y4yAbL'
+  - type: text
+    name: Incendie ou maladie récente
+    description: >-
+      <p>Des ennemis ont besoin d'aide au même moment et certains habitants
+      privilégient la survie à la politique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 73
+      - 73
+    drawn: false
+    flags: {}
+    _id: vMx6VXSVlQgycCRP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.vMx6VXSVlQgycCRP'
+  - type: text
+    name: Porte-parole non officiel
+    description: >-
+      <p>Une personne sans titre parle au nom de ceux que le chef ne consulte
+      jamais.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 74
+      - 74
+    drawn: false
+    flags: {}
+    _id: K3LopyRrIsV0adoD
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.K3LopyRrIsV0adoD'
+  - type: text
+    name: Ouvriers solidaires
+    description: >-
+      <p>Ils savent reconnaître les habitudes de leur équipe et refusent de
+      livrer un camarade sans explication.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 75
+      - 75
+    drawn: false
+    flags: {}
+    _id: HWunGF8psVzsnBF4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.HWunGF8psVzsnBF4'
+  - type: text
+    name: Patron autoritaire
+    description: >-
+      <p>Son contrôle repose sur des ressources et sur quelques personnes qui
+      assurent le travail quotidien.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 76
+      - 76
+    drawn: false
+    flags: {}
+    _id: z15aJ2efYzhwMelM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.z15aJ2efYzhwMelM'
+  - type: text
+    name: Aubergiste bien informé
+    description: >-
+      <p>Les arrivées, disputes et habitudes des voyageurs constituent un réseau
+      d'indices qu'il protège.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 77
+      - 77
+    drawn: false
+    flags: {}
+    _id: 711JMve1uA0OmRIt
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.711JMve1uA0OmRIt'
+  - type: text
+    name: Cuisinier de garnison
+    description: >-
+      <p>Il sait combien de personnes ont été nourries et quelles rations ont
+      été préparées à l'avance.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 78
+      - 78
+    drawn: false
+    flags: {}
+    _id: EkMK0ZZagqMNFp4C
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.EkMK0ZZagqMNFp4C'
+  - type: text
+    name: Pêcheur de nuit
+    description: >-
+      <p>Il connaît les mouvements des barques à des heures où les gardes ne
+      regardent pas la mer.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 79
+      - 79
+    drawn: false
+    flags: {}
+    _id: oE4SgkHkIdnjP7GF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.oE4SgkHkIdnjP7GF'
+  - type: text
+    name: Chasseur concurrent
+    description: >-
+      <p>Il connaît les territoires de chasse et sait qui laisse des traces
+      inhabituelles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 80
+      - 80
+    drawn: false
+    flags: {}
+    _id: UmAkpRbGWHnT1Gjc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.UmAkpRbGWHnT1Gjc'
+  - type: text
+    name: Fossoyeur discret
+    description: >-
+      <p>Il connaît les dates et circonstances déclarées des décès ; les
+      incohérences lui sautent aux yeux.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 81
+      - 81
+    drawn: false
+    flags: {}
+    _id: 3On1QH6ShKM5EhNe
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.3On1QH6ShKM5EhNe'
+  - type: text
+    name: Écrivain public
+    description: >-
+      <p>Il rédige des lettres pour des gens qui ne savent pas écrire et
+      reconnaît certains styles d'ordres.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 82
+      - 82
+    drawn: false
+    flags: {}
+    _id: uQ2fUYR01XvXeSdG
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.uQ2fUYR01XvXeSdG'
+  - type: text
+    name: Forgeron dépositaire
+    description: >-
+      <p>Il a réparé des équipements reconnaissables et sait qui les lui a
+      confiés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 83
+      - 83
+    drawn: false
+    flags: {}
+    _id: JfCu3aiSPL4zYZdP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.JfCu3aiSPL4zYZdP'
+  - type: text
+    name: Collectionneur de reliques
+    description: >-
+      <p>Il échange des renseignements contre des objets authentifiés et connaît
+      d'autres passionnés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 84
+      - 84
+    drawn: false
+    flags: {}
+    _id: kKZI6hj9pa2zj32m
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.kKZI6hj9pa2zj32m'
+  - type: text
+    name: Réputation empruntée
+    description: >-
+      <p>Un individu s'appuie sur le prestige d'un protecteur absent ; sa
+      position s'effondre si ce soutien lui manque réellement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 85
+      - 85
+    drawn: false
+    flags: {}
+    _id: vDaucDJ3YDOUNd33
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.vDaucDJ3YDOUNd33'
+  - type: text
+    name: Secret de naissance
+    description: >-
+      <p>Une parenté cachée change la manière dont plusieurs personnes traitent
+      un même personnage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 86
+      - 86
+    drawn: false
+    flags: {}
+    _id: fEew2OIZwx9RXxxy
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.fEew2OIZwx9RXxxy'
+  - type: text
+    name: Amour interdit
+    description: >-
+      <p>Deux personnes souhaitent maintenir un lien malgré les attentes de leur
+      communauté.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 87
+      - 87
+    drawn: false
+    flags: {}
+    _id: o86ZWBLXTpOjZCDr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.o86ZWBLXTpOjZCDr'
+  - type: text
+    name: Ancienne offense
+    description: >-
+      <p>Un conflit actuel repose sur une insulte ou une injustice que personne
+      n'a officiellement réparée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 88
+      - 88
+    drawn: false
+    flags: {}
+    _id: ArroY4xTSERq6NZb
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.ArroY4xTSERq6NZb'
+  - type: text
+    name: Pardon refusé
+    description: >-
+      <p>Un personnage veut réparer une faute, mais celui qui pourrait lui
+      pardonner exige un acte précis.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 89
+      - 89
+    drawn: false
+    flags: {}
+    _id: JMgMdrjfEbGLSXy4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.JMgMdrjfEbGLSXy4'
+  - type: text
+    name: Honneur engagé publiquement
+    description: >-
+      <p>Un protagoniste a annoncé une promesse devant témoins ; une issue
+      compatible avec ses paroles l'aide à céder.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 90
+      - 90
+    drawn: false
+    flags: {}
+    _id: WojFKy0w0FlCU39t
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.WojFKy0w0FlCU39t'
+  - type: text
+    name: Fierté professionnelle
+    description: >-
+      <p>Il accepte plus volontiers une tâche digne de son métier qu'un paiement
+      pour se taire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 91
+      - 91
+    drawn: false
+    flags: {}
+    _id: 1vx9RA1gxVSiNBnZ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.1vx9RA1gxVSiNBnZ'
+  - type: text
+    name: Peur de perdre sa place
+    description: >-
+      <p>Un responsable dissimule une erreur pour conserver son rôle ; une
+      réparation sans humiliation peut délier sa langue.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 92
+      - 92
+    drawn: false
+    flags: {}
+    _id: mQlloZumt434LAw4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.mQlloZumt434LAw4'
+  - type: text
+    name: Générosité conditionnelle
+    description: >-
+      <p>Un notable aide régulièrement une population et attend qu'on respecte
+      les bénéficiaires de ses dons.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 93
+      - 93
+    drawn: false
+    flags: {}
+    _id: TvAMaSWRO7fObDgu
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.TvAMaSWRO7fObDgu'
+  - type: text
+    name: Dette collective
+    description: >-
+      <p>Une communauté entière se souvient d'un secours passé et distingue ses
+      anciens bienfaiteurs des étrangers.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 94
+      - 94
+    drawn: false
+    flags: {}
+    _id: HNNZDFidS8noPnl4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.HNNZDFidS8noPnl4'
+  - type: text
+    name: Rivalité commerciale pacifique
+    description: >-
+      <p>Les parties veulent surtout conserver leurs clients ; elles évitent les
+      violences qui ruinent leur activité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 95
+      - 95
+    drawn: false
+    flags: {}
+    _id: 533wAljL8ktMZi8b
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.533wAljL8ktMZi8b'
+  - type: text
+    name: Concours de prestige
+    description: >-
+      <p>Plusieurs personnes souhaitent impressionner les mêmes témoins, ce qui
+      rend leur comportement prévisible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 96
+      - 96
+    drawn: false
+    flags: {}
+    _id: ExGMOKM3BWeEO27m
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.ExGMOKM3BWeEO27m'
+  - type: text
+    name: Différence de générations
+    description: >-
+      <p>Les anciens protègent un compromis passé ; les plus jeunes souhaitent
+      rompre avec lui.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 97
+      - 97
+    drawn: false
+    flags: {}
+    _id: xYPQIIu1FqnkIEZG
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.xYPQIIu1FqnkIEZG'
+  - type: text
+    name: Réconciliation secrète
+    description: >-
+      <p>Deux figures publiquement hostiles discutent déjà d'un accord que leurs
+      partisans ignorent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 98
+      - 98
+    drawn: false
+    flags: {}
+    _id: gGj8uYLkcpNaQHvc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.gGj8uYLkcpNaQHvc'
+  - type: text
+    name: Alliance de circonstance
+    description: >-
+      <p>Un groupe accepte une coopération limitée tant que ses objectifs
+      propres ne sont pas menacés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 99
+      - 99
+    drawn: false
+    flags: {}
+    _id: xrGbNgO3guOqN2jP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.xrGbNgO3guOqN2jP'
+  - type: text
+    name: Départ imminent
+    description: >-
+      <p>Une personne s'apprête à quitter la région ; elle peut prendre des
+      risques ou révéler un secret qu'elle gardait jusque-là.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 100
+      - 100
+    drawn: false
+    flags: {}
+    _id: GPgypbQlZkIlSzEc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157587
+      modifiedTime: 1797197157587
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Og7QlYw4eKB6h4Xl.GPgypbQlZkIlSzEc'
+_id: Og7QlYw4eKB6h4Xl
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197157587
+  modifiedTime: 1797197157587
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!tables!Og7QlYw4eKB6h4Xl'

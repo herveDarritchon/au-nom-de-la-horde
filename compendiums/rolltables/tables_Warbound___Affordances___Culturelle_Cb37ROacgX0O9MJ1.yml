@@ -1,0 +1,2436 @@
+name: Warbound — Affordances — Culturelle
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_culturelle-icon.webp
+description: >-
+  <p><strong>Warbound · Culturelle · 1d100.</strong> Usages locaux, mémoire,
+  identités, rites et traditions.</p><p>Propositions MJ, à adapter au lieu et à
+  l’époque. Une entrée est une possibilité d’interaction, pas une solution
+  obligatoire. Les effets et coutumes spécifiques sont des adaptations, pas des
+  affirmations de lore officiel.</p>
+replacement: true
+displayRoll: true
+folder: RgA2g5rbrLPCAjWX
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  world:
+    warboundAffordance: true
+    warboundFamily: culturelle
+    warboundVersion: '1.0'
+formula: 1d100
+results:
+  - type: text
+    name: Parole donnée devant le clan
+    description: >-
+      <p>Dans ce groupe orc, un engagement prononcé devant témoins appelle
+      réparation s'il est rompu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _id: 5cfg1eWiTtYiSE5W
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.5cfg1eWiTtYiSE5W'
+  - type: text
+    name: Défi d'honneur encadré
+    description: >-
+      <p>Des guerriers reconnaissent une forme de défi public dont l'issue peut
+      régler un différend limité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _id: 3LB63ye67SRlprEU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.3LB63ye67SRlprEU'
+  - type: text
+    name: Accueil au foyer
+    description: >-
+      <p>Une famille distingue l'invité accepté de l'intrus ; le partage du feu
+      impose des attentes réciproques.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _id: wbomP07kNWIYnHGJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.wbomP07kNWIYnHGJ'
+  - type: text
+    name: Partage de la première chasse
+    description: >-
+      <p>Un groupe de chasseurs réserve une part de la première prise à un
+      ancien, un hôte ou une famille endeuillée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _id: f01g8M96W3lOE10H
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.f01g8M96W3lOE10H'
+  - type: text
+    name: Trophée et preuve de mérite
+    description: >-
+      <p>Une marque rapportée de chasse atteste un exploit seulement si son
+      origine peut être reconnue.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _id: a6oi9v4SmFRC7oVi
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.a6oi9v4SmFRC7oVi'
+  - type: text
+    name: Noms de clan
+    description: >-
+      <p>Les noms et emblèmes orcs permettent de situer des héritages, des
+      alliances et des rivalités, sans déterminer les convictions
+      individuelles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _id: On9Nem3damZdTQOG
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.On9Nem3damZdTQOG'
+  - type: text
+    name: Ancienne bannière
+    description: >-
+      <p>Un tissu conservé d'une campagne militaire renvoie à des engagements
+      que certains vétérans prennent encore au sérieux.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _id: nLvH1pD52VCzwt7k
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.nLvH1pD52VCzwt7k'
+  - type: text
+    name: Chant de marche
+    description: >-
+      <p>Des vétérans reconnaissent un refrain associé à une compagnie et
+      peuvent y répondre spontanément.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _id: rfkbmX4epXeuiL2a
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.rfkbmX4epXeuiL2a'
+  - type: text
+    name: Récit de libération
+    description: >-
+      <p>Des survivants des camps d'internement transmettent une histoire
+      particulière ; en connaître les détails facilite certains contacts.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 9
+      - 9
+    drawn: false
+    flags: {}
+    _id: RwrIvBpnqd6yjov2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.RwrIvBpnqd6yjov2'
+  - type: text
+    name: Mémoire de la corruption
+    description: >-
+      <p>Des anciens orcs considèrent certains signes démoniaques comme un
+      avertissement historique, et non une simple curiosité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 10
+      - 10
+    drawn: false
+    flags: {}
+    _id: AiEw7kkFyuDaRuF1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.AiEw7kkFyuDaRuF1'
+  - type: text
+    name: Aveu devant les anciens
+    description: >-
+      <p>Un groupe accepte qu'une faute soit reconnue devant des témoins
+      légitimes ; le jugement ne revient pas au seul chef.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 11
+      - 11
+    drawn: false
+    flags: {}
+    _id: E4ZlsjhGQ3H1dJHk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.E4ZlsjhGQ3H1dJHk'
+  - type: text
+    name: Réparation matérielle
+    description: >-
+      <p>Un tort peut être compensé par un travail ou une restitution selon les
+      usages de cette communauté.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _id: xUk6HDVvT55W1kPV
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.xUk6HDVvT55W1kPV'
+  - type: text
+    name: Serment de protection
+    description: >-
+      <p>Celui qui accepte de protéger un voyageur acquiert des obligations
+      visibles aux yeux de son entourage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 13
+      - 13
+    drawn: false
+    flags: {}
+    _id: BqhQCnQpkb0cMIP8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.BqhQCnQpkb0cMIP8'
+  - type: text
+    name: Deuil de guerrier
+    description: >-
+      <p>Les compagnons réunissent les effets du défunt et distinguent les
+      objets destinés à sa famille de ceux du clan.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 14
+      - 14
+    drawn: false
+    flags: {}
+    _id: FBEHknIP7YTjwAws
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.FBEHknIP7YTjwAws'
+  - type: text
+    name: Veillée de mémoire
+    description: >-
+      <p>Les noms des morts sont racontés avec leurs actes ; un témoignage
+      oublié peut modifier la mémoire commune.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 15
+      - 15
+    drawn: false
+    flags: {}
+    _id: I9wqJMeWCyDaDaGm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.I9wqJMeWCyDaDaGm'
+  - type: text
+    name: Refus d'une arme
+    description: >-
+      <p>Certains membres refusent de porter une arme associée à un massacre ou
+      à une défaite ancienne.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 16
+      - 16
+    drawn: false
+    flags: {}
+    _id: 0jxyw5OGneOjmDLn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.0jxyw5OGneOjmDLn'
+  - type: text
+    name: Assemblée autour du feu
+    description: >-
+      <p>Une décision collective se prépare en laissant parler plusieurs anciens
+      ou responsables avant le chef.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 17
+      - 17
+    drawn: false
+    flags: {}
+    _id: cvSCI7XXpn3VTKDU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.cvSCI7XXpn3VTKDU'
+  - type: text
+    name: Hospitalité des caravanes
+    description: >-
+      <p>Un campement nomade reconnaît des gestes d'approche pacifique et attend
+      que les visiteurs respectent son espace.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 18
+      - 18
+    drawn: false
+    flags: {}
+    _id: c1KxwINvNvZ0AEf6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.c1KxwINvNvZ0AEf6'
+  - type: text
+    name: Rituel de départ
+    description: >-
+      <p>Les voyageurs marquent le départ par un geste de protection ou un objet
+      confié à un proche.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 19
+      - 19
+    drawn: false
+    flags: {}
+    _id: 04s1BRXBgyy9uKI5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.04s1BRXBgyy9uKI5'
+  - type: text
+    name: Retour du chasseur
+    description: >-
+      <p>La communauté examine les prises et écoute les récits ; des
+      incohérences dans la chasse deviennent publiques.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 20
+      - 20
+    drawn: false
+    flags: {}
+    _id: KUZu8TY6FZVOvQr0
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.KUZu8TY6FZVOvQr0'
+  - type: text
+    name: Offrande aux Loas
+    description: >-
+      <p>Une offrande adaptée et une formule transmise par les anciens ouvrent
+      un échange religieux ; elles ne garantissent pas la réponse
+      surnaturelle.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 21
+      - 21
+    drawn: false
+    flags: {}
+    _id: LY6EK2M7GbyK3eE9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.LY6EK2M7GbyK3eE9'
+  - type: text
+    name: Lieu de culte sombrelance
+    description: >-
+      <p>Les objets rituels et positions des visiteurs distinguent les usages
+      respectueux des intrusions.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 22
+      - 22
+    drawn: false
+    flags: {}
+    _id: WYrCfSW7X7YKGXPM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.WYrCfSW7X7YKGXPM'
+  - type: text
+    name: Tambours de cérémonie
+    description: >-
+      <p>Le rythme marque les étapes d'une cérémonie ; les initiés savent quand
+      s'approcher, parler ou se retirer.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 23
+      - 23
+    drawn: false
+    flags: {}
+    _id: 65HXt0QF1nAOEKmy
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.65HXt0QF1nAOEKmy'
+  - type: text
+    name: Masque rituel
+    description: >-
+      <p>Le port d'un masque dans cette communauté indique une fonction précise
+      et impose un comportement attendu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 24
+      - 24
+    drawn: false
+    flags: {}
+    _id: yp9YKSAtiqU53zOH
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.yp9YKSAtiqU53zOH'
+  - type: text
+    name: Collier de mémoire
+    description: >-
+      <p>Des perles ou fragments d'os sont associés à des personnes et
+      événements connus de la famille.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 25
+      - 25
+    drawn: false
+    flags: {}
+    _id: XhdCEkyOcx1r0Wex
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.XhdCEkyOcx1r0Wex'
+  - type: text
+    name: Interdit de prononcer un nom
+    description: >-
+      <p>Certains habitants évitent un nom dans un contexte rituel ; les
+      étrangers doivent apprendre quand et pourquoi.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 26
+      - 26
+    drawn: false
+    flags: {}
+    _id: cmucY5A2YofaWTbw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.cmucY5A2YofaWTbw'
+  - type: text
+    name: Offrande de pêche
+    description: >-
+      <p>Des pêcheurs déposent une petite part de la prise avant une traversée
+      ou un retour au village.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 27
+      - 27
+    drawn: false
+    flags: {}
+    _id: UsiwDjw3cJqKMblM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.UsiwDjw3cJqKMblM'
+  - type: text
+    name: Transmission orale
+    description: >-
+      <p>Un ancien confie le même récit à plusieurs apprentis ; leurs versions
+      permettent d'en retrouver les éléments communs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 28
+      - 28
+    drawn: false
+    flags: {}
+    _id: kbhcKxwdEk765Q83
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.kbhcKxwdEk765Q83'
+  - type: text
+    name: Conte à double sens
+    description: >-
+      <p>Une histoire connue des enfants évoque aussi une règle de vie, un lieu
+      ou une ancienne transgression.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 29
+      - 29
+    drawn: false
+    flags: {}
+    _id: p8s5DiwnWu1y7G0e
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.p8s5DiwnWu1y7G0e'
+  - type: text
+    name: Proverbe local
+    description: >-
+      <p>Un dicton permet d'exprimer un reproche sans accuser directement une
+      personne présente.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 30
+      - 30
+    drawn: false
+    flags: {}
+    _id: 3WBEcSMYBg9orH5i
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.3WBEcSMYBg9orH5i'
+  - type: text
+    name: Parenté de cérémonie
+    description: >-
+      <p>Deux familles reconnaissent une obligation née d'un rite partagé plutôt
+      que d'un lien de sang.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 31
+      - 31
+    drawn: false
+    flags: {}
+    _id: kD2ijK2s6orqw2yu
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.kD2ijK2s6orqw2yu'
+  - type: text
+    name: Veillée des Sombrelances
+    description: >-
+      <p>Les proches échangent souvenirs, chants et noms des absents ; des
+      témoins venus d'autres îles peuvent s'y rencontrer.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 32
+      - 32
+    drawn: false
+    flags: {}
+    _id: QOpfpghp0FO6m1pN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.QOpfpghp0FO6m1pN'
+  - type: text
+    name: Objet confié à un guérisseur
+    description: >-
+      <p>Un patient a laissé un souvenir auprès de celui qui l'a soigné ; les
+      proches reconnaissent sa signification.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 33
+      - 33
+    drawn: false
+    flags: {}
+    _id: YcElddXqLNxEyFlv
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.YcElddXqLNxEyFlv'
+  - type: text
+    name: Apprentissage par l'offrande
+    description: >-
+      <p>Un apprenti doit expliquer le sens d'un geste avant de pouvoir
+      participer au rite complet.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 34
+      - 34
+    drawn: false
+    flags: {}
+    _id: rQj3GcHDWMutvopf
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.rQj3GcHDWMutvopf'
+  - type: text
+    name: Interdit de pêche temporaire
+    description: >-
+      <p>Des habitants protègent une zone ou une période selon un usage local ;
+      les transgressions entraînent un conflit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 35
+      - 35
+    drawn: false
+    flags: {}
+    _id: VPfT7HpTEM4EB5fL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.VPfT7HpTEM4EB5fL'
+  - type: text
+    name: Frontière sacrée
+    description: >-
+      <p>Des repères discrets signalent qu'un lieu doit être approché selon
+      certaines conditions.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 36
+      - 36
+    drawn: false
+    flags: {}
+    _id: UdVSaBrza43OV01c
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.UdVSaBrza43OV01c'
+  - type: text
+    name: Tissu de deuil
+    description: >-
+      <p>Une couleur ou un motif local signale un deuil récent et explique
+      l'attitude réservée des proches.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 37
+      - 37
+    drawn: false
+    flags: {}
+    _id: d8q4f2p5008uAB0f
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.d8q4f2p5008uAB0f'
+  - type: text
+    name: Fête du retour
+    description: >-
+      <p>Une communauté célèbre le retour d'une expédition ou d'un bateau ; des
+      personnes normalement dispersées se réunissent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 38
+      - 38
+    drawn: false
+    flags: {}
+    _id: Lj2wDE3CeqEW6Op4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.Lj2wDE3CeqEW6Op4'
+  - type: text
+    name: Reconnaissance d'un initié
+    description: >-
+      <p>Un geste, une histoire ou une formule permet de vérifier une formation
+      sans se fier aux vêtements seuls.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 39
+      - 39
+    drawn: false
+    flags: {}
+    _id: xPysZZWPbjxD24qa
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.xPysZZWPbjxD24qa'
+  - type: text
+    name: Sépulture familiale
+    description: >-
+      <p>Des proches reconnaissent les objets funéraires et les limites à
+      respecter près des morts.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 40
+      - 40
+    drawn: false
+    flags: {}
+    _id: MrxGHIOXP0KqByIE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.MrxGHIOXP0KqByIE'
+  - type: text
+    name: Héritage des anciens
+    description: >-
+      <p>Chez ce groupe tauren, les récits des aînés guident la lecture des
+      pistes et des lieux de mémoire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 41
+      - 41
+    drawn: false
+    flags: {}
+    _id: auqfTEIEs129XZGE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.auqfTEIEs129XZGE'
+  - type: text
+    name: Respect de la Terre-Mère
+    description: >-
+      <p>Une communauté taurène juge certains prélèvements ou aménagements à
+      l'aune du respect de la terre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 42
+      - 42
+    drawn: false
+    flags: {}
+    _id: tj4SUQ6y3UELh4G7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.tj4SUQ6y3UELh4G7'
+  - type: text
+    name: Prière au lever du soleil
+    description: >-
+      <p>Le rassemblement réunit des personnes qui restent autrement dispersées
+      dans le camp.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 43
+      - 43
+    drawn: false
+    flags: {}
+    _id: Kk4CZdwyF1pk8i17
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.Kk4CZdwyF1pk8i17'
+  - type: text
+    name: Tente du conseil
+    description: >-
+      <p>L'agencement des places indique les responsabilités reconnues et les
+      personnes auxquelles s'adresser.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 44
+      - 44
+    drawn: false
+    flags: {}
+    _id: 1kyZMjJhGPkEG3R7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.1kyZMjJhGPkEG3R7'
+  - type: text
+    name: Nom reçu lors d'une épreuve
+    description: >-
+      <p>Un adulte porte un nom lié à un exploit ou une qualité ; le récit qui
+      l'explique peut être connu des anciens.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 45
+      - 45
+    drawn: false
+    flags: {}
+    _id: IIlFjmlEqjEVzElM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.IIlFjmlEqjEVzElM'
+  - type: text
+    name: Partage des ressources nomades
+    description: >-
+      <p>Des familles se répartissent une réserve selon les besoins du camp
+      plutôt que selon la propriété individuelle.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 46
+      - 46
+    drawn: false
+    flags: {}
+    _id: uSJT4lLgmE1QKhnb
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.uSJT4lLgmE1QKhnb'
+  - type: text
+    name: Piste ancestrale
+    description: >-
+      <p>Un trajet de migration conserve une importance mémorielle même
+      lorsqu'un autre chemin est plus court.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 47
+      - 47
+    drawn: false
+    flags: {}
+    _id: G3Cwr0hXo6AbKbJI
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.G3Cwr0hXo6AbKbJI'
+  - type: text
+    name: Calumet cérémoniel
+    description: >-
+      <p>Dans cette communauté, un objet partagé marque une conversation
+      sérieuse ; le refus a une portée sociale.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 48
+      - 48
+    drawn: false
+    flags: {}
+    _id: 8p5N2pVGLJdV7OLi
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.8p5N2pVGLJdV7OLi'
+  - type: text
+    name: Fabrication collective d'un abri
+    description: >-
+      <p>Les tâches réparties entre familles matérialisent les liens d'entraide
+      et les compétences reconnues.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 49
+      - 49
+    drawn: false
+    flags: {}
+    _id: OgOdr6BXImh2dwdo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.OgOdr6BXImh2dwdo'
+  - type: text
+    name: Pierre de mémoire
+    description: >-
+      <p>Des signes gravés marquent un événement ou une lignée ; leur lecture
+      demande une connaissance locale.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 50
+      - 50
+    drawn: false
+    flags: {}
+    _id: n5adZPNKzDl6KSsG
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.n5adZPNKzDl6KSsG'
+  - type: text
+    name: Hommage aux ancêtres
+    description: >-
+      <p>Une famille conserve des objets qui rappellent des choix anciens et
+      peut expliquer leur valeur au visiteur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 51
+      - 51
+    drawn: false
+    flags: {}
+    _id: 8KdacCuD0z3oYxHs
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.8KdacCuD0z3oYxHs'
+  - type: text
+    name: Respect du lieu de mise bas
+    description: >-
+      <p>Une communauté de chasse refuse certains prélèvements près des jeunes
+      animaux ; les limites sont connues des guides.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 52
+      - 52
+    drawn: false
+    flags: {}
+    _id: uiy0L9RFYZCNyZmO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.uiy0L9RFYZCNyZmO'
+  - type: text
+    name: Partage du premier feu
+    description: >-
+      <p>Le foyer d'un nouveau camp est allumé en présence de personnes chargées
+      de transmettre une tradition.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 53
+      - 53
+    drawn: false
+    flags: {}
+    _id: BYX3grD0J53zjNO4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.BYX3grD0J53zjNO4'
+  - type: text
+    name: Réconciliation publique
+    description: >-
+      <p>Deux groupes peuvent marquer un accord par un geste réciproque reconnu
+      localement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 54
+      - 54
+    drawn: false
+    flags: {}
+    _id: B6nLaZv6phcjHx6v
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.B6nLaZv6phcjHx6v'
+  - type: text
+    name: Hospitalité de passage
+    description: >-
+      <p>L'étranger reçu pour la nuit dispose d'une protection limitée et doit
+      respecter les règles du camp.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 55
+      - 55
+    drawn: false
+    flags: {}
+    _id: Uilen7DvXxxV8rj7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.Uilen7DvXxxV8rj7'
+  - type: text
+    name: Marques territoriales kolkars
+    description: >-
+      <p>Des traces, trophées ou signes locaux indiquent l'occupation
+      revendiquée par une bande de centaures.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 56
+      - 56
+    drawn: false
+    flags: {}
+    _id: yRt5P9NHS5LeU19e
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.yRt5P9NHS5LeU19e'
+  - type: text
+    name: Prestige de la course
+    description: >-
+      <p>Chez cette bande kolkar, une démonstration d'endurance ou de vitesse
+      pèse dans la reconnaissance d'un individu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 57
+      - 57
+    drawn: false
+    flags: {}
+    _id: Yh39RnKPxWiZnwSr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.Yh39RnKPxWiZnwSr'
+  - type: text
+    name: Partage du butin de raid
+    description: >-
+      <p>Les membres d'une bande attendent une répartition selon des usages
+      connus ; un écart crée des contestations.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 58
+      - 58
+    drawn: false
+    flags: {}
+    _id: fgKqgZzyMqoa9AdM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.fgKqgZzyMqoa9AdM'
+  - type: text
+    name: Reconnaissance d'une lignée centaure
+    description: >-
+      <p>Les récits d'ascendance et les noms de chefs éclairent les rapports
+      entre bandes rivales.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 59
+      - 59
+    drawn: false
+    flags: {}
+    _id: ckEIODGrTknF2mF9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.ckEIODGrTknF2mF9'
+  - type: text
+    name: Droit de passage négocié
+    description: >-
+      <p>Un groupe nomade distingue la traversée temporaire de l'installation
+      durable sur son territoire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 60
+      - 60
+    drawn: false
+    flags: {}
+    _id: fwoYKGO8jNjAqqIJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.fwoYKGO8jNjAqqIJ'
+  - type: text
+    name: Marque du terrier tranchecrin
+    description: >-
+      <p>Des signes autour d'un terrier indiquent quelles familles en
+      revendiquent l'usage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 61
+      - 61
+    drawn: false
+    flags: {}
+    _id: wTOLbEelGGn0cbU8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.wTOLbEelGGn0cbU8'
+  - type: text
+    name: Épines de prestige
+    description: >-
+      <p>Des ornements végétaux ou osseux portés par certains Tranchecrins
+      signalent des fonctions ou exploits locaux.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 62
+      - 62
+    drawn: false
+    flags: {}
+    _id: zh1C8VPZoBMbUBXS
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.zh1C8VPZoBMbUBXS'
+  - type: text
+    name: Lieu de mémoire tranchecrin
+    description: >-
+      <p>Des habitants défendent un site pour ses morts ou son histoire plutôt
+      que pour sa seule valeur matérielle.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 63
+      - 63
+    drawn: false
+    flags: {}
+    _id: lLpDoqDwPkMMWf6S
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.lLpDoqDwPkMMWf6S'
+  - type: text
+    name: Répartition de l'eau au terrier
+    description: >-
+      <p>Un usage commun organise l'accès à une source ; les anciens savent qui
+      a modifié les règles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 64
+      - 64
+    drawn: false
+    flags: {}
+    _id: odD41oALu9FF32Cr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.odD41oALu9FF32Cr'
+  - type: text
+    name: Hommage à Agamaggan
+    description: >-
+      <p>Des fidèles tranchecrins reconnaissent certains motifs du grand
+      sanglier et connaissent leurs interprétations propres.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 65
+      - 65
+    drawn: false
+    flags: {}
+    _id: NGa76moPZMqsJGBg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.NGa76moPZMqsJGBg'
+  - type: text
+    name: Épreuve du jeune guerrier
+    description: >-
+      <p>Une initiation locale exige une preuve de capacité ; la nature de cette
+      preuve peut faire débat.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 66
+      - 66
+    drawn: false
+    flags: {}
+    _id: EAWDupY1A2DiVbWf
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.EAWDupY1A2DiVbWf'
+  - type: text
+    name: Prise de parole du chef de bande
+    description: >-
+      <p>Les guerriers suivent un ordre de préséance ; la façon de contester une
+      décision dépend du rang reconnu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 67
+      - 67
+    drawn: false
+    flags: {}
+    _id: 3pLcJytjxNaLA3LL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.3pLcJytjxNaLA3LL'
+  - type: text
+    name: Usage de restitution d'un captif
+    description: >-
+      <p>Une communauté possède une procédure locale de remise d'un captif
+      contre garantie ou compensation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 68
+      - 68
+    drawn: false
+    flags: {}
+    _id: Uh64v5AFx6Q2UFtJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.Uh64v5AFx6Q2UFtJ'
+  - type: text
+    name: Signe de trêve local
+    description: >-
+      <p>Un objet porté ou présenté indique une demande de dialogue, si les deux
+      groupes en connaissent le sens.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 69
+      - 69
+    drawn: false
+    flags: {}
+    _id: qZdUkLct3nyliLoC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.qZdUkLct3nyliLoC'
+  - type: text
+    name: Propriété d'un trophée
+    description: >-
+      <p>Les témoins attachent davantage de valeur au récit vérifiable de la
+      prise qu'à l'objet seul.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 70
+      - 70
+    drawn: false
+    flags: {}
+    _id: eDGuiJi0E1c5PSB8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.eDGuiJi0E1c5PSB8'
+  - type: text
+    name: Formule de contrat gobelin
+    description: >-
+      <p>Une clause et un témoin valident l'accord dans ce réseau marchand ; la
+      parole informelle n'a pas le même poids.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 71
+      - 71
+    drawn: false
+    flags: {}
+    _id: qLew3dWrK1KqiOCD
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.qLew3dWrK1KqiOCD'
+  - type: text
+    name: Usage de l'acompte
+    description: >-
+      <p>Un paiement symbolique peut réserver une prestation et établir une
+      priorité connue du négociant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 72
+      - 72
+    drawn: false
+    flags: {}
+    _id: jYCS4660EfQAVjfi
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.jYCS4660EfQAVjfi'
+  - type: text
+    name: Marque d'atelier
+    description: >-
+      <p>Un artisan signe ses pièces ; ses pairs identifient la provenance et
+      les imitations.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 73
+      - 73
+    drawn: false
+    flags: {}
+    _id: ZX1JZsXiY8VJFqs7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.ZX1JZsXiY8VJFqs7'
+  - type: text
+    name: Neutralité commerciale revendiquée
+    description: >-
+      <p>Des marchands refusent qu'un conflit politique transforme leur comptoir
+      en position militaire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 74
+      - 74
+    drawn: false
+    flags: {}
+    _id: maNx8M6I4TOWlQ4Z
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.maNx8M6I4TOWlQ4Z'
+  - type: text
+    name: Prix de la réputation
+    description: >-
+      <p>Un négociant protège la confiance de ses clients ; des preuves
+      publiques de tromperie ont une valeur particulière.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 75
+      - 75
+    drawn: false
+    flags: {}
+    _id: E7Aidt8ecnceVPe6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.E7Aidt8ecnceVPe6'
+  - type: text
+    name: Règlement des litiges de comptoir
+    description: >-
+      <p>Un réseau marchand reconnaît certains arbitres, livres de comptes ou
+      témoins comme légitimes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 76
+      - 76
+    drawn: false
+    flags: {}
+    _id: zxPkb3VMPnKp3ZQr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.zxPkb3VMPnKp3ZQr'
+  - type: text
+    name: Cérémonie de mise à l'eau
+    description: >-
+      <p>Des marins partagent un geste de départ et connaissent les personnes
+      autorisées à assister aux préparatifs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 77
+      - 77
+    drawn: false
+    flags: {}
+    _id: crR13bfEYsU2bg58
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.crR13bfEYsU2bg58'
+  - type: text
+    name: Pavillons de navire
+    description: >-
+      <p>Les signes de reconnaissance indiquent appartenance, demande de
+      dialogue ou usage commercial selon les conventions connues.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 78
+      - 78
+    drawn: false
+    flags: {}
+    _id: 0Z3rpomfWbjFELNl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.0Z3rpomfWbjFELNl'
+  - type: text
+    name: Quart de veille
+    description: >-
+      <p>Les marins observent une répartition familière des responsabilités ;
+      les écarts deviennent visibles aux vétérans.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 79
+      - 79
+    drawn: false
+    flags: {}
+    _id: olKFqX40OIVL23Sc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.olKFqX40OIVL23Sc'
+  - type: text
+    name: Hommage aux morts en mer
+    description: >-
+      <p>Les proches gardent des noms et objets associés à un équipage disparu ;
+      ces souvenirs circulent entre ports.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 80
+      - 80
+    drawn: false
+    flags: {}
+    _id: GwGsNBeF5wB6AoKh
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.GwGsNBeF5wB6AoKh'
+  - type: text
+    name: Serment militaire de Kul Tiras
+    description: >-
+      <p>Certains vétérans accordent un poids particulier aux engagements pris
+      envers leurs compagnons ou leur commandement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 81
+      - 81
+    drawn: false
+    flags: {}
+    _id: GI5xroaUzY5A17LF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.GI5xroaUzY5A17LF'
+  - type: text
+    name: Salut de garnison
+    description: >-
+      <p>Une façon de s'adresser aux officiers révèle la connaissance des usages
+      militaires, sans suffire à prouver une identité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 82
+      - 82
+    drawn: false
+    flags: {}
+    _id: fL9R4hLXY3xGKX9a
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.fL9R4hLXY3xGKX9a'
+  - type: text
+    name: Réunion des anciens marins
+    description: >-
+      <p>Des compagnons de bord entretiennent leur solidarité après la
+      séparation de l'équipage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 83
+      - 83
+    drawn: false
+    flags: {}
+    _id: DDTccYrQYIJvZ6qV
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.DDTccYrQYIJvZ6qV'
+  - type: text
+    name: Livre de bord hérité
+    description: >-
+      <p>Des familles de marins conservent les récits de traversées et les
+      repères côtiers de leurs proches.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 84
+      - 84
+    drawn: false
+    flags: {}
+    _id: pRFRuXJugeANBsfj
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.pRFRuXJugeANBsfj'
+  - type: text
+    name: Vœu de la Lumière
+    description: >-
+      <p>Un fidèle accepte une obligation morale dont d'autres croyants peuvent
+      rappeler le sens, sans pouvoir lui imposer ses choix.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 85
+      - 85
+    drawn: false
+    flags: {}
+    _id: Sq0ZO5aWpr2a3VnY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.Sq0ZO5aWpr2a3VnY'
+  - type: text
+    name: Sanctuaire de guérison
+    description: >-
+      <p>Des patients de différentes origines peuvent bénéficier d'une
+      neutralité locale reconnue par les visiteurs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 86
+      - 86
+    drawn: false
+    flags: {}
+    _id: N5AStpjCxC8kJAys
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.N5AStpjCxC8kJAys'
+  - type: text
+    name: Sceau d'un ancien maître
+    description: >-
+      <p>Une lettre ou un objet portant son signe permet de renouer avec les
+      personnes qui ont reçu son enseignement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 87
+      - 87
+    drawn: false
+    flags: {}
+    _id: LATDSciTPnhVT8UY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.LATDSciTPnhVT8UY'
+  - type: text
+    name: Mémoire de Quel'Thalas
+    description: >-
+      <p>Des survivants reconnaissent des récits, lieux et usages antérieurs à
+      la chute ; leurs interprétations divergent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 88
+      - 88
+    drawn: false
+    flags: {}
+    _id: v9MLmjKvSikBKJn1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.v9MLmjKvSikBKJn1'
+  - type: text
+    name: Nom sin'dorei
+    description: >-
+      <p>Le choix de ce nom porte une mémoire collective ; son usage ou son
+      rejet peut ouvrir une conversation sur l'exil.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 89
+      - 89
+    drawn: false
+    flags: {}
+    _id: X7nBtvo9zj04tEFO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.X7nBtvo9zj04tEFO'
+  - type: text
+    name: Étiquette des anciens Hauts-Elfes
+    description: >-
+      <p>Certains exilés accordent de l'importance aux formules de courtoisie,
+      titres et formes d'hospitalité appris avant la catastrophe.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 90
+      - 90
+    drawn: false
+    flags: {}
+    _id: LnRbtuungwpDRk8A
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.LnRbtuungwpDRk8A'
+  - type: text
+    name: Tradition d'un maître de la Lumière
+    description: >-
+      <p>Les anciens élèves reconnaissent un exercice, une maxime ou un geste
+      transmis par le même enseignant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 91
+      - 91
+    drawn: false
+    flags: {}
+    _id: ldaPz0DUxYTijC1L
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.ldaPz0DUxYTijC1L'
+  - type: text
+    name: Souvenir de l'ancienne Alliance
+    description: >-
+      <p>Des combattants de générations différentes attribuent des obligations
+      différentes à leurs anciennes alliances.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 92
+      - 92
+    drawn: false
+    flags: {}
+    _id: 2C7xtdnrZTxJgxyk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.2C7xtdnrZTxJgxyk'
+  - type: text
+    name: Reliquaire de famille
+    description: >-
+      <p>Des proches distinguent ce qui relève de la mémoire intime de ce qui
+      peut être exposé ou échangé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 93
+      - 93
+    drawn: false
+    flags: {}
+    _id: uP7WoUrPcgI8Dc0t
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.uP7WoUrPcgI8Dc0t'
+  - type: text
+    name: Interdit sur les restes des morts
+    description: >-
+      <p>Une communauté considère certains gestes comme une profanation et peut
+      exiger réparation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 94
+      - 94
+    drawn: false
+    flags: {}
+    _id: mhvtHRMk4C0Eve3P
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.mhvtHRMk4C0Eve3P'
+  - type: text
+    name: Usage du nom d'emprunt
+    description: >-
+      <p>Des exilés emploient un autre nom dans certains lieux ; les anciens
+      contacts connaissent les deux identités.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 95
+      - 95
+    drawn: false
+    flags: {}
+    _id: NbgJ4iqTBKTP78lr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.NbgJ4iqTBKTP78lr'
+  - type: text
+    name: Fête saisonnière du village
+    description: >-
+      <p>Les tâches, repas et rassemblements suivent un calendrier local qui
+      change les disponibilités de chacun.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 96
+      - 96
+    drawn: false
+    flags: {}
+    _id: HglevGDuVwOWicfy
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.HglevGDuVwOWicfy'
+  - type: text
+    name: Récit chanté en plusieurs voix
+    description: >-
+      <p>Chaque participant connaît une partie du récit ; l'ensemble révèle une
+      tradition ou un souvenir commun.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 97
+      - 97
+    drawn: false
+    flags: {}
+    _id: 4swedN2QXm8xZkIc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.4swedN2QXm8xZkIc'
+  - type: text
+    name: Tradition artisanale familiale
+    description: >-
+      <p>Un geste de métier transmis dans une famille permet de reconnaître ses
+      membres ou ses apprentis.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 98
+      - 98
+    drawn: false
+    flags: {}
+    _id: AkqiWrYstpFpeO0i
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.AkqiWrYstpFpeO0i'
+  - type: text
+    name: Échange de présents diplomatiques
+    description: >-
+      <p>La valeur symbolique et le choix du destinataire comptent davantage que
+      le prix du cadeau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 99
+      - 99
+    drawn: false
+    flags: {}
+    _id: kO5vzePiurSG8vDV
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.kO5vzePiurSG8vDV'
+  - type: text
+    name: Serment entre peuples
+    description: >-
+      <p>Deux communautés conservent le souvenir d'un engagement commun ; sa
+      portée doit être négociée avec les témoins ou héritiers.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 100
+      - 100
+    drawn: false
+    flags: {}
+    _id: tNlxcv4E537i1KVC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157596
+      modifiedTime: 1797197157596
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!Cb37ROacgX0O9MJ1.tNlxcv4E537i1KVC'
+_id: Cb37ROacgX0O9MJ1
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197157596
+  modifiedTime: 1797197157596
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!tables!Cb37ROacgX0O9MJ1'

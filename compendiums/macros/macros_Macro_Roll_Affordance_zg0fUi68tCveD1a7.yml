@@ -1,0 +1,382 @@
+name: Macro Roll Affordance
+type: script
+command: >-
+  // WARBOUND — Générateur d'affordances | Foundry VTT 14
+
+  // V3.1 — correction DialogV2 : conteneur racine sans attributs.
+
+  // Macro de type Script. Exécuter en tant que MJ.
+
+  (async () => {
+    "use strict";
+    const { DialogV2 } = foundry.applications.api;
+    const { ChatMessage } = foundry.documents;
+    const Roll = foundry.dice.Roll;
+    const normalize = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const isAffordance = t => t.flags?.world?.warboundAffordance === true || /^warbound\s*[-–—:]\s*affordances?\b/i.test(normalize(t.name));
+    const order = ["physique", "geographique", "environnementale", "animale", "sociale", "culturelle", "magique-spirituelle"];
+    const tables = game.tables.contents.filter(t => t.isOwner && isAffordance(t)).sort((a,b) => {
+      const rank = t => { const i = order.indexOf(t.flags?.world?.warboundFamily); return i < 0 ? order.length : i; };
+      return rank(a)-rank(b) || a.name.localeCompare(b.name, "fr");
+    });
+    if (!tables.length) return ui.notifications.warn("Warbound : aucune table d'affordances accessible. Importez d'abord les tables dans le monde.");
+    const entries = table => table.results.contents.filter(r => r.type === "text" && Number.isInteger(r.weight) && r.weight > 0);
+    // DialogV2 nettoie les chaînes HTML. Un HTMLDivElement évite cette étape.
+    // CSS monté dans document.head, puis retiré à la fermeture de cette macro.
+    const familyMeta = {
+      physique: ["⚒", "Matière & mécanismes", "#e8ae63"],
+      geographique: ["▲", "Relief & passages", "#cbb582"],
+      environnementale: ["≋", "Climat & phénomènes", "#8ec9cf"],
+      animale: ["♞", "Faune & instincts", "#a9c881"],
+      sociale: ["⚑", "Relations & intérêts", "#e7a0a0"],
+      culturelle: ["◈", "Coutumes & héritage", "#d8b0e8"],
+      "magique-spirituelle": ["✦", "Arcanes & esprits", "#b3b0f3"]
+    };
+    const modes = [
+      ["with", "Avec", "Avec remise : doublons possibles."],
+      ["batch", "Lot", "Sans remise pour ce lot : aucun doublon, sans modifier la table."],
+      ["persistent", "Suivi", "Sans remise persistant : mémorise les résultats déjà tirés."]
+    ];
+    const visModes = [
+      ["gm", "MJ privé", "fa-lock", "Visible par les MJ et l'auteur du lancer."],
+      ["public", "Public", "fa-users", "Visible par tous."],
+      ["blind", "Aveugle", "fa-eye-slash", "Visible par les MJ uniquement."],
+      ["self", "Personnel", "fa-user", "Visible par vous uniquement."]
+    ];
+    // DialogV2 V14 exige un div externe sans aucun attribut.
+    const content = document.createElement("div");
+    const root = document.createElement("div");
+    content.append(root);
+    root.className = "wb3-panel";
+    const rows = tables.map((t,i) => {
+      const all = entries(t), remaining = all.filter(r=>!r.drawn).length;
+      const name = t.name.replace(/^Warbound\s*[-–—:]\s*Affordances?\s*[-–—:]\s*/i, "");
+      const key = t.flags?.world?.warboundFamily || normalize(name).replace(/ et /g,"-").replace(/\s+/g,"-");
+      const [glyph,sub,color] = familyMeta[key] || ["◆","Table d'affordances","#d3b17a"];
+      const def = t.replacement ? "with" : "batch";
+      return `<div class="wb3-row" data-index="${i}" data-all="${all.length}" data-left="${remaining}" style="--family:${color}">
+        <button type="button" class="wb3-family" data-cmd="toggle" aria-pressed="false" title="Activer ou désactiver ${esc(name)}"><span class="wb3-glyph" aria-hidden="true">${glyph}</span><span class="wb3-names"><b>${esc(name)}</b><small>${esc(sub)} · ${all.length} entrées</small></span></button>
+        <div class="wb3-counter"><button type="button" data-cmd="minus" aria-label="Retirer un tirage : ${esc(name)}">−</button><input type="number" name="qty_${i}" aria-label="Nombre de tirages : ${esc(name)}" min="0" max="100" step="1" value="0" inputmode="numeric"><button type="button" data-cmd="plus" aria-label="Ajouter un tirage : ${esc(name)}">+</button></div>
+        <div class="wb3-remise" role="group" aria-label="Remise : ${esc(name)}"><input type="hidden" name="replacement_${i}" value="${def}">${modes.map(([val,label,tip])=>`<button type="button" data-cmd="mode" data-value="${val}" aria-pressed="${val===def}" title="${esc(tip)}${val==='persistent'?` (${remaining} disponibles)`:''}">${label}</button>`).join("")}</div>
+      </div>`;
+    }).join("");
+    root.innerHTML = `<div class="wb3-hero"><div class="wb3-brand"><span class="wb3-mark" aria-hidden="true">✦</span><div><div class="wb3-kicker">AU NOM DE LA HORDE</div><div class="wb3-title">Affordances</div></div></div><div class="wb3-total" aria-live="polite"><b data-total>0</b><span>tirages · <span data-families>0</span> familles</span></div></div>
+      <div class="wb3-tools"><span>Choisis les leviers de ta scène.</span><div><button type="button" data-cmd="all-one" title="Un tirage dans chaque famille">Tout à 1</button><button type="button" data-cmd="all-zero" title="Désactiver toutes les familles">Tout à 0</button></div></div>
+      <div class="wb3-columns"><span>Famille</span><span>Tirages</span><span>Remise</span></div>
+      <div class="wb3-rows">${rows}</div>
+      <div class="wb3-legend"><span><b>Avec</b> · doublons possibles</span><span><b>Lot</b> · uniques ici</span><span><b>Suivi</b> · uniques entre sessions</span></div>
+      <div class="wb3-visibility"><span>Visibilité</span><div role="group" aria-label="Visibilité des résultats"><input type="hidden" name="messageMode" value="gm">${visModes.map(([val,label,icon,tip])=>`<button type="button" data-cmd="visibility" data-value="${val}" aria-pressed="${val==='gm'}" title="${esc(tip)}"><i class="fa-solid ${icon}" aria-hidden="true"></i> ${label}</button>`).join("")}</div></div>`;
+    const css = document.createElement("style");
+    css.textContent = `
+  .wb3-window { --wb3-gold:#d8b16b; background:#1b1716 !important; color:#f1e4ce
+  !important; border:1px solid #80613d !important; box-shadow:0 12px 48px #000b
+  !important; }
+
+  .wb3-window .window-header { background:linear-gradient(90deg,#2c1716,#201b18)
+  !important; color:#e7d2ab !important; border-bottom:1px solid #715033
+  !important; }
+
+  .wb3-window .window-content { background:#1b1716 !important; padding:10px
+  !important; color:#f1e4ce !important; }
+
+  .wb3-window .dialog-form { gap:8px !important; }
+
+  .wb3-panel { container-type:inline-size; display:block !important; width:100%
+  !important; color:#f0e2c9 !important; font:13px/1.2 system-ui,sans-serif
+  !important; }
+
+  .wb3-panel * { box-sizing:border-box; }
+
+  .wb3-panel button { display:inline-flex !important; align-items:center
+  !important; justify-content:center !important; gap:5px !important; min-width:0
+  !important; min-height:0 !important; width:auto !important; height:30px
+  !important; margin:0 !important; padding:0 9px !important; border:1px solid
+  #5e4d3c !important; border-radius:4px !important; background:#28221f
+  !important; color:#e0d0b6 !important; font:600 12px/1 system-ui,sans-serif
+  !important; box-shadow:none !important; text-shadow:none !important;
+  cursor:pointer !important; white-space:nowrap; }
+
+  .wb3-panel button:hover:not(:disabled) { border-color:#e2b875 !important;
+  background:#403023 !important; color:#fff0d0 !important; }
+
+  .wb3-panel button:focus-visible,.wb3-panel input:focus-visible { outline:2px
+  solid #f4cb83 !important; outline-offset:2px; }
+
+  .wb3-panel button:disabled { opacity:.38; cursor:default !important; }
+
+  .wb3-panel button[aria-pressed="true"] { background:#59352a !important;
+  border-color:#d8a560 !important; color:#fff0cb !important; }
+
+  .wb3-hero { display:flex !important; justify-content:space-between;
+  align-items:center; gap:8px; padding:9px 12px;
+  background:radial-gradient(ellipse at 10% 50%,#6a2921 0%,#3b211d 36%,#251e1a
+  85%); border:1px solid #906541; border-radius:5px; }
+
+  .wb3-brand { display:flex; align-items:center; gap:10px; }
+
+  .wb3-mark { display:grid; place-items:center; flex:0 0 34px; height:34px;
+  border:1px solid #c29759; color:#f3d09a; background:#451f1a; font-size:26px;
+  transform:rotate(0deg); }
+
+  .wb3-kicker { color:#e0b779; font-size:9px; font-weight:700;
+  letter-spacing:2px; }
+
+  .wb3-title { font:bold 25px/1.08 Georgia,serif; color:#ffe8b9; text-shadow:0
+  1px 3px #000; }
+
+  .wb3-total { display:flex; align-items:center; gap:8px; color:#cfb897;
+  font-size:11px; white-space:nowrap; }
+
+  .wb3-total b { font:700 29px/1 Georgia,serif; color:#ffdc95;
+  font-variant-numeric:tabular-nums; }
+
+  .wb3-tools { display:flex; justify-content:space-between; align-items:center;
+  gap:6px; padding:8px 0 5px; color:#c5b29b; font-size:12px; }
+
+  .wb3-tools > div { display:flex; gap:5px; }
+
+  .wb3-panel .wb3-tools button { height:26px !important; }
+
+  .wb3-columns,.wb3-row { display:grid !important;
+  grid-template-columns:minmax(0,1fr) 108px 204px; gap:12px; align-items:center;
+  }
+
+  .wb3-columns { padding:4px 9px; color:#bba384; text-transform:uppercase;
+  font-weight:700; font-size:9px; letter-spacing:1px; }
+
+  .wb3-columns > span:not(:first-child) { text-align:center; }
+
+  .wb3-rows { display:grid !important; gap:3px; }
+
+  .wb3-row { min-height:43px; padding:5px 9px; border:1px solid #41362c;
+  border-left:3px solid #66513b; border-radius:4px; background:#241f1c; }
+
+  .wb3-row:nth-child(even) { background:#2b2420; }
+
+  .wb3-row.wb3-active { border-color:#765334; border-left-color:var(--family);
+  background:linear-gradient(90deg,#422923,#2d241d 70%); }
+
+  .wb3-panel .wb3-family { width:100% !important; height:auto !important;
+  justify-content:flex-start !important; text-align:left !important;
+  background:transparent !important; border:0 !important; padding:0 !important;
+  color:#e9dfcd !important; gap:8px !important; }
+
+  .wb3-panel .wb3-family[aria-pressed="true"] { background:transparent
+  !important; color:#fff0cf !important; }
+
+  .wb3-glyph { display:grid; place-items:center; width:28px; height:28px;
+  flex:none; border:1px solid #5b4c39; border-radius:3px; font:19px/1
+  Georgia,serif; color:var(--family); background:#191615; }
+
+  .wb3-active .wb3-glyph { border-color:var(--family); }
+
+  .wb3-names { min-width:0; display:block; white-space:normal; }
+
+  .wb3-names b { display:block; font-size:12.5px; line-height:1.15; }
+
+  .wb3-names small { display:block; font-size:10px; font-weight:400;
+  color:#bcae9a; margin-top:3px; line-height:1.05; }
+
+  .wb3-counter { display:grid !important; grid-template-columns:31px 40px 31px;
+  gap:3px; align-items:center; }
+
+  .wb3-panel .wb3-counter button { width:31px !important; padding:0 !important;
+  font-size:18px !important; }
+
+  .wb3-panel .wb3-counter input { appearance:textfield !important;
+  -moz-appearance:textfield !important; width:40px !important; min-width:0
+  !important; max-width:40px !important; height:30px !important; padding:0
+  !important; margin:0 !important; text-align:center !important; font:700 15px/1
+  system-ui,sans-serif !important; color:#f7d79c !important; background:#151312
+  !important; border:1px solid #69513a !important; border-radius:3px !important;
+  box-shadow:none !important; }
+
+  .wb3-panel .wb3-counter input::-webkit-inner-spin-button,.wb3-panel
+  .wb3-counter input::-webkit-outer-spin-button { appearance:none; margin:0; }
+
+  .wb3-remise { display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)); gap:3px; }
+
+  .wb3-panel .wb3-remise button { width:100% !important; padding:0 4px
+  !important; }
+
+  .wb3-legend { display:flex; justify-content:space-between; flex-wrap:wrap;
+  gap:3px 8px; padding:6px 2px; color:#bca88e; font-size:10px; }
+
+  .wb3-legend b { color:#efd3a1; }
+
+  .wb3-visibility { display:flex !important; align-items:center; gap:12px;
+  border-top:1px solid #5c4832; padding-top:7px; color:#d5b98d; font-weight:700;
+  }
+
+  .wb3-visibility > div { display:grid !important;
+  grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px; flex:1; min-width:0; }
+
+  .wb3-panel .wb3-visibility button { width:100% !important; padding:0 5px
+  !important; }
+
+  .wb3-window button[data-action="draw"] {
+  background:linear-gradient(#8a3026,#5b211c) !important; color:#fff0cc
+  !important; border:1px solid #ba8c52 !important; font-weight:700 !important;
+  box-shadow:none !important; min-height:32px !important; }
+
+  .wb3-window button[data-action="draw"]:disabled { opacity:.4; }
+
+  .wb3-window button[data-action="cancel"] { background:#2c2420 !important;
+  color:#d6c3a6 !important; border:1px solid #5e4d3c !important; min-height:32px
+  !important; }
+
+  @container (max-width:535px) { .wb3-columns,.wb3-row
+  {grid-template-columns:minmax(0,1fr) 108px
+  150px;gap:5px;padding-left:4px;padding-right:4px} .wb3-names small
+  {display:none} .wb3-names b {font-size:11px} .wb3-visibility {gap:5px}
+  .wb3-panel .wb3-visibility button {font-size:10px !important} }
+
+  @container (max-width:390px) { .wb3-columns {display:none !important} .wb3-row
+  {grid-template-columns:minmax(0,1fr) 108px} .wb3-remise {grid-column:1/-1}
+  .wb3-title {font-size:20px} .wb3-tools > span {display:none} .wb3-visibility
+  {display:block !important} }
+
+  @media (max-height:650px) { .wb3-window .window-content {padding:6px
+  !important} .wb3-hero {padding:5px 8px} .wb3-row
+  {min-height:36px;padding-top:2px;padding-bottom:2px} .wb3-tools {padding:4px 0
+  2px} .wb3-legend {padding:3px 2px} .wb3-names small {display:none} }
+
+  `;
+    const bound = new WeakSet();
+    function bindUI(panel, win) {
+      if (!panel || bound.has(panel)) return;
+      bound.add(panel);
+      const rows = [...panel.querySelectorAll(".wb3-row")];
+      const input = row => row.querySelector('input[type="number"]');
+      const mode = row => row.querySelector('input[type="hidden"]');
+      const maxFor = row => Math.min(100, mode(row).value === "persistent" ? Number(row.dataset.left) : mode(row).value === "batch" ? Number(row.dataset.all) : Number(row.dataset.all) > 0 ? 100 : 0);
+      const read = row => Math.max(0, Math.min(maxFor(row), Math.trunc(Number(input(row).value)||0)));
+      const set = (row,n) => { input(row).value = String(Math.max(0,Math.min(maxFor(row), Math.trunc(n)||0))); };
+      function update() {
+        let total=0, families=0, invalid=false;
+        for (const row of rows) {
+          const field=input(row), n=read(row), max=maxFor(row);
+          field.max=String(max);
+          if (field.value!=="" && (!Number.isInteger(Number(field.value)) || Number(field.value)<0 || Number(field.value)>max)) invalid=true;
+          total+=n; families+=Number(n>0);
+          row.classList.toggle("wb3-active",n>0);
+          row.querySelector('[data-cmd="toggle"]').setAttribute("aria-pressed",String(n>0));
+          row.querySelector('[data-cmd="minus"]').disabled=n===0;
+          row.querySelector('[data-cmd="plus"]').disabled=n>=max;
+        }
+        panel.querySelector("[data-total]").textContent=String(total);
+        panel.querySelector("[data-families]").textContent=String(families);
+        const launch=win?.querySelector('button[data-action="draw"]');
+        if(launch) launch.disabled=!total||invalid;
+      }
+      panel.addEventListener("click", e=>{
+        const btn=e.target.closest("button[data-cmd]");
+        if(!btn || !panel.contains(btn)) return;
+        e.preventDefault(); e.stopPropagation();
+        const row=btn.closest(".wb3-row"), cmd=btn.dataset.cmd;
+        if(cmd==="plus") set(row,read(row)+1);
+        else if(cmd==="minus") set(row,read(row)-1);
+        else if(cmd==="toggle") set(row,read(row)?0:1);
+        else if(cmd==="all-one"||cmd==="all-zero") rows.forEach(r=>set(r,cmd==="all-one"?1:0));
+        else if(cmd==="mode") {
+          mode(row).value=btn.dataset.value;
+          row.querySelectorAll('[data-cmd="mode"]').forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+          set(row,Number(input(row).value));
+        } else if(cmd==="visibility") {
+          panel.querySelector('[name="messageMode"]').value=btn.dataset.value;
+          panel.querySelectorAll('[data-cmd="visibility"]').forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+        }
+        update();
+      });
+      panel.addEventListener("input",e=>{ if(e.target.matches('input[type="number"]')) update(); });
+      panel.addEventListener("change",e=>{ if(e.target.matches('input[type="number"]')) {const row=e.target.closest(".wb3-row"); set(row,Number(e.target.value)); update();} });
+      update();
+    }
+    document.head.append(css);
+    let choice;
+    try {
+      choice = await DialogV2.wait({
+        window:{title:"Warbound — Générateur d’affordances"},
+        position:{width:Math.min(690,window.innerWidth-24),height:"auto"},
+        content, rejectClose:false,
+        render:(_event,dialog)=>{
+          const win=dialog.element;
+          win.classList.add("wb3-window");
+          bindUI(win.querySelector(".wb3-panel"),win);
+        },
+        buttons:[{action:"draw",label:"Lancer les dés",icon:"fa-solid fa-dice-d20",default:true,callback:(_event,button)=>{
+          const fd=new FormData(button.form);
+          return {mode:String(fd.get("messageMode")), selections:tables.flatMap((t,i)=>{
+            const count=Number(fd.get(`qty_${i}`));
+            return count>0?[{id:t.id,count,replacement:String(fd.get(`replacement_${i}`))}]:[];
+          })};
+        }},{action:"cancel",label:"Annuler",callback:()=>false}]
+      });
+    } finally { css.remove(); }
+    if (!choice || typeof choice !== "object" || !Array.isArray(choice.selections)) return;
+    if (!choice.selections.length) return ui.notifications.warn("Sélectionnez au moins une table.");
+    if (!["gm","public","blind","self"].includes(choice.mode)) throw Error("Mode de visibilité invalide.");
+    // Prévalidation complète : aucun tirage si une seule sélection est impossible.
+    const jobs = [];
+    for (const s of choice.selections) {
+      const table = game.tables.get(s.id);
+      if (!table?.isOwner || !isAffordance(table)) return ui.notifications.warn("Une table sélectionnée n’est plus disponible.");
+      if (!Number.isInteger(s.count) || s.count < 1 || s.count > 100) return ui.notifications.warn(`${table.name} : choisissez un nombre entier entre 1 et 100.`);
+      if (!["batch","with","persistent"].includes(s.replacement)) return ui.notifications.warn("Mode de remise invalide.");
+      const pool=entries(table).filter(r=>s.replacement!=="persistent" || !r.drawn);
+      if (!pool.length || (s.replacement!=="with" && s.count>pool.length)) return ui.notifications.warn(`${table.name} : ${pool.length} résultat(s) éligible(s) pour ${s.count} demandé(s). Réduisez le nombre ou réinitialisez les résultats de la table.`);
+      jobs.push({...s,table,pool:[...pool]});
+    }
+    // Tirage pondéré réel, sans mutation de la formule ni du réglage replacement.
+    // Pour les tables fournies (poids 1), le dé est d100 puis d99, etc. sans remise.
+    for (const job of jobs) {
+      const results=[], rolls=[];
+      for (let i=0;i<job.count;i++) {
+        const weight=job.pool.reduce((n,r)=>n+r.weight,0);
+        const roll=await new Roll(`1d${weight}`).evaluate({allowInteractive:false});
+        let ticket=Number(roll.total), index=-1;
+        for(let j=0;j<job.pool.length;j++) { ticket-=job.pool[j].weight; if(ticket<=0){index=j;break;} }
+        if(index<0) throw Error(`Résultat de dé hors plage : ${job.table.name}`);
+        const result=job.pool[index];
+        results.push(result); rolls.push(roll);
+        if(job.replacement!=="with") job.pool.splice(index,1);
+      }
+      const labels={with:"Avec remise",batch:"Sans remise · lot",persistent:"Sans remise · persistant"};
+      // La description de ces tables est du HTML simple créé par le MJ ; on l'affiche en texte échappé.
+      const plain = html => {const node=new DOMParser().parseFromString(String(html??""),"text/html");return node.body.textContent.trim();};
+      const body=results.map((r,i)=>{
+        const range=r.range?.length===2?(r.range[0]===r.range[1]?r.range[0]:r.range.join("–")):"?";
+        return `<li><strong>${esc(r.name)}</strong> <small>(entrée ${esc(range)} · ${esc(rolls[i].formula)} = ${esc(rolls[i].total)})</small><br>${esc(plain(r.description))}</li>`;
+      }).join("");
+      const data={speaker:ChatMessage.getSpeaker({alias:"Warbound · Affordances"}),flavor:esc(job.table.name),content:`<div><p><strong>${esc(job.table.name)}</strong><br><small>${job.count} tirage(s) · ${labels[job.replacement]}</small></p><ol>${body}</ol></div>`,rolls:rolls.map(r=>JSON.stringify(r.toJSON())),whisper:[],blind:false};
+      // V14 : applyMode utilise public/gm/blind/self (et non les anciens *roll).
+      await ChatMessage.create(ChatMessage.applyMode(data,choice.mode));
+      if(job.replacement==="persistent") await job.table.updateEmbeddedDocuments("TableResult",results.map(r=>({_id:r.id,drawn:true})));
+    }
+  })().catch(err=>{console.error("Warbound |
+  Affordances",err);ui.notifications.error(`Warbound : ${err.message}. Consultez
+  la console (F12).`);});
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_generateur-icon.webp
+_id: zg0fUi68tCveD1a7
+author: null
+approver: null
+scope: global
+folder: null
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags: {}
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797199749133
+  modifiedTime: 1797199749138
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+sort: 0
+_key: '!macros!zg0fUi68tCveD1a7'

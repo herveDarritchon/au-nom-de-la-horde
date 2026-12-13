@@ -1,0 +1,2428 @@
+name: Warbound — Affordances — Environnementale
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_environnementale-icon.webp
+description: >-
+  <p><strong>Warbound · Environnementale · 1d100.</strong> Météo, lumière, sons,
+  eau, végétation et matières du terrain.</p><p>Propositions MJ, à adapter au
+  lieu et à l’époque. Une entrée est une possibilité d’interaction, pas une
+  solution obligatoire. Les effets et coutumes spécifiques sont des adaptations,
+  pas des affirmations de lore officiel.</p>
+replacement: true
+displayRoll: true
+folder: RgA2g5rbrLPCAjWX
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  world:
+    warboundAffordance: true
+    warboundFamily: environnementale
+    warboundVersion: '1.0'
+formula: 1d100
+results:
+  - type: text
+    name: Rafales de poussière rouge
+    description: >-
+      <p>Elles réduisent temporairement la visibilité et effacent
+      progressivement les traces superficielles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _id: qP840WkFmdqQrOp5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.qP840WkFmdqQrOp5'
+  - type: text
+    name: Vent dominant
+    description: >-
+      <p>La fumée, les odeurs et les sons faibles se propagent plus facilement
+      dans une direction.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _id: 2cMEQkx6ICyHo5UC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.2cMEQkx6ICyHo5UC'
+  - type: text
+    name: Tourbillon de sable
+    description: >-
+      <p>Un petit vortex suit le relief, soulève les matériaux légers et rend
+      les mouvements d'air visibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _id: VEZuaX78a6JkjHll
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.VEZuaX78a6JkjHll'
+  - type: text
+    name: Chaleur accablante
+    description: >-
+      <p>Les efforts prolongés et le port d'armures deviennent pénibles ; les
+      zones ombragées attirent les êtres vivants.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _id: 7H940d3u21x0qZf2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.7H940d3u21x0qZf2'
+  - type: text
+    name: Nuit sans lune
+    description: >-
+      <p>Les silhouettes se confondent avec le fond ; les sources de lumière se
+      remarquent de loin.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _id: ei2E7kKbwbcTPFfd
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.ei2E7kKbwbcTPFfd'
+  - type: text
+    name: Pleine lune dégagée
+    description: >-
+      <p>Les surfaces claires et les mouvements à découvert sont visibles sans
+      torche.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _id: i0BqQbYg3BmFSowH
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.i0BqQbYg3BmFSowH'
+  - type: text
+    name: Aube rasante
+    description: >-
+      <p>La lumière allonge les ombres et fait ressortir reliefs, empreintes et
+      poussière en suspension.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _id: LuQJuDtXLligpMT4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.LuQJuDtXLligpMT4'
+  - type: text
+    name: Soleil dans les yeux
+    description: >-
+      <p>La position de l'astre gêne l'observation vers un secteur précis
+      pendant un temps limité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _id: WPfDL6gTwl3Ra5LP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.WPfDL6gTwl3Ra5LP'
+  - type: text
+    name: Mirage de chaleur
+    description: >-
+      <p>Les contours lointains se déforment ; les distances et détails sont
+      difficiles à apprécier.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 9
+      - 9
+    drawn: false
+    flags: {}
+    _id: ToirTVokD6105DS8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.ToirTVokD6105DS8'
+  - type: text
+    name: Ombre mobile d'une falaise
+    description: >-
+      <p>La bande fraîche avance au fil des heures, changeant les zones d'abri
+      disponibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 10
+      - 10
+    drawn: false
+    flags: {}
+    _id: KzWnJ9CPA43cNfGV
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.KzWnJ9CPA43cNfGV'
+  - type: text
+    name: Orage sec
+    description: >-
+      <p>Les éclairs illuminent brièvement la région ; le tonnerre couvre les
+      sons ordinaires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 11
+      - 11
+    drawn: false
+    flags: {}
+    _id: Uc1JbaPY7yPja8uA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.Uc1JbaPY7yPja8uA'
+  - type: text
+    name: Pluie brutale
+    description: >-
+      <p>Le sol dur devient glissant et les dépressions se remplissent
+      rapidement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _id: MORQxu5GU2fXbdav
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.MORQxu5GU2fXbdav'
+  - type: text
+    name: Crue éclair annoncée
+    description: >-
+      <p>Des grondements en amont et une eau chargée de débris annoncent une
+      hausse prochaine du débit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 13
+      - 13
+    drawn: false
+    flags: {}
+    _id: KTshYWfGgaRaamMw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.KTshYWfGgaRaamMw'
+  - type: text
+    name: Gouttes sous une voûte
+    description: >-
+      <p>Un égouttement régulier révèle une infiltration et masque les petits
+      bruits proches.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 14
+      - 14
+    drawn: false
+    flags: {}
+    _id: BzNCRYPuh1Ycrefk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.BzNCRYPuh1Ycrefk'
+  - type: text
+    name: Brouillard côtier
+    description: >-
+      <p>Le relief proche reste perceptible, mais les repères distants
+      disparaissent dans la brume.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 15
+      - 15
+    drawn: false
+    flags: {}
+    _id: 9xJ5kasVvY7sAjYy
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.9xJ5kasVvY7sAjYy'
+  - type: text
+    name: Embruns salés
+    description: >-
+      <p>Les surfaces métalliques et rocheuses deviennent humides ; le sel se
+      dépose sur les objets.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 16
+      - 16
+    drawn: false
+    flags: {}
+    _id: HnAxqW2iNsbMJTJ4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.HnAxqW2iNsbMJTJ4'
+  - type: text
+    name: Marée montante
+    description: >-
+      <p>L'eau gagne les points bas à un rythme perceptible et réduit les
+      surfaces de circulation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 17
+      - 17
+    drawn: false
+    flags: {}
+    _id: QZzhHnSYRLl31Z9v
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.QZzhHnSYRLl31Z9v'
+  - type: text
+    name: Marée descendante
+    description: >-
+      <p>Des rochers, débris et passages intertidaux réapparaissent
+      progressivement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 18
+      - 18
+    drawn: false
+    flags: {}
+    _id: HeFaFBLJXYWwskpw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.HeFaFBLJXYWwskpw'
+  - type: text
+    name: Courant de retour
+    description: >-
+      <p>Un chenal visible entraîne les objets flottants vers le large ; les
+      écumes en indiquent la direction.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 19
+      - 19
+    drawn: false
+    flags: {}
+    _id: ovSGbO3mzX4mREDa
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.ovSGbO3mzX4mREDa'
+  - type: text
+    name: Houle régulière
+    description: >-
+      <p>Les vagues alternent périodes d'accalmie et de ressac sur les mêmes
+      rochers.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 20
+      - 20
+    drawn: false
+    flags: {}
+    _id: WamQuEAINdxS757N
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.WamQuEAINdxS757N'
+  - type: text
+    name: Calme plat
+    description: >-
+      <p>Les sons et perturbations de la surface de l'eau se distinguent
+      nettement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 21
+      - 21
+    drawn: false
+    flags: {}
+    _id: fkrAgvKD36FWIk9O
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.fkrAgvKD36FWIk9O'
+  - type: text
+    name: Remous autour d'un obstacle
+    description: >-
+      <p>Des tourbillons concentrent les objets flottants en certains
+      points.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 22
+      - 22
+    drawn: false
+    flags: {}
+    _id: 4CvKaMXgOhOM0lcB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.4CvKaMXgOhOM0lcB'
+  - type: text
+    name: Eau boueuse
+    description: >-
+      <p>Les mouvements sous la surface restent difficiles à distinguer ; les
+      remous trahissent les perturbations.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 23
+      - 23
+    drawn: false
+    flags: {}
+    _id: jjTY28qHBZ4xCqqR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.jjTY28qHBZ4xCqqR'
+  - type: text
+    name: Eau limpide
+    description: >-
+      <p>Les objets immergés et les ombres mouvantes se repèrent depuis la rive
+      éclairée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 24
+      - 24
+    drawn: false
+    flags: {}
+    _id: R8Mj2SQt3XAR6A9M
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.R8Mj2SQt3XAR6A9M'
+  - type: text
+    name: Source tiède
+    description: >-
+      <p>Une eau plus chaude que l'air forme une brume locale et attire
+      certaines créatures.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 25
+      - 25
+    drawn: false
+    flags: {}
+    _id: PEHsgBvJyU5TsscB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.PEHsgBvJyU5TsscB'
+  - type: text
+    name: Source intermittente
+    description: >-
+      <p>L'écoulement varie selon un rythme ; les rigoles voisines restent
+      parfois sèches.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 26
+      - 26
+    drawn: false
+    flags: {}
+    _id: BAnYgWgnp79n1clk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.BAnYgWgnp79n1clk'
+  - type: text
+    name: Suintement de paroi
+    description: >-
+      <p>L'humidité rend une portion du mur glissante et marque le trajet de
+      l'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 27
+      - 27
+    drawn: false
+    flags: {}
+    _id: nyg9o8obJi1SKzsF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.nyg9o8obJi1SKzsF'
+  - type: text
+    name: Dépôt de sel
+    description: >-
+      <p>Des cristaux clairs se déposent là où l'eau s'évapore ; ils dessinent
+      d'anciens écoulements.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 28
+      - 28
+    drawn: false
+    flags: {}
+    _id: k7jKDTbZlCCn2iOU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.k7jKDTbZlCCn2iOU'
+  - type: text
+    name: Croûte d'argile
+    description: >-
+      <p>La terre craquelée garde les traces de pression et se ramollit avec
+      l'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 29
+      - 29
+    drawn: false
+    flags: {}
+    _id: NlKySNtLhDa5Qf6w
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.NlKySNtLhDa5Qf6w'
+  - type: text
+    name: Boue collante
+    description: >-
+      <p>Elle adhère aux semelles et aux roues, ralentit le mouvement et
+      conserve des empreintes nettes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 30
+      - 30
+    drawn: false
+    flags: {}
+    _id: Szrwo7xav5et39vx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.Szrwo7xav5et39vx'
+  - type: text
+    name: Gravier sonore
+    description: >-
+      <p>Le sol crisse sous les pas ; des surfaces plus dures permettent de
+      réduire ce bruit.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 31
+      - 31
+    drawn: false
+    flags: {}
+    _id: voMbudjrg3fCQMdF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.voMbudjrg3fCQMdF'
+  - type: text
+    name: Sable meuble
+    description: >-
+      <p>Il amortit les chocs légers mais rend la traction et le déplacement
+      pénibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 32
+      - 32
+    drawn: false
+    flags: {}
+    _id: 25NtPqbN7IFoe6SP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.25NtPqbN7IFoe6SP'
+  - type: text
+    name: Poussière de cendre
+    description: >-
+      <p>Elle recouvre objets et corps d'un voile gris où chaque contact laisse
+      une marque.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 33
+      - 33
+    drawn: false
+    flags: {}
+    _id: zxOvJQtBqf7pRKi2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.zxOvJQtBqf7pRKi2'
+  - type: text
+    name: Sol de roche polie
+    description: <p>Les prises sont rares et l'humidité diminue fortement l'adhérence.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 34
+      - 34
+    drawn: false
+    flags: {}
+    _id: 6nBfUDSlvYJJsRvD
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.6nBfUDSlvYJJsRvD'
+  - type: text
+    name: Terrain crevassé
+    description: >-
+      <p>Les petites fissures arrêtent certains objets roulants et gênent les
+      pieds ou les roues.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 35
+      - 35
+    drawn: false
+    flags: {}
+    _id: C17DV4R1bzDBIvza
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.C17DV4R1bzDBIvza'
+  - type: text
+    name: Vibration du sol
+    description: >-
+      <p>Des secousses faibles se transmettent par la roche avant d'être
+      audibles dans l'air.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 36
+      - 36
+    drawn: false
+    flags: {}
+    _id: cIZrMZaWTPjKo2ht
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.cIZrMZaWTPjKo2ht'
+  - type: text
+    name: Chute de cailloux
+    description: >-
+      <p>De petits fragments tombent régulièrement d'une paroi, signalant une
+      zone instable.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 37
+      - 37
+    drawn: false
+    flags: {}
+    _id: rIfQfpqJKVEUAAib
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.rIfQfpqJKVEUAAib'
+  - type: text
+    name: Érosion sous une corniche
+    description: >-
+      <p>Le vent et l'eau ont rongé la base d'un surplomb ; les fissures
+      s'étendent lentement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 38
+      - 38
+    drawn: false
+    flags: {}
+    _id: DIoaI08lBUbIaaN0
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.DIoaI08lBUbIaaN0'
+  - type: text
+    name: Écho directionnel
+    description: >-
+      <p>Certains angles de roche renvoient les voix vers un secteur
+      éloigné.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 39
+      - 39
+    drawn: false
+    flags: {}
+    _id: FvXbYgBkDzNtmzTA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.FvXbYgBkDzNtmzTA'
+  - type: text
+    name: Silence de caverne
+    description: >-
+      <p>Les gouttes, grincements et mouvements lointains ressortent dans
+      l'absence de bruit ambiant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 40
+      - 40
+    drawn: false
+    flags: {}
+    _id: WzHfSzn5UVQnFSi1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.WzHfSzn5UVQnFSi1'
+  - type: text
+    name: Ventilation souterraine
+    description: >-
+      <p>L'air circule entre différentes ouvertures ; la direction change avec
+      la température.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 41
+      - 41
+    drawn: false
+    flags: {}
+    _id: IxWkJ0pEfFTrMRS9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.IxWkJ0pEfFTrMRS9'
+  - type: text
+    name: Poche de chaleur
+    description: >-
+      <p>Une zone souterraine reste chaude et produit des courants ascendants
+      près des ouvertures.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 42
+      - 42
+    drawn: false
+    flags: {}
+    _id: HRPtrtu64afjKJr9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.HRPtrtu64afjKJr9'
+  - type: text
+    name: Poche d'air vicié
+    description: >-
+      <p>Les flammes faiblissent et la respiration devient pénible dans un
+      recoin mal ventilé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 43
+      - 43
+    drawn: false
+    flags: {}
+    _id: vkKCVWRM7BepIxBX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.vkKCVWRM7BepIxBX'
+  - type: text
+    name: Condensation
+    description: >-
+      <p>Des perles d'eau se forment sur les surfaces froides ; les traces de
+      doigts se distinguent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 44
+      - 44
+    drawn: false
+    flags: {}
+    _id: 5OR298ZBZrSf3UzA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.5OR298ZBZrSf3UzA'
+  - type: text
+    name: Vapeur géothermale
+    description: >-
+      <p>Des fissures émettent périodiquement une vapeur brûlante qui masque la
+      visibilité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 45
+      - 45
+    drawn: false
+    flags: {}
+    _id: BmA2LxtfmwfQfi34
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.BmA2LxtfmwfQfi34'
+  - type: text
+    name: Geyser irrégulier
+    description: >-
+      <p>Un jaillissement précédé de gargouillis modifie temporairement l'accès
+      aux alentours.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 46
+      - 46
+    drawn: false
+    flags: {}
+    _id: NThtyieC5ayIZ7BL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.NThtyieC5ayIZ7BL'
+  - type: text
+    name: Rayonnement de lave
+    description: >-
+      <p>La chaleur atteint les surfaces voisines sans contact direct ; les
+      protections et l'éloignement importent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 47
+      - 47
+    drawn: false
+    flags: {}
+    _id: neNQ0EBFmrnIXBGa
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.neNQ0EBFmrnIXBGa'
+  - type: text
+    name: Croûte refroidie
+    description: >-
+      <p>Une surface sombre recouvre une matière encore chaude ; les fentes
+      laissent filtrer une lueur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 48
+      - 48
+    drawn: false
+    flags: {}
+    _id: YClq6GOelFmKocP4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.YClq6GOelFmKocP4'
+  - type: text
+    name: Odeur soufrée
+    description: >-
+      <p>Une émanation naturelle suit la ventilation et domine les odeurs plus
+      discrètes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 49
+      - 49
+    drawn: false
+    flags: {}
+    _id: JnaI4twukb5jWmE1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.JnaI4twukb5jWmE1'
+  - type: text
+    name: Fumée stagnante
+    description: >-
+      <p>Elle s'accumule sous les plafonds et s'éclaircit près des courants
+      d'air.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 50
+      - 50
+    drawn: false
+    flags: {}
+    _id: 9KvBClRroKz1XpY5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.9KvBClRroKz1XpY5'
+  - type: text
+    name: Foyer qui couve
+    description: >-
+      <p>Des braises invisibles sous les cendres persistent après l'extinction
+      des flammes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 51
+      - 51
+    drawn: false
+    flags: {}
+    _id: m9laG1tn5o1XW5XN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.m9laG1tn5o1XW5XN'
+  - type: text
+    name: Feu de broussailles lointain
+    description: >-
+      <p>Le front de fumée et les animaux en fuite signalent sa progression
+      avant les flammes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 52
+      - 52
+    drawn: false
+    flags: {}
+    _id: E9BUSnZyNSTYHk1v
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.E9BUSnZyNSTYHk1v'
+  - type: text
+    name: Herbes sèches hautes
+    description: >-
+      <p>Les tiges masquent les petits mouvements mais bruissent au contact et
+      plient sous les pas.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 53
+      - 53
+    drawn: false
+    flags: {}
+    _id: 1yyHSVy3Cr7wz6U2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.1yyHSVy3Cr7wz6U2'
+  - type: text
+    name: Herbes couchées par le vent
+    description: >-
+      <p>La végétation indique la direction des rafales et découvre brièvement
+      des zones cachées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 54
+      - 54
+    drawn: false
+    flags: {}
+    _id: va7XD9pGCqC1mIa4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.va7XD9pGCqC1mIa4'
+  - type: text
+    name: Cactus gorgés d'eau
+    description: >-
+      <p>Certaines parties renferment du liquide ; les épines compliquent leur
+      manipulation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 55
+      - 55
+    drawn: false
+    flags: {}
+    _id: jy9sLV8qLulo6BNa
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.jy9sLV8qLulo6BNa'
+  - type: text
+    name: Fruits trop mûrs
+    description: >-
+      <p>Leur odeur attire insectes et charognards ; leur chute marque le sol de
+      taches collantes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 56
+      - 56
+    drawn: false
+    flags: {}
+    _id: g7ACqENsH5OgLCq1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.g7ACqENsH5OgLCq1'
+  - type: text
+    name: Plantes épineuses
+    description: >-
+      <p>Les rameaux accrochent tissus et fourrure ; les animaux locaux
+      connaissent des contournements.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 57
+      - 57
+    drawn: false
+    flags: {}
+    _id: 1VCIbhn2MbOsx657
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.1VCIbhn2MbOsx657'
+  - type: text
+    name: Lianes résistantes
+    description: >-
+      <p>Les longues tiges flexibles relient arbres et rochers et supportent des
+      charges variables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 58
+      - 58
+    drawn: false
+    flags: {}
+    _id: 38C4KaX3KFQmp9fn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.38C4KaX3KFQmp9fn'
+  - type: text
+    name: Végétation rampante
+    description: >-
+      <p>Elle recouvre pierres et vestiges ; une interruption récente de sa
+      continuité reste visible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 59
+      - 59
+    drawn: false
+    flags: {}
+    _id: t0hu97OCdrx9992v
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.t0hu97OCdrx9992v'
+  - type: text
+    name: Roseaux serrés
+    description: >-
+      <p>Ils brisent la ligne de vue près de l'eau et signalent les mouvements
+      par leur oscillation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 60
+      - 60
+    drawn: false
+    flags: {}
+    _id: 0sMQvuFZhl8fObCX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.0sMQvuFZhl8fObCX'
+  - type: text
+    name: Mousse humide
+    description: >-
+      <p>Elle retient l'eau et révèle les contacts récents par des marques
+      écrasées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 61
+      - 61
+    drawn: false
+    flags: {}
+    _id: AqMWcnTibryYaqc2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.AqMWcnTibryYaqc2'
+  - type: text
+    name: Champignons phosphorescents
+    description: <p>Une faible lueur dessine les contours proches sans éclairer loin.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 62
+      - 62
+    drawn: false
+    flags: {}
+    _id: 0U8s7sMgldJNmMt4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.0U8s7sMgldJNmMt4'
+  - type: text
+    name: Spores visibles
+    description: >-
+      <p>Des nuées fines se détachent lorsque la végétation est bousculée et
+      révèlent les courants d'air.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 63
+      - 63
+    drawn: false
+    flags: {}
+    _id: NDRtnCv0JvzkUL4Q
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.NDRtnCv0JvzkUL4Q'
+  - type: text
+    name: Pollen abondant
+    description: >-
+      <p>Les surfaces se couvrent de particules colorées ; des traces récentes
+      contrastent avec ce dépôt.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 64
+      - 64
+    drawn: false
+    flags: {}
+    _id: dRkqBEctdJWyZKop
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.dRkqBEctdJWyZKop'
+  - type: text
+    name: Sève odorante
+    description: >-
+      <p>Une branche blessée laisse couler un liquide collant dont l'odeur
+      persiste.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 65
+      - 65
+    drawn: false
+    flags: {}
+    _id: pJA4NoiI5vgYJbrA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.pJA4NoiI5vgYJbrA'
+  - type: text
+    name: Bois mort creux
+    description: >-
+      <p>Le tronc résonne lorsqu'on le touche ; il abrite un volume d'air et
+      parfois des insectes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 66
+      - 66
+    drawn: false
+    flags: {}
+    _id: iu9L4w3lAMG8gAjH
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.iu9L4w3lAMG8gAjH'
+  - type: text
+    name: Racines dans un mur
+    description: >-
+      <p>Elles agrandissent lentement les joints et signalent les parties
+      humides de la maçonnerie.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 67
+      - 67
+    drawn: false
+    flags: {}
+    _id: xTisFmlCXHqSWbPs
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.xTisFmlCXHqSWbPs'
+  - type: text
+    name: Floraison nocturne
+    description: >-
+      <p>Des plantes s'ouvrent après le crépuscule et changent la distribution
+      des odeurs et des insectes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 68
+      - 68
+    drawn: false
+    flags: {}
+    _id: a4FUGND3CG1SbTFY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.a4FUGND3CG1SbTFY'
+  - type: text
+    name: Nuée de moucherons
+    description: >-
+      <p>Elle se concentre près des eaux stagnantes et se disperse sous les
+      courants d'air.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 69
+      - 69
+    drawn: false
+    flags: {}
+    _id: 7pHl1k0dHFhx2Koh
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.7pHl1k0dHFhx2Koh'
+  - type: text
+    name: Chant des insectes
+    description: >-
+      <p>Le fond sonore change lorsqu'une perturbation traverse la
+      végétation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 70
+      - 70
+    drawn: false
+    flags: {}
+    _id: A9MphT1O845kiieA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.A9MphT1O845kiieA'
+  - type: text
+    name: Cri d'oiseaux à distance
+    description: >-
+      <p>Les oiseaux réagissent successivement à une perturbation qui se déplace
+      dans le paysage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 71
+      - 71
+    drawn: false
+    flags: {}
+    _id: D7nn8r1pXQhv6G37
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.D7nn8r1pXQhv6G37'
+  - type: text
+    name: Odeur de charogne
+    description: >-
+      <p>L'air transporte le parfum de matière organique en décomposition et
+      attire des charognards.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 72
+      - 72
+    drawn: false
+    flags: {}
+    _id: Ro3RagCVMjlMOo2Z
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.Ro3RagCVMjlMOo2Z'
+  - type: text
+    name: Piste de sueur et de cuir
+    description: >-
+      <p>L'odeur persiste dans les lieux confinés ou peu ventilés après le
+      passage d'un convoi.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 73
+      - 73
+    drawn: false
+    flags: {}
+    _id: jpr7vxnW7u9SCOss
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.jpr7vxnW7u9SCOss'
+  - type: text
+    name: Bruit des vagues
+    description: <p>Le ressac masque périodiquement les sons provenant de la côte.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 74
+      - 74
+    drawn: false
+    flags: {}
+    _id: tFnjtD5xeGT65wGs
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.tFnjtD5xeGT65wGs'
+  - type: text
+    name: Bruit du vent dans les fentes
+    description: >-
+      <p>Certaines ouvertures sifflent à chaque rafale ; un changement de note
+      indique une modification du flux.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 75
+      - 75
+    drawn: false
+    flags: {}
+    _id: 7wuoH46sADJYBIqx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.7wuoH46sADJYBIqx'
+  - type: text
+    name: Reflet sur une surface d'eau
+    description: >-
+      <p>Une zone en retrait apparaît indirectement dans le reflet si l'angle
+      est favorable.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 76
+      - 76
+    drawn: false
+    flags: {}
+    _id: N6JU9OgZoBNiaJDD
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.N6JU9OgZoBNiaJDD'
+  - type: text
+    name: Reflet de cristal brut
+    description: >-
+      <p>Des facettes minérales renvoient de petites taches lumineuses selon
+      l'orientation de la source.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 77
+      - 77
+    drawn: false
+    flags: {}
+    _id: uMb1Yzq5W4urq9YR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.uMb1Yzq5W4urq9YR'
+  - type: text
+    name: Obscurité à zones alternées
+    description: >-
+      <p>Les passages entre zones éclairées et sombres imposent une adaptation
+      momentanée des yeux.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 78
+      - 78
+    drawn: false
+    flags: {}
+    _id: GOBHTacz1AKvMw4M
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.GOBHTacz1AKvMw4M'
+  - type: text
+    name: Clarté diffuse de l'aube
+    description: >-
+      <p>Les silhouettes deviennent progressivement distinguables avant
+      l'apparition du soleil direct.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 79
+      - 79
+    drawn: false
+    flags: {}
+    _id: fMYt9xbWUqtNzhTl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.fMYt9xbWUqtNzhTl'
+  - type: text
+    name: Refroidissement nocturne
+    description: >-
+      <p>La chute de température change le confort du bivouac et peut faire
+      apparaître de la rosée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 80
+      - 80
+    drawn: false
+    flags: {}
+    _id: LENhzRgIvXwqU7tb
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.LENhzRgIvXwqU7tb'
+  - type: text
+    name: Rosée du matin
+    description: >-
+      <p>Les surfaces mouillées gardent une trace sèche là où une main ou un
+      corps les a touchées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 81
+      - 81
+    drawn: false
+    flags: {}
+    _id: p2BTWsE8Rik593gN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.p2BTWsE8Rik593gN'
+  - type: text
+    name: Gel local
+    description: >-
+      <p>Une pellicule de glace recouvre les zones humides ; elle craque sous le
+      poids.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 82
+      - 82
+    drawn: false
+    flags: {}
+    _id: 3tNSgf4WkesEsapr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.3tNSgf4WkesEsapr'
+  - type: text
+    name: Neige fraîche
+    description: >-
+      <p>Elle rend les passages récents lisibles, amortit les sons et masque les
+      petits obstacles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 83
+      - 83
+    drawn: false
+    flags: {}
+    _id: QLCMmugzCraKlJwW
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.QLCMmugzCraKlJwW'
+  - type: text
+    name: Brume froide de montagne
+    description: >-
+      <p>Les distances sont difficiles à juger et les vêtements humides
+      deviennent inconfortables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 84
+      - 84
+    drawn: false
+    flags: {}
+    _id: EqmIprb6htfPysMn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.EqmIprb6htfPysMn'
+  - type: text
+    name: Vent catabatique
+    description: >-
+      <p>L'air froid descend le versant et se concentre dans les vallons après
+      le coucher du soleil.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 85
+      - 85
+    drawn: false
+    flags: {}
+    _id: zURfkGDj5vnmczmT
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.zURfkGDj5vnmczmT'
+  - type: text
+    name: Avalanche ancienne
+    description: >-
+      <p>La neige et les débris ont changé le terrain et créé des zones creuses
+      ou des passages provisoires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 86
+      - 86
+    drawn: false
+    flags: {}
+    _id: oknSMmuWGlOZN58e
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.oknSMmuWGlOZN58e'
+  - type: text
+    name: Glace au bord de l'eau
+    description: >-
+      <p>Le gel progresse depuis la rive ; l'épaisseur varie près des
+      courants.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 87
+      - 87
+    drawn: false
+    flags: {}
+    _id: flzwxuVaSd52OO8i
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.flzwxuVaSd52OO8i'
+  - type: text
+    name: Sable chauffé au soleil
+    description: >-
+      <p>Les surfaces exposées brûlent au contact prolongé ; l'ombre conserve
+      une température plus supportable.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 88
+      - 88
+    drawn: false
+    flags: {}
+    _id: CN4dFcy87brmtvuK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.CN4dFcy87brmtvuK'
+  - type: text
+    name: Pluie de grêle
+    description: >-
+      <p>Les impacts produisent un bruit dense et imposent de chercher un abri
+      solide.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 89
+      - 89
+    drawn: false
+    flags: {}
+    _id: LB1USh5q8QjgiJRx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.LB1USh5q8QjgiJRx'
+  - type: text
+    name: Arc-en-ciel dans les embruns
+    description: >-
+      <p>La lumière révèle la présence de fines gouttelettes et la position de
+      la source humide.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 90
+      - 90
+    drawn: false
+    flags: {}
+    _id: uoyvWfDo1D20eUCU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.uoyvWfDo1D20eUCU'
+  - type: text
+    name: Vent de vallée inversé
+    description: >-
+      <p>La circulation d'air change de sens au coucher du soleil, modifiant les
+      odeurs et la fumée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 91
+      - 91
+    drawn: false
+    flags: {}
+    _id: GPsPDOU6WcMn0zd2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.GPsPDOU6WcMn0zd2'
+  - type: text
+    name: Averses localisées
+    description: >-
+      <p>Une portion du paysage devient humide tandis que les environs restent
+      secs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 92
+      - 92
+    drawn: false
+    flags: {}
+    _id: o86gItSlGtV3XTh1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.o86gItSlGtV3XTh1'
+  - type: text
+    name: Humidité saturée
+    description: >-
+      <p>Le bois gonfle, les cordes changent de tension et les surfaces sèchent
+      lentement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 93
+      - 93
+    drawn: false
+    flags: {}
+    _id: biKBThR1nQV3WW0A
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.biKBThR1nQV3WW0A'
+  - type: text
+    name: Sécheresse prolongée
+    description: >-
+      <p>Les flaques disparaissent, les végétaux deviennent cassants et les
+      points d'eau concentrent les passages.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 94
+      - 94
+    drawn: false
+    flags: {}
+    _id: o3G1AyP3JDzGx0WY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.o3G1AyP3JDzGx0WY'
+  - type: text
+    name: Feuilles flottantes
+    description: >-
+      <p>Leur trajectoire révèle les courants faibles et les zones où les débris
+      s'accumulent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 95
+      - 95
+    drawn: false
+    flags: {}
+    _id: CpVCgxunxpNKSeJz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.CpVCgxunxpNKSeJz'
+  - type: text
+    name: Cavité à acoustique étrange
+    description: >-
+      <p>Un murmure émis à un endroit se comprend mieux depuis un autre point
+      précis.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 96
+      - 96
+    drawn: false
+    flags: {}
+    _id: j155kgt9fdci9CsG
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.j155kgt9fdci9CsG'
+  - type: text
+    name: Champ de pierres chaudes
+    description: >-
+      <p>Après le coucher du soleil, les blocs restituent la chaleur accumulée
+      durant la journée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 97
+      - 97
+    drawn: false
+    flags: {}
+    _id: pUauezMMKmDYNkiF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.pUauezMMKmDYNkiF'
+  - type: text
+    name: Sol couvert de coquilles
+    description: >-
+      <p>Les fragments craquent sous le poids et contrastent avec les surfaces
+      récemment dégagées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 98
+      - 98
+    drawn: false
+    flags: {}
+    _id: vtbgTptc4CTv7U7w
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.vtbgTptc4CTv7U7w'
+  - type: text
+    name: Végétation d'après crue
+    description: >-
+      <p>Des branchages et débris sont coincés à la hauteur maximale atteinte
+      par l'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 99
+      - 99
+    drawn: false
+    flags: {}
+    _id: 7nGkAoOTarU7aHmv
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.7nGkAoOTarU7aHmv'
+  - type: text
+    name: Nuages rapides
+    description: >-
+      <p>Des alternances d'ombre et de lumière parcourent le terrain et changent
+      la visibilité des observateurs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 100
+      - 100
+    drawn: false
+    flags: {}
+    _id: tRmY7f8V0AMLffGo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157568
+      modifiedTime: 1797197157568
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!LCRPHulhElUXDU2h.tRmY7f8V0AMLffGo'
+_id: LCRPHulhElUXDU2h
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197157568
+  modifiedTime: 1797197157568
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!tables!LCRPHulhElUXDU2h'

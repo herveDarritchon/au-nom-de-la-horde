@@ -1,0 +1,212 @@
+name: Sur la route de Tranchecolline
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+pages:
+  - _id: C00WUq6HPipoS11P
+    name: 01 — La monotonie du voyage
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><em>AU NOM DE LA HORDE / WARBOUND</em></p><div style="border-left:4px
+        solid #B18438;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>À LIRE
+        — La monotonie du voyage</strong></p><p>Roche-Sèche est loin derrière
+        vous. Depuis un bon moment, les deux kodos avancent au même pas.
+        Toujours la même terre rouge, les mêmes buissons secs, les mêmes
+        rochers. Zagra raconte une énième histoire de voyage ; Grumek lui fait
+        remarquer qu’elle change à chaque fois. Dorga marche près de
+        Brise-Rangs, attentive à ses réactions. Rukha surveille le
+        chargement.</p></div><div style="border-left:4px solid
+        #77736A;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>À JOUER —
+        Rendre la main</strong></p><p>Rendre la main : « La route est encore
+        longue. Avec qui marchez-vous ? De quoi parlez-vous ? » Utiliser une
+        amorce ci-dessous si nécessaire.</p></div><div style="border-left:4px
+        solid #B18438;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>À JOUER
+        — Dorga</strong></p><p>Elle caresse l’encolure cicatrisée du kodo lourd
+        : « Lui, c’est Brise-Rangs. Au mont Hyjal, il ouvrait des brèches dans
+        les lignes ennemies. Aujourd’hui, il transporte des caisses. Ça lui fait
+        des vacances, au vieux ! »</p></div><div style="border-left:4px solid
+        #969696;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>CONTEXTE
+        MJ</strong></p><p>Après Roche-Sèche, avant la harde de sangliers. Le
+        convoi avance avec le kodo de bât des PJ et le kodo lourd Brise-Rangs,
+        chargé de Mâche-Roc.</p></div><p><strong>Navigation :</strong>
+        @UUID[.1Re9kwH1i17p5oFu]{Compagnons de route} ·
+        @UUID[.vPR1UPnr3XgN5dDr]{Reprendre la narration}</p>
+      markdown: ''
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197464739
+      modifiedTime: 1797197464739
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!LE30i9wiWkJfzIFH.C00WUq6HPipoS11P'
+  - _id: 1Re9kwH1i17p5oFu
+    name: 02 — Les compagnons de route
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <div style="border-left:4px solid #4E8A63;padding:0.3em
+        0.8em;margin:0.4em 0 1em"><p><strong>PNJ — DORGA
+        TIRE-RÊNE</strong></p><p>Conductrice de Brise-Rangs. Orque athlétique,
+        tresses serrées, foulard rouge, avant-bras marqués. Calme, têtue. Lit la
+        fatigue et la peur des bêtes ; connaît harnais et
+        attaches.</p></div><div style="border-left:4px solid
+        #B18438;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>RÉPLIQUE —
+        DORGA</strong></p><p><em>« Une bête ne panique jamais sans raison.
+        »</em></p></div><div style="border-left:4px solid #4E8A63;padding:0.3em
+        0.8em;margin:0.4em 0 1em"><p><strong>PNJ — ZAGRA
+        POUSSIÈRE-ROUGE</strong></p><p>Convoyeur. Orc léger, expressif, poches
+        et outils partout. Bavard, débrouillard. Connaît pistes, caches et
+        contacts douteux ; veut un emploi stable.</p></div><div
+        style="border-left:4px solid #B18438;padding:0.3em 0.8em;margin:0.4em 0
+        1em"><p><strong>RÉPLIQUE — ZAGRA</strong></p><p><em>« Alors, ces
+        Kolkars, vous leur avez montré qui commande ? »</em></p></div><div
+        style="border-left:4px solid #4E8A63;padding:0.3em 0.8em;margin:0.4em 0
+        1em"><p><strong>PNJ — GRUMEK GROS-BRAS</strong></p><p>Garde et
+        manutentionnaire. Orc massif, cuir renforcé, cordes et crochets.
+        Patient, protecteur. Ancien mineur et carrier ; connaît les charges et
+        réparations.</p></div><div style="border-left:4px solid
+        #B18438;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>RÉPLIQUE —
+        GRUMEK</strong></p><p><em>« Une bonne roue vaut mieux qu’un grand
+        discours. »</em></p></div><div style="border-left:4px solid
+        #4E8A63;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>PNJ —
+        RUKHA</strong></p><p>Responsable du convoi. Orque au regard attentif,
+        visage fatigué. Pragmatique, protectrice. Consignes directes ; connaît
+        la réquisition de la foreuse et privilégie la sécurité.</p></div><h2>Ce
+        que les convoyeurs savent</h2><div style="border-left:4px solid
+        #4E8A63;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>INFOS —
+        MÂCHE-ROC</strong></p><p>Foreuse gobeline du Dos-Noir ; six mineurs
+        sauvés d’un éboulement. Réquisitionnée pour Orgrimmar. Grumek sait
+        qu’elle attaque la roche dure, sans connaître le projet complet. Tous
+        croient les pièces dans les caisses.</p></div><div
+        style="border-left:4px solid #4E8A63;padding:0.3em 0.8em;margin:0.4em 0
+        1em"><p><strong>INFOS — HORDE / DUROTAR</strong></p><p>La Horde bâtit
+        encore son foyer : routes, mines, réserves et avant-postes. Les humains
+        de Kul Tiras tiennent toujours Tiragarde ; la paix reste fragile. Les
+        Tranchecrins disputent le territoire et ses ressources.</p></div><div
+        style="border-left:4px solid #4E8A63;padding:0.3em 0.8em;margin:0.4em 0
+        1em"><p><strong>INFOS — KOLKARS</strong></p><p>Raids de centaures dans
+        le sud : menace sur les pistes et les vivres. Zagra connaît des détours
+        possibles, mais ignore les plans des Kolkars.</p></div><section
+        id="zbkBP2vKzoaCmzZh" class="secret"><div style="border-left:4px solid
+        #A84949;padding:0.3em 0.8em;margin:0.4em 0 1em"><p><strong>SECRET MJ —
+        Limites des connaissances</strong></p><p><strong>Rukha :</strong> Ignore
+        le vol.</p><p>Savoirs de terrain uniquement. Tous ignorent le vol et le
+        Cercle. Zagra tait ses dettes et ses anciens trafics ; ne les révéler
+        que si l’échange s’y prête.</p></div></section><p><strong>Navigation
+        :</strong> @UUID[.C00WUq6HPipoS11P]{La monotonie du voyage} ·
+        @UUID[.vPR1UPnr3XgN5dDr]{Reprendre la narration}</p>
+      markdown: ''
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197464739
+      modifiedTime: 1797197464739
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!LE30i9wiWkJfzIFH.1Re9kwH1i17p5oFu'
+  - _id: vPR1UPnr3XgN5dDr
+    name: 03 — Reprendre la narration
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <div style="border-left:4px solid #B18438;padding:0.3em
+        0.8em;margin:0.4em 0 1em"><p><strong>À LIRE — Le
+        Goulet</strong></p><p>Les ombres s’allongent sur la piste. Le convoi
+        s’engage entre les parois rocheuses du Goulet. Soudain, une nuée
+        d’oiseaux noirs s’envole au-dessus des crêtes.</p></div><div
+        style="border-left:4px solid #77736A;padding:0.3em 0.8em;margin:0.4em 0
+        1em"><p><strong>MJ — Enchaîner sur la harde</strong></p><p>Marquer un
+        silence, puis enchaîner sur la harde de sangliers.</p></div><div
+        style="border-left:4px solid #427E9A;padding:0.3em 0.8em;margin:0.4em 0
+        1em"><p><strong>RÈGLES — Respiration et réaction des
+        kodos</strong></p><p>Brise-Rangs, ancien kodo de guerre, garde son calme
+        ; seul le kodo de bât risque de paniquer.</p><p>Aucun test imposé
+        pendant cette respiration. Les interactions sont
+        facultatives.</p></div><p><strong>Navigation :</strong>
+        @UUID[.C00WUq6HPipoS11P]{La monotonie du voyage} ·
+        @UUID[.1Re9kwH1i17p5oFu]{Compagnons de route}</p>
+      markdown: ''
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197464739
+      modifiedTime: 1797197464739
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!LE30i9wiWkJfzIFH.vPR1UPnr3XgN5dDr'
+folder: 29n3AV1nSjbbSbXb
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197464739
+  modifiedTime: 1797197464773
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: LE30i9wiWkJfzIFH
+sort: 200000
+_key: '!journal!LE30i9wiWkJfzIFH'

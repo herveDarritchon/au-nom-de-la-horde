@@ -1,0 +1,510 @@
+name: Macro Fin de Session
+type: script
+command: |-
+  /**
+   * WARBOUND — Rituel collectif de fin de séance — Foundry VTT v14
+   * Macro de type SCRIPT, exécutée par le MJ.
+   *
+   * - 7 questions saisies par le MJ après discussion orale.
+   * - Critères XP placés sous les questions concernées ; objectifs classés dans Q4.
+   * - Compatible avec les bilans créés par la première version de la macro.
+   * - XP communs : temps (10/20), découverte (10), impact (10), rôle (10),
+   *   et objectifs L/I/M (10/20/30 chacun).
+   * - Journal public + page de progression calculée depuis les pages de séances.
+   * - Création OU correction d'une séance existante, sans la comptabiliser deux fois.
+   * - Aucun accès direct aux données des fiches COF2 : les montées de niveau
+   *   restent à appliquer conformément au système Warbound/COF2.
+   */
+  (async () => {
+    'use strict';
+
+    const Dialog = foundry.applications.api.DialogV2;
+    const ROOT_FLAG = 'warboundChronicleRoot';
+    const SESSION_FLAG = 'warboundChronicleSession';
+    const INDEX_FLAG = 'warboundChronicleIndex';
+    const SCOPE = 'world';
+    const JOURNAL_NAME = 'Warbound — Chroniques du groupe';
+    const XP_OBJECTIVE = { L: 10, I: 20, M: 30 };
+    const THRESHOLDS = [
+      { level: 1, xp: 0 },
+      { level: 2, xp: 120 },
+      { level: 3, xp: 300 },
+      { level: 4, xp: 550 }
+    ];
+    const HTML_FORMAT = CONST.JOURNAL_ENTRY_PAGE_FORMATS.HTML;
+    const OBSERVER = CONST.DOCUMENT_OWNERSHIP_LEVELS.OBSERVER;
+
+    if (!game.user?.isGM) {
+      ui.notifications.warn('Seul un MJ peut clôturer une séance Warbound.');
+      return;
+    }
+
+    const esc = (value) => String(value ?? '').replace(/[&<>"']/g, c => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[c]);
+    const paragraph = (value) => {
+      const s = String(value || '').trim();
+      return s ? `<p>${esc(s).replace(/\r?\n/g, '<br>')}</p>` : '<p><em>Non renseigné.</em></p>';
+    };
+    const text = (value) => String(value ?? '').trim();
+    const localDate = () => {
+      const now = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+    };
+    const fmtDate = (value) => {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return text(value) || 'Date non indiquée';
+      const [y, m, d] = value.split('-');
+      return `${d}/${m}/${y}`;
+    };
+    const getJournal = () => game.journal.find(j => j.getFlag(SCOPE, ROOT_FLAG) === true);
+    const sessionPages = (journal) => journal ? [...journal.pages].filter(p => {
+      const meta = p.getFlag(SCOPE, SESSION_FLAG);
+      return meta && Number.isInteger(Number(meta.number)) && Number.isFinite(Number(meta.xp));
+    }) : [];
+    const sortedPages = (journal) => sessionPages(journal).sort((a, b) =>
+      Number(a.getFlag(SCOPE, SESSION_FLAG).number) - Number(b.getFlag(SCOPE, SESSION_FLAG).number)
+    );
+    const xpFromPages = (pages) => pages.reduce((sum, page) =>
+      sum + Number(page.getFlag(SCOPE, SESSION_FLAG).xp || 0), 0
+    );
+    const levelFromXp = xp => [...THRESHOLDS].reverse().find(t => xp >= t.xp).level;
+    const nextThreshold = xp => THRESHOLDS.find(t => t.xp > xp) ?? null;
+    const checked = value => value === true || value === 'on' || value === 'true' || value === '1';
+    const checkedAttr = value => checked(value) ? ' checked' : '';
+    const selectedAttr = (a, b) => String(a) === String(b) ? ' selected' : '';
+
+    // Conversion des anciennes séances (v1 : « L: ... » par ligne) vers les objectifs structurés.
+    function parseLegacyObjectives(raw) {
+      const objectives = [];
+      for (const original of String(raw || '').split(/\r?\n/)) {
+        const match = original.trim().match(/^([LIM])\s*[:|\-]\s*(\S.*)$/i);
+        if (match) objectives.push({ kind: match[1].toUpperCase(), title: match[2].trim() });
+      }
+      return objectives;
+    }
+
+    function migrateForm(form, meta) {
+      const data = { ...form };
+      if (Array.isArray(data.goals)) {
+        data.goals = data.goals.map(g => ({ kind: g.kind, title: g.title }));
+      } else if (Array.isArray(meta?.objectives)) {
+        data.goals = meta.objectives.map(g => ({ kind: g.kind, title: g.title }));
+      } else {
+        data.goals = parseLegacyObjectives(data.objectivesRaw);
+      }
+      return data;
+    }
+
+    function parseGoals(rawGoals) {
+      const objectives = [];
+      const errors = [];
+      for (const [i, item] of (rawGoals || []).entries()) {
+        const title = text(item.title);
+        const kind = String(item.kind || '').toUpperCase();
+        if (!title) continue; // Une ligne laissée vide ne rapporte aucun XP.
+        if (!Object.hasOwn(XP_OBJECTIVE, kind)) {
+          errors.push(`Objectif ${i + 1} : catégorie invalide.`);
+          continue;
+        }
+        objectives.push({ kind, title, xp: XP_OBJECTIVE[kind] });
+      }
+      return { objectives, errors };
+    }
+
+    function goalMarkup(goal = {}, index = 0) {
+      const kind = goal.kind || 'L';
+      return `<div class="wb-goal" style="display:flex;align-items:center;gap:.4em;margin:.4em 0;flex-wrap:wrap">
+        <select name="goalKind_${index}" aria-label="Importance de l'objectif" style="flex:0 0 170px">
+          <option value="L"${selectedAttr(kind, 'L')}>Local (+10 XP)</option>
+          <option value="I"${selectedAttr(kind, 'I')}>Important (+20 XP)</option>
+          <option value="M"${selectedAttr(kind, 'M')}>Majeur (+30 XP)</option>
+        </select>
+        <input name="goalTitle_${index}" type="text" aria-label="Objectif dénoué" maxlength="300"
+          placeholder="Décrire l'objectif dénoué" value="${esc(goal.title || '')}" style="flex:1 1 300px">
+        <button type="button" data-wb-remove-goal aria-label="Supprimer cet objectif" title="Supprimer cet objectif" style="flex:0 0 auto">×</button>
+      </div>`;
+    }
+
+    function htmlContent(markup) {
+      // Un HTMLDivElement permet de conserver les attributs data-* nécessaires aux boutons dynamiques.
+      const root = document.createElement('div');
+      root.innerHTML = markup;
+      return root;
+    }
+
+    function bindGoalButtons(_event, dialog) {
+      const root = dialog.element;
+      const list = root.querySelector('[data-wb-goals]');
+      const add = root.querySelector('[data-wb-add-goal]');
+      if (!list || !add) return;
+      let nextIndex = list.querySelectorAll('.wb-goal').length;
+      add.addEventListener('click', () => {
+        list.insertAdjacentHTML('beforeend', goalMarkup({ kind: 'L', title: '' }, nextIndex++));
+        list.lastElementChild?.querySelector('input')?.focus();
+      });
+      list.addEventListener('click', event => {
+        const remove = event.target.closest('[data-wb-remove-goal]');
+        if (remove) remove.closest('.wb-goal')?.remove();
+      });
+    }
+
+    function defaultForm(number) {
+      const active = game.users.filter(u => !u.isGM && u.active);
+      return {
+        sessionNo: number,
+        sessionDate: localDate(),
+        sessionTitle: '',
+        participants: active.map(u => u.character?.name || u.name).join(', '),
+        timeXp: '20',
+        q1: '', q2: '', q3: '', q4: '', q5: '', q6: '', q7: '',
+        discovery: false, impact: false, roleplay: false,
+        goals: [], showToPlayers: true
+      };
+    }
+
+    const questions = [
+      ['q1', "1. Que s'est-il passé aujourd'hui ?", 'Événements marquants, rencontres, rebondissements.'],
+      ['q2', "2. Qu'avons-nous découvert ou appris ?", 'Nouveau lieu, information significative, secret.'],
+      ['q3', "3. Qu'avons-nous changé par nos actions ?", 'Initiatives et conséquences, même si tout ne s’est pas passé comme prévu.'],
+      ['q4', '4. Quels problèmes ou objectifs avons-nous dénoués ?', 'Ce qui est terminé, réglé ou transformé ; ne pas confondre avec une simple tâche.'],
+      ['q5', "5. Quel personnage a marqué l'histoire par ses choix ?", 'Conviction, lien, faiblesse ou ambition ayant influencé une décision.'],
+      ['q6', '6. Quelles conséquences devons-nous retenir ?', 'Promesses, relations, dettes, menaces. Distinguer faits établis et suppositions.'],
+      ['q7', '7. Que voulons-nous faire lors de la prochaine aventure ?', 'Intentions et pistes ouvertes ; pas de quête obligatoire.']
+    ];
+
+    function formMarkup(data, mode) {
+      const criteria = {
+        q2: ['discovery', 'Découverte significative', '2'],
+        q3: ['impact', 'Initiative ayant des conséquences', '3'],
+        q5: ['roleplay', 'Interprétation significative', '5']
+      };
+      const qMarkup = questions.map(([field, label, hint]) => {
+        const criterion = criteria[field];
+        const checkMarkup = criterion ? `<label style="display:block;margin:.35em 0">
+          <input type="checkbox" name="${criterion[0]}"${checkedAttr(data[criterion[0]])}>
+          <strong>+10 XP — ${esc(criterion[1])}</strong> (question ${criterion[2]})
+        </label>` : '';
+        const goalSection = field === 'q4' ? `
+          <div style="margin:.4em 0 0">
+            <p class="hint" style="margin:.1em 0 .4em">Inscrire chaque objectif dénoué une seule fois, directement ici.
+            Choisir sa catégorie sans préfixe L:/I:/M:. Les sous-tâches d'un même objectif ne sont pas des objectifs supplémentaires.</p>
+            <div data-wb-goals>
+              ${(data.goals?.length ? data.goals : [{ kind: 'L', title: '' }]).map((g, i) => goalMarkup(g, i)).join('')}
+            </div>
+            <button type="button" data-wb-add-goal style="margin:.4em 0">+ Ajouter un objectif</button>
+          </div>` : '';
+        return `<section style="margin:.8em 0;padding:.6em;border:1px solid var(--color-border-light-primary, #777);border-radius:5px">
+          <label for="wb-${field}"><strong>${esc(label)}</strong></label>
+          <p class="hint" style="margin:.1em 0 .3em">${esc(hint)}</p>
+          <textarea id="wb-${field}" name="${field}" rows="2" style="width:100%;resize:vertical"
+            placeholder="${field === 'q4' ? 'Bilan ou contexte complémentaire (facultatif)' : 'Notes du groupe'}">${esc(data[field])}</textarea>
+          ${goalSection}${checkMarkup}
+        </section>`;
+      }).join('');
+      return `
+        <div style="max-height:70vh;overflow-y:auto;padding-right:.4em">
+          <p><strong>${mode === 'edit' ? 'Correction d’une séance enregistrée' : 'Nouvelle séance'}.</strong>
+             Les réponses proviennent du bilan oral collectif. Ne saisir aucun secret réservé au MJ.</p>
+          <fieldset>
+            <legend>Séance</legend>
+            <div class="form-group"><label>Numéro</label>
+              <input name="sessionNo" type="number" min="1" step="1" required value="${esc(data.sessionNo)}"></div>
+            <div class="form-group"><label>Date</label>
+              <input name="sessionDate" type="date" required value="${esc(data.sessionDate)}"></div>
+            <div class="form-group"><label>Titre</label>
+              <input name="sessionTitle" type="text" maxlength="120" placeholder="Ex. Les ombres du ravin" value="${esc(data.sessionTitle)}"></div>
+            <div class="form-group"><label>Personnages présents</label>
+              <input name="participants" type="text" value="${esc(data.participants)}"></div>
+            <div class="form-group"><label>Durée de jeu effectif</label>
+              <select name="timeXp">
+                <option value="10"${selectedAttr(data.timeXp, 10)}>Moins de 2 heures (+10 XP)</option>
+                <option value="20"${selectedAttr(data.timeXp, 20)}>2 heures ou plus (+20 XP)</option>
+              </select></div>
+          </fieldset>
+          <h3>Notre mémoire commune</h3>
+          ${qMarkup}
+          <div class="form-group"><label><input type="checkbox" name="showToPlayers"${checkedAttr(data.showToPlayers)}>
+            Afficher la page aux joueurs connectés après enregistrement</label></div>
+        </div>`;
+    }
+
+    function normalizedForm(fd) {
+      const indexedGoals = new Map();
+      for (const [name, value] of Object.entries(fd)) {
+        const match = name.match(/^goal(Title|Kind)_(\d+)$/);
+        if (!match) continue;
+        const id = Number(match[2]);
+        const goal = indexedGoals.get(id) || {};
+        goal[match[1] === 'Title' ? 'title' : 'kind'] = value;
+        indexedGoals.set(id, goal);
+      }
+      return {
+        sessionNo: Number(fd.sessionNo), sessionDate: text(fd.sessionDate),
+        sessionTitle: text(fd.sessionTitle), participants: text(fd.participants),
+        timeXp: String(fd.timeXp),
+        q1: text(fd.q1), q2: text(fd.q2), q3: text(fd.q3), q4: text(fd.q4),
+        q5: text(fd.q5), q6: text(fd.q6), q7: text(fd.q7),
+        discovery: checked(fd.discovery), impact: checked(fd.impact),
+        roleplay: checked(fd.roleplay),
+        goals: [...indexedGoals.entries()].sort((a, b) => a[0] - b[0]).map(([, g]) => ({
+          title: text(g.title), kind: String(g.kind || 'L').toUpperCase()
+        })).filter(g => g.title),
+        showToPlayers: checked(fd.showToPlayers)
+      };
+    }
+
+    function normalizedGoalTitle(value) {
+      return text(value).normalize('NFKC').toLocaleLowerCase('fr').replace(/\s+/g, ' ');
+    }
+
+    function validate(data, objectiveResult, originalPage, journal) {
+      const errors = [...objectiveResult.errors];
+      if (!Number.isInteger(data.sessionNo) || data.sessionNo < 1) errors.push('Numéro de séance invalide.');
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(data.sessionDate)) errors.push('Date invalide.');
+      if (!['10', '20'].includes(data.timeXp)) errors.push('Durée invalide.');
+      if (data.discovery && !data.q2) errors.push('Justifier la découverte dans la réponse à la question 2.');
+      if (data.impact && !data.q3) errors.push('Justifier les conséquences dans la réponse à la question 3.');
+      if (data.roleplay && !data.q5) errors.push('Justifier l’interprétation dans la réponse à la question 5.');
+      // La liste d'objectifs saisie sous Q4 constitue une réponse valide : pas de doublon obligatoire en texte libre.
+      const otherPages = sessionPages(journal).filter(p => p.id !== originalPage?.id);
+      if (otherPages.some(p => Number(p.getFlag(SCOPE, SESSION_FLAG).number) === data.sessionNo)) {
+        errors.push('Ce numéro de séance existe déjà dans le journal.');
+      }
+      const normalized = objectiveResult.objectives.map(o => normalizedGoalTitle(o.title));
+      if (new Set(normalized).size !== normalized.length) errors.push('Un même objectif est saisi plusieurs fois dans cette séance.');
+      const earlierGoals = new Set(otherPages.flatMap(page =>
+        (page.getFlag(SCOPE, SESSION_FLAG)?.objectives || []).map(o => normalizedGoalTitle(o.title))
+      ));
+      if (normalized.some(title => earlierGoals.has(title))) {
+        errors.push('Un objectif identique a déjà reçu des XP dans une autre séance.');
+      }
+      return errors;
+    }
+
+    function calculate(data, objectives) {
+      const time = Number(data.timeXp);
+      const discovery = data.discovery ? 10 : 0;
+      const impact = data.impact ? 10 : 0;
+      const roleplay = data.roleplay ? 10 : 0;
+      const goals = objectives.reduce((sum, o) => sum + o.xp, 0);
+      return { time, discovery, impact, roleplay, goals, total: time + discovery + impact + roleplay + goals };
+    }
+
+    function reportHtml(data, objectives, xp) {
+      const name = text(data.sessionTitle) || `Séance ${data.sessionNo}`;
+      const goalList = objectives.length
+        ? `<ul>${objectives.map(o => `<li>${esc(o.title)} — <strong>+${o.xp} XP</strong> (${o.kind === 'L' ? 'local' : o.kind === 'I' ? 'important' : 'majeur'})</li>`).join('')}</ul>`
+        : '<p><em>Aucun objectif dénoué cette séance.</em></p>';
+      const sections = questions.map(([field, label]) => {
+        const answer = field === 'q4' ? `${data[field] ? paragraph(data[field]) : ''}${goalList}` : paragraph(data[field]);
+        return `<h3>${esc(label.replace(/^\d+\.\s*/, ''))}</h3>${answer}`;
+      }).join('\n');
+      return `
+        <h1>${esc(name)}</h1>
+        <p><strong>Séance n° ${data.sessionNo}</strong> — ${esc(fmtDate(data.sessionDate))}</p>
+        <p><strong>Présents :</strong> ${esc(data.participants || 'Non renseignés')}</p>
+        <p><em>Ces notes reflètent les souvenirs et perceptions des personnages, pas nécessairement la vérité cachée du monde.</em></p>
+        ${sections}
+        <hr>
+        <h2>Notre expérience</h2>
+        <ul>
+          <li>Temps de jeu : +${xp.time} XP</li>
+          <li>Découverte significative : +${xp.discovery} XP</li>
+          <li>Initiative et conséquences : +${xp.impact} XP</li>
+          <li>Interprétation significative : +${xp.roleplay} XP</li>
+          <li>Objectifs dénoués : +${xp.goals} XP (détail à la question 4)</li>
+        </ul>
+        <p><strong>Total gagné pendant la séance : +${xp.total} XP collectifs</strong></p>`;
+    }
+
+    function indexHtml(pages) {
+      const entries = [...pages].sort((a, b) => Number(a.getFlag(SCOPE, SESSION_FLAG).number) - Number(b.getFlag(SCOPE, SESSION_FLAG).number));
+      const total = xpFromPages(entries);
+      const level = levelFromXp(total);
+      const next = nextThreshold(total);
+      const list = entries.map(p => {
+        const m = p.getFlag(SCOPE, SESSION_FLAG);
+        const shortTitle = text(m.title) || 'Sans titre';
+        return `<tr><td>${m.number}</td><td>${esc(fmtDate(m.date))}</td><td>${esc(shortTitle)}</td><td style="text-align:right">+${m.xp}</td></tr>`;
+      }).join('');
+      return `<h1>Progression du groupe</h1>
+        <p>Chroniques de la Horde — compteur d'expérience partagé.</p>
+        <p><strong>XP cumulés : ${total}</strong> — <strong>Niveau atteint : ${level}</strong></p>
+        <p>${next ? `Prochain niveau (${next.level}) : ${next.xp} XP, soit ${next.xp - total} XP encore nécessaires.`
+        : 'Seuils définis jusqu’au niveau 4 ; les seuils suivants restent à fixer.'}</p>
+        <table><thead><tr><th>Séance</th><th>Date</th><th>Titre</th><th>XP</th></tr></thead><tbody>${list}</tbody></table>
+        <p><em>Les XP sont attribués une seule fois au groupe. Les niveaux doivent être reportés sur les fiches COF2 / Warbound par le MJ.</em></p>`;
+    }
+
+    try {
+      const journalAtStart = getJournal();
+      const existingPages = sortedPages(journalAtStart);
+      const nextNumber = existingPages.length
+        ? Math.max(...existingPages.map(p => Number(p.getFlag(SCOPE, SESSION_FLAG).number))) + 1 : 1;
+      const editOptions = existingPages.map(p => {
+        const m = p.getFlag(SCOPE, SESSION_FLAG);
+        return `<option value="${esc(p.id)}">Corriger séance ${m.number} — ${esc(m.title || p.name)}</option>`;
+      }).join('');
+
+      const selected = await Dialog.input({
+        window: { title: 'Warbound — Clôture de séance' },
+        content: `<p>Le MJ anime les échanges avec les joueurs puis rédige le compte rendu.</p>
+        <div class="form-group"><label>Action</label><select name="action">
+          <option value="new">Créer la séance ${nextNumber}</option>${editOptions}
+        </select></div>`,
+        ok: { label: 'Continuer' }, rejectClose: false
+      });
+      if (!selected) return;
+
+      const originalPage = selected.action === 'new' ? null
+        : existingPages.find(p => p.id === selected.action);
+      if (selected.action !== 'new' && !originalPage) {
+        ui.notifications.error('Séance à corriger introuvable.');
+        return;
+      }
+      const originalMeta = originalPage?.getFlag(SCOPE, SESSION_FLAG);
+      let draft = originalMeta?.form ? migrateForm(originalMeta.form, originalMeta) : defaultForm(nextNumber);
+      const mode = originalPage ? 'edit' : 'new';
+
+      while (true) {
+        const fd = await Dialog.input({
+          window: { title: `Chroniques de la Horde — ${mode === 'edit' ? 'Correction' : 'Bilan collectif'}`, resizable: true },
+          position: { width: 800, height: 850 },
+          content: htmlContent(formMarkup(draft, mode)),
+          render: bindGoalButtons,
+          ok: { label: 'Calculer et prévisualiser' }, rejectClose: false
+        });
+        if (!fd) return;
+        draft = normalizedForm(fd);
+
+        const parsed = parseGoals(draft.goals);
+        const errors = validate(draft, parsed, originalPage, getJournal());
+        if (errors.length) {
+          await Dialog.prompt({
+            window: { title: 'Corriger le bilan' },
+            content: `<p>Le bilan contient des éléments à corriger :</p><ul>${errors.map(e => `<li>${esc(e)}</li>`).join('')}</ul>`,
+            ok: { label: 'Revenir au bilan' }, rejectClose: false
+          });
+          continue;
+        }
+
+        const xp = calculate(draft, parsed.objectives);
+        const currentJournal = getJournal();
+        const otherPages = sessionPages(currentJournal).filter(p => p.id !== originalPage?.id);
+        const previousXP = xpFromPages(otherPages);
+        const projected = previousXP + xp.total;
+        const beforeLevel = levelFromXp(previousXP);
+        const afterLevel = levelFromXp(projected);
+        const objectiveSummary = parsed.objectives.length
+          ? `<ul>${parsed.objectives.map(o => `<li>${esc(o.title)} : +${o.xp} XP</li>`).join('')}</ul>`
+          : '<p>Pas de récompense d’objectif.</p>';
+        const confirm = await Dialog.confirm({
+          window: { title: `Confirmer la séance ${draft.sessionNo}` },
+          content: `<h3>${esc(draft.sessionTitle || 'Séance ' + draft.sessionNo)}</h3>
+            <p>Temps +${xp.time} · Découverte +${xp.discovery} · Initiative +${xp.impact} · Interprétation +${xp.roleplay} · Objectifs +${xp.goals}</p>
+            ${objectiveSummary}
+            <p><strong>XP de la séance : +${xp.total}</strong></p>
+            <p><strong>Total du groupe après validation : ${projected} XP — niveau ${afterLevel}</strong>
+            ${afterLevel > beforeLevel ? ' (nouveau seuil atteint)' : ''}</p>
+            <p>Cette opération ${mode === 'edit' ? 'remplacera le bilan enregistré (sans doubler les XP)' : 'créera une page visible dans le journal des joueurs'}.</p>`,
+          yes: { label: mode === 'edit' ? 'Enregistrer les corrections' : 'Publier le bilan' },
+          no: { label: 'Revenir modifier' }, rejectClose: false
+        });
+        if (!confirm) continue;
+
+        // Persistance : le total est toujours reconstruit depuis les flags des pages de séances.
+        let journal = getJournal();
+        if (!journal) {
+          journal = await JournalEntry.create({
+            name: JOURNAL_NAME,
+            ownership: { default: OBSERVER },
+            flags: { [SCOPE]: { [ROOT_FLAG]: true } }
+          });
+        }
+        if (!journal) throw new Error('Impossible de créer le journal collectif.');
+
+        const name = `Séance ${String(draft.sessionNo).padStart(2, '0')} — ${draft.sessionTitle || 'Chroniques du groupe'}`;
+        const meta = {
+          schema: 2, number: draft.sessionNo, date: draft.sessionDate,
+          title: draft.sessionTitle, xp: xp.total, breakdown: xp,
+          objectives: parsed.objectives, form: draft
+        };
+        const content = reportHtml(draft, parsed.objectives, xp);
+        let savedPage;
+
+        if (originalPage) {
+          // Vérifie qu'une autre entrée n'a pas déjà repris le même numéro.
+          const duplicate = sessionPages(journal).find(p => p.id !== originalPage.id &&
+            Number(p.getFlag(SCOPE, SESSION_FLAG).number) === draft.sessionNo);
+          if (duplicate) throw new Error('Numéro de séance déjà utilisé : enregistrement annulé.');
+          savedPage = await originalPage.update({
+            name, text: { format: HTML_FORMAT, content },
+            flags: { [SCOPE]: { [SESSION_FLAG]: meta } }
+          });
+        } else {
+          const duplicate = sessionPages(journal).find(p =>
+            Number(p.getFlag(SCOPE, SESSION_FLAG).number) === draft.sessionNo);
+          if (duplicate) throw new Error('Cette séance existe déjà : opération annulée pour éviter une double attribution.');
+          [savedPage] = await journal.createEmbeddedDocuments('JournalEntryPage', [{
+            name, type: 'text', text: { format: HTML_FORMAT, content },
+            flags: { [SCOPE]: { [SESSION_FLAG]: meta } }
+          }]);
+        }
+        if (!savedPage) throw new Error('La page de séance n’a pas pu être enregistrée.');
+
+        const allPages = sessionPages(journal);
+        let index = [...journal.pages].find(p => p.getFlag(SCOPE, INDEX_FLAG) === true);
+        try {
+          if (!index) {
+            [index] = await journal.createEmbeddedDocuments('JournalEntryPage', [{
+              name: '00 — Progression du groupe', type: 'text',
+              text: { format: HTML_FORMAT, content: indexHtml(allPages) },
+              flags: { [SCOPE]: { [INDEX_FLAG]: true } }
+            }]);
+          } else {
+            await index.update({ 'text.content': indexHtml(allPages) });
+          }
+        } catch (indexError) {
+          console.error('Warbound — index de progression non actualisé', indexError);
+          ui.notifications.warn('La séance a été enregistrée, mais l’index de progression n’a pas pu être actualisé.');
+        }
+
+        ui.notifications.info(`Séance ${draft.sessionNo} : +${xp.total} XP collectifs. Total : ${xpFromPages(allPages)} XP.`);
+        if (draft.showToPlayers) {
+          try {
+            await game.journal.show(savedPage);
+          } catch (showError) {
+            console.warn('Warbound — Impossible d’ouvrir automatiquement le journal chez les joueurs', showError);
+            ui.notifications.warn('Bilan enregistré, mais affichage automatique indisponible. Ouvrez le journal manuellement.');
+          }
+        }
+        break;
+      }
+    } catch (error) {
+      console.error('Warbound — Rituel de fin de séance', error);
+      ui.notifications.error(`Warbound : ${error.message || error}`);
+    }
+  })();
+img: modules/cof2-warbound-campaign-content/assets/images/icons/macros/cof2-fin-de-session-icon.webp
+_id: DoUSes2DsQlqNkDv
+author: null
+scope: global
+folder: null
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags: {}
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797199723754
+  modifiedTime: 1797199723756
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+approver: null
+sort: 0
+_key: '!macros!DoUSes2DsQlqNkDv'

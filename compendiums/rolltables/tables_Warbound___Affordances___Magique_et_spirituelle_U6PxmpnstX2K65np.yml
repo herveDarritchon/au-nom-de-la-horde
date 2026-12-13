@@ -1,0 +1,2442 @@
+name: Warbound — Affordances — Magique et spirituelle
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_magique_spirituelle-icon.webp
+description: >-
+  <p><strong>Warbound · Magique et spirituelle · 1d100.</strong> Phénomènes,
+  objets enchantés, éléments, Loas et influences
+  surnaturelles.</p><p>Propositions MJ, à adapter au lieu et à l’époque. Une
+  entrée est une possibilité d’interaction, pas une solution obligatoire. Les
+  effets et coutumes spécifiques sont des adaptations, pas des affirmations de
+  lore officiel.</p>
+replacement: true
+displayRoll: true
+folder: RgA2g5rbrLPCAjWX
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  world:
+    warboundAffordance: true
+    warboundFamily: magique-spirituelle
+    warboundVersion: '1.0'
+formula: 1d100
+results:
+  - type: text
+    name: Totem de veille
+    description: >-
+      <p>Un totem réagit à certaines présences par une vibration perceptible ;
+      le phénomène dépend de son emplacement et de sa consécration.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _id: 9LXgspiL6GJ7ueAM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.9LXgspiL6GJ7ueAM'
+  - type: text
+    name: Totem de terre
+    description: >-
+      <p>Une petite zone autour du totem demeure stable malgré des vibrations du
+      sol ; le retirer interrompt cet ancrage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _id: 9nUmd47YtDFkkgr5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.9nUmd47YtDFkkgr5'
+  - type: text
+    name: Totem de feu
+    description: >-
+      <p>La flamme reste vive même sans combustible ordinaire tant que le lien
+      élémentaire persiste ; son intensité varie en présence de chaleur
+      magique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _id: JiktiRBrWgIhLn4F
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.JiktiRBrWgIhLn4F'
+  - type: text
+    name: Totem d'eau
+    description: >-
+      <p>L'eau placée à proximité se rassemble en gouttes vers un point précis
+      lorsque le lien est actif.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _id: S5klkwMZhG7wLOXx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.S5klkwMZhG7wLOXx'
+  - type: text
+    name: Totem d'air
+    description: >-
+      <p>Des plumes attachées au bois s'orientent vers des perturbations
+      élémentaires, même dans un espace fermé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _id: VYwV3DK9jf0Hbyww
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.VYwV3DK9jf0Hbyww'
+  - type: text
+    name: Totems reliés
+    description: >-
+      <p>Plusieurs objets réagissent les uns aux autres ; déplacer ou désactiver
+      l'un change le comportement de l'ensemble.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _id: O6eWnv313htch3G4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.O6eWnv313htch3G4'
+  - type: text
+    name: Totem fendu
+    description: >-
+      <p>Le lien spirituel reste intermittent et se manifeste au contact de
+      certains matériaux associés à sa consécration.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _id: N4E2sR89CqRbKyV1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.N4E2sR89CqRbKyV1'
+  - type: text
+    name: Autel des éléments
+    description: >-
+      <p>Des signes distinguent les quatre éléments et l'état des offrandes
+      renseigne sur les déséquilibres récents.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _id: U3Tu2KGetqHMgg9L
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.U3Tu2KGetqHMgg9L'
+  - type: text
+    name: Esprit de terre réticent
+    description: >-
+      <p>Il perçoit les perturbations de la roche et peut répondre à qui
+      démontre qu'il comprend son attachement au lieu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 9
+      - 9
+    drawn: false
+    flags: {}
+    _id: SL69QVUeP8sgBhhQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.SL69QVUeP8sgBhhQ'
+  - type: text
+    name: Esprit de feu impatient
+    description: >-
+      <p>Il se manifeste autour des foyers actifs et accorde davantage
+      d'attention aux changements de chaleur qu'aux paroles ordinaires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 10
+      - 10
+    drawn: false
+    flags: {}
+    _id: jSfvVfPikSaGFCmm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.jSfvVfPikSaGFCmm'
+  - type: text
+    name: Esprit d'eau troublé
+    description: >-
+      <p>Il exprime des perturbations du cours d'eau par des images ou
+      sensations fragmentaires ; il ignore ce qui se produit hors de son
+      domaine.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 11
+      - 11
+    drawn: false
+    flags: {}
+    _id: HMArdOLE3coHeJ9s
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.HMArdOLE3coHeJ9s'
+  - type: text
+    name: Esprit d'air curieux
+    description: >-
+      <p>Il suit les courants et peut rapporter des impressions de lieux
+      parcourus, mais comprend mal les intentions des mortels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _id: yVmtMgzxU5Wy2vBD
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.yVmtMgzxU5Wy2vBD'
+  - type: text
+    name: Manifestation de terre
+    description: >-
+      <p>Des grains de roche s'assemblent là où une force élémentaire se
+      concentre ; la forme réagit aux vibrations proches.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 13
+      - 13
+    drawn: false
+    flags: {}
+    _id: v6zmoBN5bdWBmrij
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.v6zmoBN5bdWBmrij'
+  - type: text
+    name: Manifestation d'eau
+    description: >-
+      <p>Une masse liquide adopte momentanément une forme et suit les voies
+      d'écoulement accessibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 14
+      - 14
+    drawn: false
+    flags: {}
+    _id: fLYQ3ZcqOyt0zOfx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.fLYQ3ZcqOyt0zOfx'
+  - type: text
+    name: Manifestation de feu
+    description: >-
+      <p>Une flamme se déplace indépendamment de son foyer dans une zone limitée
+      ; l'intensité révèle sa proximité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 15
+      - 15
+    drawn: false
+    flags: {}
+    _id: oW1T4W6erhrHnvSK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.oW1T4W6erhrHnvSK'
+  - type: text
+    name: Manifestation d'air
+    description: >-
+      <p>Des poussières et feuilles dessinent un mouvement autonome ; les
+      espaces confinés changent sa trajectoire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 16
+      - 16
+    drawn: false
+    flags: {}
+    _id: WTivV1dY6qrrS4JC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.WTivV1dY6qrrS4JC'
+  - type: text
+    name: Accord élémentaire ancien
+    description: >-
+      <p>Plusieurs manifestations maintiennent un équilibre local ; toucher à
+      l'une se répercute sur les autres.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 17
+      - 17
+    drawn: false
+    flags: {}
+    _id: K08Q3Ujv3KAs8V9b
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.K08Q3Ujv3KAs8V9b'
+  - type: text
+    name: Élémentaire entravé
+    description: >-
+      <p>Des liens matériels ou symboliques restreignent son domaine ; leur
+      nature et leur usure peuvent être étudiées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 18
+      - 18
+    drawn: false
+    flags: {}
+    _id: f5MXIdGOntHLQrdU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.f5MXIdGOntHLQrdU'
+  - type: text
+    name: Élémentaire territorial
+    description: >-
+      <p>Il défend une source de son élément plutôt que les frontières
+      politiques des mortels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 19
+      - 19
+    drawn: false
+    flags: {}
+    _id: grW0fXbRblWuj6ef
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.grW0fXbRblWuj6ef'
+  - type: text
+    name: Élémentaire désorienté
+    description: >-
+      <p>Arraché à son milieu, il cherche une présence compatible et réagit aux
+      signes de son élément d'origine.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 20
+      - 20
+    drawn: false
+    flags: {}
+    _id: ir5QmoxVmXb7txgA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.ir5QmoxVmXb7txgA'
+  - type: text
+    name: Veine de pierre vibrante
+    description: >-
+      <p>Une vibration inhabituelle parcourt un filon et se transmet à certains
+      fragments détachés de la roche.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 21
+      - 21
+    drawn: false
+    flags: {}
+    _id: gwVg5Jti9HWa98WX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.gwVg5Jti9HWa98WX'
+  - type: text
+    name: Source à résonance
+    description: >-
+      <p>Une eau associée à un lieu spirituel produit des ondulations au passage
+      de certaines influences magiques.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 22
+      - 22
+    drawn: false
+    flags: {}
+    _id: IMgaSsjUA5wlN1XQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.IMgaSsjUA5wlN1XQ'
+  - type: text
+    name: Braise sans cendre
+    description: >-
+      <p>Une braise consacrée conserve une chaleur constante ; elle s'éteint si
+      son lien au foyer d'origine est rompu.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 23
+      - 23
+    drawn: false
+    flags: {}
+    _id: d1VqcVT0WczKzxAN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.d1VqcVT0WczKzxAN'
+  - type: text
+    name: Courant d'air impossible
+    description: >-
+      <p>L'air se déplace à contre-sens de la ventilation ordinaire autour d'une
+      manifestation spirituelle.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 24
+      - 24
+    drawn: false
+    flags: {}
+    _id: JolE1SlaFvsPdO68
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.JolE1SlaFvsPdO68'
+  - type: text
+    name: Pierre qui se souvient
+    description: >-
+      <p>Un fragment restitue de brèves impressions d'une perturbation ancienne,
+      sans fournir un récit complet.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 25
+      - 25
+    drawn: false
+    flags: {}
+    _id: PoMQRpV17djruIJK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.PoMQRpV17djruIJK'
+  - type: text
+    name: Sanctuaire de Bwonsamdi
+    description: >-
+      <p>Dans ce lieu proposé pour Warbound, les offrandes aux morts rendent
+      possible un dialogue rituel ; le Loa n'est pas tenu de répondre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 26
+      - 26
+    drawn: false
+    flags: {}
+    _id: DHBSMX0k4wfr3ifx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.DHBSMX0k4wfr3ifx'
+  - type: text
+    name: Signe associé à Gonk
+    description: >-
+      <p>Une apparition animale ou une trace inhabituelle peut orienter un
+      fidèle vers une piste ; son sens reste à interpréter.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 27
+      - 27
+    drawn: false
+    flags: {}
+    _id: u18eoFb6s9jYVV5P
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.u18eoFb6s9jYVV5P'
+  - type: text
+    name: Signe associé à Hir'eek
+    description: >-
+      <p>Une succession de manifestations nocturnes évoque le Loa chauve-souris
+      ; un initié peut proposer un cadre rituel pour les comprendre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 28
+      - 28
+    drawn: false
+    flags: {}
+    _id: z9XLX3FqElVR2vF6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.z9XLX3FqElVR2vF6'
+  - type: text
+    name: Signe associé à Shadra
+    description: >-
+      <p>Des motifs de toile et des rêves récurrents évoquent la Loa araignée ;
+      leur origine demande à être établie.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 29
+      - 29
+    drawn: false
+    flags: {}
+    _id: qicpFT6ABjET7kfR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.qicpFT6ABjET7kfR'
+  - type: text
+    name: Signe associé à Shirvallah
+    description: >-
+      <p>Des empreintes félines et un comportement animal atypique évoquent une
+      présence spirituelle ; le signe n'implique pas automatiquement une
+      intervention du Loa.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 30
+      - 30
+    drawn: false
+    flags: {}
+    _id: dwNPMd2hmkWVRAxL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.dwNPMd2hmkWVRAxL'
+  - type: text
+    name: Offrande acceptée
+    description: >-
+      <p>Un objet déposé selon un rite change subtilement d'aspect ; le
+      changement signale une réaction, pas un accord explicite.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 31
+      - 31
+    drawn: false
+    flags: {}
+    _id: WnkyUS9L6BL9azwP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.WnkyUS9L6BL9azwP'
+  - type: text
+    name: Offrande refusée
+    description: >-
+      <p>L'offrande demeure intacte alors que les autres signes se manifestent ;
+      le choix du don ou l'intention peut être en cause.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 32
+      - 32
+    drawn: false
+    flags: {}
+    _id: frUHiJ9ajCN9sdlX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.frUHiJ9ajCN9sdlX'
+  - type: text
+    name: Masque habité
+    description: >-
+      <p>Un masque consacré devient lourd ou chaud près d'une présence ; les
+      porteurs formés connaissent ses limites.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 33
+      - 33
+    drawn: false
+    flags: {}
+    _id: MGLW7aM71ua4vpWB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.MGLW7aM71ua4vpWB'
+  - type: text
+    name: Fétiche de protection
+    description: >-
+      <p>Le fétiche réagit à une influence précise et peut s'user ; il ne
+      protège pas de toutes les formes de magie.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 34
+      - 34
+    drawn: false
+    flags: {}
+    _id: OR4by2zdLGtt5YgE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.OR4by2zdLGtt5YgE'
+  - type: text
+    name: Ju-ju chargé
+    description: >-
+      <p>Un petit assemblage rituel conserve une influence perceptible liée à
+      son usage antérieur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 35
+      - 35
+    drawn: false
+    flags: {}
+    _id: 8VM6wSIc2TZDBhp3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.8VM6wSIc2TZDBhp3'
+  - type: text
+    name: Ju-ju dispersés
+    description: >-
+      <p>Plusieurs objets semblables présentent des résonances complémentaires ;
+      les réunir peut révéler leur fonction d'origine.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 36
+      - 36
+    drawn: false
+    flags: {}
+    _id: RJWVlI50dsaHophu
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.RJWVlI50dsaHophu'
+  - type: text
+    name: Cercle d'offrandes
+    description: >-
+      <p>L'ordre et la place des objets sont significatifs ; une perturbation du
+      cercle modifie la manifestation associée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 37
+      - 37
+    drawn: false
+    flags: {}
+    _id: HQhShrqVBwlCL7B6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.HQhShrqVBwlCL7B6'
+  - type: text
+    name: Tambour consacré
+    description: >-
+      <p>Certains rythmes provoquent une réponse spirituelle perceptible ;
+      d'autres n'ont qu'un effet acoustique ordinaire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 38
+      - 38
+    drawn: false
+    flags: {}
+    _id: kdolnspROinYfhQN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.kdolnspROinYfhQN'
+  - type: text
+    name: Rêve partagé
+    description: >-
+      <p>Deux personnes décrivent des images similaires après une nuit près du
+      même lieu ; chacune en retient des détails différents.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 39
+      - 39
+    drawn: false
+    flags: {}
+    _id: 0ev1Wb9bpQGRwspR
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.0ev1Wb9bpQGRwspR'
+  - type: text
+    name: Ancêtre inquiet
+    description: >-
+      <p>Une présence cherche à faire reconnaître un événement oublié ; elle
+      réagit aux objets et noms qui lui sont familiers.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 40
+      - 40
+    drawn: false
+    flags: {}
+    _id: czgK0XXteCcslnJq
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.czgK0XXteCcslnJq'
+  - type: text
+    name: Écho d'un défunt
+    description: >-
+      <p>Une répétition fragmentaire d'un souvenir apparaît dans un lieu
+      particulier ; elle ne répond pas comme une personne vivante.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 41
+      - 41
+    drawn: false
+    flags: {}
+    _id: omdNq6H6LM6iD3D5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.omdNq6H6LM6iD3D5'
+  - type: text
+    name: Esprit attaché à un objet
+    description: >-
+      <p>La manifestation suit un bien significatif plutôt qu'un lieu ; sa
+      relation au porteur peut évoluer.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 42
+      - 42
+    drawn: false
+    flags: {}
+    _id: Euym0NT1jhOeEUmY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.Euym0NT1jhOeEUmY'
+  - type: text
+    name: Lieu de deuil troublé
+    description: >-
+      <p>Des phénomènes surviennent lorsque certains restes sont déplacés ; les
+      pratiques funéraires locales peuvent expliquer le lien.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 43
+      - 43
+    drawn: false
+    flags: {}
+    _id: qf3Us7w1YpYZVRtA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.qf3Us7w1YpYZVRtA'
+  - type: text
+    name: Tombe à apaiser
+    description: >-
+      <p>Une présence demeure active tant qu'un engagement lié au défunt n'est
+      pas clarifié ; l'engagement doit être découvert.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 44
+      - 44
+    drawn: false
+    flags: {}
+    _id: WcRQGapEnTJjlpGk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.WcRQGapEnTJjlpGk'
+  - type: text
+    name: Voix dans l'eau
+    description: >-
+      <p>Des mots incomplets apparaissent dans le bruit du courant à une heure
+      récurrente ; ils suivent le débit plutôt que les questions posées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 45
+      - 45
+    drawn: false
+    flags: {}
+    _id: oZxlMmVKzSnid3fY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.oZxlMmVKzSnid3fY'
+  - type: text
+    name: Ombres de mémoire
+    description: >-
+      <p>Des silhouettes reproduisent brièvement des gestes anciens lorsque la
+      lumière traverse un objet consacré.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 46
+      - 46
+    drawn: false
+    flags: {}
+    _id: yfmK7S6sAonwWsS6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.yfmK7S6sAonwWsS6'
+  - type: text
+    name: Rune de scellement
+    description: >-
+      <p>Un motif limite le passage d'une influence précise ; son orientation et
+      ses raccords révèlent ce qu'il retient.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 47
+      - 47
+    drawn: false
+    flags: {}
+    _id: xXM5yHG5LK2dL5j7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.xXM5yHG5LK2dL5j7'
+  - type: text
+    name: Rune d'alarme
+    description: >-
+      <p>Le franchissement d'un seuil active un signal magique discret ; le
+      déclencheur et la portée sont observables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 48
+      - 48
+    drawn: false
+    flags: {}
+    _id: pSm7XveB402oTP7f
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.pSm7XveB402oTP7f'
+  - type: text
+    name: Rune de conservation
+    description: >-
+      <p>Un symbole ralentit la dégradation de certains matériaux dans un
+      contenant délimité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 49
+      - 49
+    drawn: false
+    flags: {}
+    _id: VI3nAX8qdbwRGnRQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.VI3nAX8qdbwRGnRQ'
+  - type: text
+    name: Rune de reconnaissance
+    description: >-
+      <p>Le motif réagit à un objet, une signature ou une formule définie lors
+      de sa création, plutôt qu'à l'identité morale du visiteur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 50
+      - 50
+    drawn: false
+    flags: {}
+    _id: 7TzkwobU9kjHYdlg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.7TzkwobU9kjHYdlg'
+  - type: text
+    name: Rune de direction
+    description: >-
+      <p>Une lueur se propage le long d'un tracé vers un point lié au
+      dispositif.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 51
+      - 51
+    drawn: false
+    flags: {}
+    _id: vIehCPXuR234ScBg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.vIehCPXuR234ScBg'
+  - type: text
+    name: Rune incomplète
+    description: >-
+      <p>Une interruption du motif laisse filtrer une partie de l'effet ; les
+      fragments conservés renseignent sur sa fonction.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 52
+      - 52
+    drawn: false
+    flags: {}
+    _id: 0eGsITralzcdBj6L
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.0eGsITralzcdBj6L'
+  - type: text
+    name: Inscription superposée
+    description: >-
+      <p>Des tracés de différentes époques interagissent ; distinguer les
+      couches permet de comprendre leurs effets respectifs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 53
+      - 53
+    drawn: false
+    flags: {}
+    _id: ZlN06oyILkXIX3qP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.ZlN06oyILkXIX3qP'
+  - type: text
+    name: Bornes enchantées
+    description: >-
+      <p>Plusieurs pierres délimitent une zone d'effet ; leur écartement définit
+      les limites du phénomène.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 54
+      - 54
+    drawn: false
+    flags: {}
+    _id: Z7NgFJAUvQVUXfQB
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.Z7NgFJAUvQVUXfQB'
+  - type: text
+    name: Sceau sous la cendre
+    description: >-
+      <p>Un tracé protégé par des dépôts reste partiellement actif ; les
+      variations de chaleur le rendent visible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 55
+      - 55
+    drawn: false
+    flags: {}
+    _id: YrELNFp4QaPbkWe4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.YrELNFp4QaPbkWe4'
+  - type: text
+    name: Cercle de confinement
+    description: >-
+      <p>Une limite retient une présence tant que certaines conditions sont
+      maintenues ; des signes indiquent les points de tension.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 56
+      - 56
+    drawn: false
+    flags: {}
+    _id: y5V7l8H3wJA8suqM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.y5V7l8H3wJA8suqM'
+  - type: text
+    name: Cercle d'invocation abandonné
+    description: >-
+      <p>Des résidus magiques permettent de distinguer l'objectif de l'ancien
+      rite de ce qui s'est réellement manifesté.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 57
+      - 57
+    drawn: false
+    flags: {}
+    _id: zeUQFrP9YdWRHTNU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.zeUQFrP9YdWRHTNU'
+  - type: text
+    name: Encrier arcanique
+    description: >-
+      <p>Une encre particulière rend lisibles des inscriptions dissimulées ou
+      réactives ; elle ne révèle pas tout texte caché.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 58
+      - 58
+    drawn: false
+    flags: {}
+    _id: oLtLMbOK6Llyadru
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.oLtLMbOK6Llyadru'
+  - type: text
+    name: Cristal de focalisation
+    description: >-
+      <p>Il concentre une influence magique dans une direction observable ;
+      l'orientation et l'intégrité de la pierre importent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 59
+      - 59
+    drawn: false
+    flags: {}
+    _id: El5FVnvb3qW3d4vl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.El5FVnvb3qW3d4vl'
+  - type: text
+    name: Cristal de stockage
+    description: >-
+      <p>Une pierre garde une charge limitée et change d'aspect à mesure qu'elle
+      se vide.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 60
+      - 60
+    drawn: false
+    flags: {}
+    _id: jl8RRm3j00QjMQ7w
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.jl8RRm3j00QjMQ7w'
+  - type: text
+    name: Cristaux en résonance
+    description: >-
+      <p>Deux fragments issus d'un même dispositif vibrent ensemble dans
+      certaines conditions de distance ou d'activité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 61
+      - 61
+    drawn: false
+    flags: {}
+    _id: bkLDzIsgaYvCA3IA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.bkLDzIsgaYvCA3IA'
+  - type: text
+    name: Pierre de signal arcanique
+    description: >-
+      <p>Un enchantement transmet une impulsion simple vers une pierre liée,
+      sans transmettre de conversation complète.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 62
+      - 62
+    drawn: false
+    flags: {}
+    _id: 4EN7iGo6gmjfXXxE
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.4EN7iGo6gmjfXXxE'
+  - type: text
+    name: Lanterne arcanique
+    description: >-
+      <p>La lumière réagit à certaines influences magiques ; les ombres
+      produites révèlent parfois leurs limites.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 63
+      - 63
+    drawn: false
+    flags: {}
+    _id: l6MZw3sie2XrBrYz
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.l6MZw3sie2XrBrYz'
+  - type: text
+    name: Objet sous illusion
+    description: >-
+      <p>L'apparence change selon l'angle ou le contact ; des sensations
+      incompatibles indiquent l'écart entre illusion et support.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 64
+      - 64
+    drawn: false
+    flags: {}
+    _id: 0v1lLFXOkrkQUvBH
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.0v1lLFXOkrkQUvBH'
+  - type: text
+    name: Voile illusoire fixe
+    description: >-
+      <p>L'effet masque une zone délimitée sans modifier le sol, les sons ou le
+      mouvement d'air qui la traversent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 65
+      - 65
+    drawn: false
+    flags: {}
+    _id: 0nQOK6ces1akVPof
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.0nQOK6ces1akVPof'
+  - type: text
+    name: Reflet enchanté
+    description: >-
+      <p>Une surface restitue une image retardée ou altérée d'un lieu auquel
+      elle est liée, selon des conditions précises.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 66
+      - 66
+    drawn: false
+    flags: {}
+    _id: BpuiQSXwtWDQNSx5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.BpuiQSXwtWDQNSx5'
+  - type: text
+    name: Sceau d'identité magique
+    description: >-
+      <p>Une signature résiduelle permet de rapprocher deux objets enchantés par
+      la même source, sans prouver qui les portait.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 67
+      - 67
+    drawn: false
+    flags: {}
+    _id: 2ikOwEb1OJKsFYzt
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.2ikOwEb1OJKsFYzt'
+  - type: text
+    name: Résidu de téléportation
+    description: >-
+      <p>Une distorsion brève indique qu'un déplacement magique a eu lieu ; elle
+      n'en révèle pas automatiquement la destination.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 68
+      - 68
+    drawn: false
+    flags: {}
+    _id: sh54PwiAcpfijRvw
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.sh54PwiAcpfijRvw'
+  - type: text
+    name: Pierre de rappel défectueuse
+    description: >-
+      <p>Un objet lié à un lieu conserve un signal faible ; ses réactions aident
+      à examiner le lien sans garantir un transport.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 69
+      - 69
+    drawn: false
+    flags: {}
+    _id: ygbPfXCsQqizDyTJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.ygbPfXCsQqizDyTJ'
+  - type: text
+    name: Portail dormant
+    description: >-
+      <p>Une structure garde des signes d'activation ancienne ; ses points de
+      focalisation permettent d'étudier les conditions nécessaires.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 70
+      - 70
+    drawn: false
+    flags: {}
+    _id: tirreNFanS2P1jPO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.tirreNFanS2P1jPO'
+  - type: text
+    name: Ancrage de portail
+    description: >-
+      <p>Un objet ou motif stabilise une ouverture magique ; son état détermine
+      en partie la durée de l'ouverture.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 71
+      - 71
+    drawn: false
+    flags: {}
+    _id: 3ebs5pcUOjECsX4Y
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.3ebs5pcUOjECsX4Y'
+  - type: text
+    name: Zone d'interférence arcanique
+    description: >-
+      <p>Les effets d'un certain type deviennent imprécis dans un espace aux
+      limites observables ; les autres formes de magie ne sont pas forcément
+      touchées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 72
+      - 72
+    drawn: false
+    flags: {}
+    _id: Sn17lAKGSjkVCKxU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.Sn17lAKGSjkVCKxU'
+  - type: text
+    name: Écho de sort récent
+    description: >-
+      <p>Des traces lumineuses ou thermiques persistent après un usage magique
+      identifiable par un praticien.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 73
+      - 73
+    drawn: false
+    flags: {}
+    _id: jVxcYLMRbyHwsXjQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.jVxcYLMRbyHwsXjQ'
+  - type: text
+    name: Objet désenchanté partiellement
+    description: >-
+      <p>Une fonction ancienne subsiste de façon intermittente ; des indices
+      matériels permettent d'en préciser les conditions.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 74
+      - 74
+    drawn: false
+    flags: {}
+    _id: MjZ9jsEOF9MoYylo
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.MjZ9jsEOF9MoYylo'
+  - type: text
+    name: Prière à la Lumière
+    description: >-
+      <p>Un lieu de recueillement conserve une résonance apaisante ; la
+      sincérité d'un dialogue peut aider à établir un contact humain, sans
+      contraindre la Lumière.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 75
+      - 75
+    drawn: false
+    flags: {}
+    _id: T9Krrg4mWZMlW4sF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.T9Krrg4mWZMlW4sF'
+  - type: text
+    name: Reliquaire consacré
+    description: >-
+      <p>Un objet reconnu par des fidèles possède une influence limitée liée à
+      sa consécration, distincte de sa valeur historique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 76
+      - 76
+    drawn: false
+    flags: {}
+    _id: FM6efnkMfpRvo8Bx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.FM6efnkMfpRvo8Bx'
+  - type: text
+    name: Sceau de protection lumineuse
+    description: >-
+      <p>Le symbole réagit à certaines manifestations hostiles ; les limites de
+      la protection peuvent être observées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 77
+      - 77
+    drawn: false
+    flags: {}
+    _id: vZmfEhBsiXZnGV8p
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.vZmfEhBsiXZnGV8p'
+  - type: text
+    name: Blessure à résonance magique
+    description: >-
+      <p>Une plaie réagit à une présence ou substance particulière, fournissant
+      un indice sans suffire à identifier son auteur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 78
+      - 78
+    drawn: false
+    flags: {}
+    _id: VQRu2F6yT3PV28IY
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.VQRu2F6yT3PV28IY'
+  - type: text
+    name: Lueur de guérison résiduelle
+    description: >-
+      <p>Une faible manifestation subsiste après un soin exceptionnel et peut
+      indiquer l'usage récent d'une magie apparentée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 79
+      - 79
+    drawn: false
+    flags: {}
+    _id: KsQ8W8Yqo5XiBcH6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.KsQ8W8Yqo5XiBcH6'
+  - type: text
+    name: Objet marqué par l'Ombre
+    description: >-
+      <p>Les manifestations obscures se concentrent autour d'un objet précis ;
+      l'effet varie selon l'état de son lien magique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 80
+      - 80
+    drawn: false
+    flags: {}
+    _id: UpOnLoPMDV4TPuD4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.UpOnLoPMDV4TPuD4'
+  - type: text
+    name: Ombre indépendante
+    description: >-
+      <p>Une ombre réagit avec un léger décalage par rapport au corps ou à
+      l'objet qui semble la produire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 81
+      - 81
+    drawn: false
+    flags: {}
+    _id: az0fw4UItjpcbrq1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.az0fw4UItjpcbrq1'
+  - type: text
+    name: Murmure intrusif
+    description: >-
+      <p>Une influence répète une phrase ou image au contact d'un lieu ; elle ne
+      connaît pas forcément les pensées des personnages.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 82
+      - 82
+    drawn: false
+    flags: {}
+    _id: pinG3bXUlm2Pr1np
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.pinG3bXUlm2Pr1np'
+  - type: text
+    name: Zone de silence surnaturel
+    description: >-
+      <p>Les sons ordinaires sont atténués à l'intérieur d'une limite
+      perceptible ; les vibrations matérielles peuvent subsister.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 83
+      - 83
+    drawn: false
+    flags: {}
+    _id: dUm9gr3sNBTp9XoF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.dUm9gr3sNBTp9XoF'
+  - type: text
+    name: Poche de froid surnaturel
+    description: >-
+      <p>La baisse de température suit la position d'une influence plutôt que
+      les courants d'air naturels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 84
+      - 84
+    drawn: false
+    flags: {}
+    _id: bPRVZTiAqskXuKwt
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.bPRVZTiAqskXuKwt'
+  - type: text
+    name: Résidu gangrené
+    description: >-
+      <p>Une matière verdâtre altère les objets ou végétaux en contact prolongé
+      ; l'étendue de la contamination peut être suivie.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 85
+      - 85
+    drawn: false
+    flags: {}
+    _id: 8oLpLl7lZOnIIP19
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.8oLpLl7lZOnIIP19'
+  - type: text
+    name: Flamme gangrenée
+    description: >-
+      <p>Une flamme d'origine démoniaque présente une signature distincte de
+      celle d'un feu naturel ; elle suit des conditions magiques propres.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 86
+      - 86
+    drawn: false
+    flags: {}
+    _id: A0LhFstxwc5C2nln
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.A0LhFstxwc5C2nln'
+  - type: text
+    name: Cristal gangrené
+    description: >-
+      <p>Une pierre concentre une énergie malsaine ; sa lueur varie selon
+      l'activité du dispositif auquel elle est liée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 87
+      - 87
+    drawn: false
+    flags: {}
+    _id: IWkkvMp2IbjvUMI8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.IWkkvMp2IbjvUMI8'
+  - type: text
+    name: Marque de pacte
+    description: >-
+      <p>Un signe associé à un engagement démoniaque réagit à certaines
+      conditions du pacte ; le texte ou témoin du pacte reste nécessaire pour le
+      comprendre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 88
+      - 88
+    drawn: false
+    flags: {}
+    _id: MnVMftwUfEPFNPTe
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.MnVMftwUfEPFNPTe'
+  - type: text
+    name: Lien d'asservissement
+    description: >-
+      <p>Des manifestations similaires relient une victime et un support rituel
+      ; leur portée et leurs limites doivent être établies avant toute tentative
+      de rupture.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 89
+      - 89
+    drawn: false
+    flags: {}
+    _id: YP4kaPA4yUGl7jEU
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.YP4kaPA4yUGl7jEU'
+  - type: text
+    name: Démon lié à un cercle
+    description: >-
+      <p>L'entité cherche à modifier les conditions de sa contrainte ; elle peut
+      négocier mais possède ses propres intérêts.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 90
+      - 90
+    drawn: false
+    flags: {}
+    _id: 3vayZ4PGChvQxHDr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.3vayZ4PGChvQxHDr'
+  - type: text
+    name: Diablotin bavard
+    description: >-
+      <p>Une petite créature démoniaque connaît des fragments des habitudes de
+      son invocateur et veut obtenir quelque chose en échange.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 91
+      - 91
+    drawn: false
+    flags: {}
+    _id: C3g1Hr4ejimxLKaa
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.C3g1Hr4ejimxLKaa'
+  - type: text
+    name: Gangregarde retenu
+    description: >-
+      <p>Une présence démoniaque puissante se trouve contenue par un dispositif
+      identifiable ; elle réagit aux variations de ses contraintes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 92
+      - 92
+    drawn: false
+    flags: {}
+    _id: wLFpr3fnQJHDvUjf
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.wLFpr3fnQJHDvUjf'
+  - type: text
+    name: Fragment de grimoire
+    description: >-
+      <p>Une page décrit une partie d'un rituel ou un avertissement ; l'absence
+      des autres pages limite ce qu'on peut en déduire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 93
+      - 93
+    drawn: false
+    flags: {}
+    _id: 0Xlm47BtsoTM0Ml0
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.0Xlm47BtsoTM0Ml0'
+  - type: text
+    name: Autel profané
+    description: >-
+      <p>Des couches d'influences anciennes et récentes se superposent ; les
+      objets déplacés permettent de distinguer les interventions.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 94
+      - 94
+    drawn: false
+    flags: {}
+    _id: I4vYSyI9dj6V7U0J
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.I4vYSyI9dj6V7U0J'
+  - type: text
+    name: Amulette à double signature
+    description: >-
+      <p>Deux influences distinctes coexistent dans un objet et réagissent
+      différemment aux mêmes stimuli.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 95
+      - 95
+    drawn: false
+    flags: {}
+    _id: WJRwKULXqEFNSUb3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.WJRwKULXqEFNSUb3'
+  - type: text
+    name: Enchantement lié à un serment
+    description: >-
+      <p>L'effet s'active dans des circonstances définies à l'origine ; son
+      comportement peut aider à retrouver la formulation du serment.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 96
+      - 96
+    drawn: false
+    flags: {}
+    _id: FvxGIQqsz1kv2mpk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.FvxGIQqsz1kv2mpk'
+  - type: text
+    name: Relique de la guerre
+    description: >-
+      <p>Un ancien objet enchanté conserve une fonction ou une mémoire liée à la
+      campagne où il a servi, sans révéler toute son histoire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 97
+      - 97
+    drawn: false
+    flags: {}
+    _id: FN4ACh27k4JUPz1z
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.FN4ACh27k4JUPz1z'
+  - type: text
+    name: Végétation chargée de magie
+    description: >-
+      <p>Des plantes réagissent à une influence locale par une croissance, une
+      lueur ou un mouvement inhabituel.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 98
+      - 98
+    drawn: false
+    flags: {}
+    _id: UqG9ecIQxJaLNXt1
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.UqG9ecIQxJaLNXt1'
+  - type: text
+    name: Confluence spirituelle
+    description: >-
+      <p>Deux influences se rencontrent dans un lieu ; leurs manifestations
+      deviennent plus nettes lorsqu'on modifie l'une des conditions locales.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 99
+      - 99
+    drawn: false
+    flags: {}
+    _id: 6C2pBGBN2iKyLRfI
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.6C2pBGBN2iKyLRfI'
+  - type: text
+    name: Dispositif de scellement à plusieurs ancrages
+    description: >-
+      <p>Des points distincts partagent l'effort de confinement ; leur état
+      renseigne sur la stabilité du système et ses marges de manœuvre.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 100
+      - 100
+    drawn: false
+    flags: {}
+    _id: zWafG0bjqD4dyMD6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157606
+      modifiedTime: 1797197157606
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!U6PxmpnstX2K65np.zWafG0bjqD4dyMD6'
+_id: U6PxmpnstX2K65np
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197157606
+  modifiedTime: 1797197157606
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!tables!U6PxmpnstX2K65np'

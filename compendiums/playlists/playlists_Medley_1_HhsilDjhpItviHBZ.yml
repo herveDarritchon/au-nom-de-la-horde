@@ -1,0 +1,535 @@
+folder: hceti2JfggrQc0p5
+name: Medley-1
+_id: HhsilDjhpItviHBZ
+sounds:
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/001-wow-original-login-screen-music-legends-of-azeroth.ogg
+    name: 001 Wow Original Login Screen Music Legends Of Azeroth
+    _id: PDxtOw5qwFFBzCm5
+    channel: ''
+    playing: true
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.PDxtOw5qwFFBzCm5'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/002-teldrassil-original-wow-music.ogg
+    name: 002 Teldrassil Original Wow Music
+    _id: S8tQMT07Lc6te3ud
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.S8tQMT07Lc6te3ud'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/003-darnassus-original-wow-music.ogg
+    name: 003 Darnassus Original Wow Music
+    _id: iD1NNSdLNzT4HqQq
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.iD1NNSdLNzT4HqQq'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/004-darkshore-original-wow-music.ogg
+    name: 004 Darkshore Original Wow Music
+    _id: EfsCbimXD5LoVsdK
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.EfsCbimXD5LoVsdK'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/005-ashenvale-original-wow-music.ogg
+    name: 005 Ashenvale Original Wow Music
+    _id: z4J7UplQvfcuFEkG
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.z4J7UplQvfcuFEkG'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/006-undercity-original-wow-music.ogg
+    name: 006 Undercity Original Wow Music
+    _id: VghqndYCfAKwFcd2
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.VghqndYCfAKwFcd2'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/007-undead-tavern-in-brill-original-wow-music.ogg
+    name: 007 Undead Tavern In Brill Original Wow Music
+    _id: xxQbcGczbjwH1dpw
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.xxQbcGczbjwH1dpw'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/008-orgrimmar-original-wow-music.ogg
+    name: 008 Orgrimmar Original Wow Music
+    _id: bfMgEZrnPehHr9QQ
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.bfMgEZrnPehHr9QQ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/009-ironforge-original-wow-music.ogg
+    name: 009 Ironforge Original Wow Music
+    _id: Ia1pmzTX6CZAMMw0
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.Ia1pmzTX6CZAMMw0'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/010-azshara-original-wow-music.ogg
+    name: 010 Azshara Original Wow Music
+    _id: DSLdcHzqTnX7xoiz
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.DSLdcHzqTnX7xoiz'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/011-elwynn-forest-original-wow-music.ogg
+    name: 011 Elwynn Forest Original Wow Music
+    _id: 60Am792TYd9i22kR
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.60Am792TYd9i22kR'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/012-durotar-original-wow-music.ogg
+    name: 012 Durotar Original Wow Music
+    _id: 5hbISVVP2HioxFpH
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.5hbISVVP2HioxFpH'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/013-feralas-original-wow-music.ogg
+    name: 013 Feralas Original Wow Music
+    _id: oQlqXGRer8rwxDz4
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.oQlqXGRer8rwxDz4'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/014-the-barrens-original-wow-music.ogg
+    name: 014 The Barrens Original Wow Music
+    _id: 6fdSi8C6JVH8jJsT
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.6fdSi8C6JVH8jJsT'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/015-stormwind-original-wow-music.ogg
+    name: 015 Stormwind Original Wow Music
+    _id: 87HjvECeUVhwaGs0
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.87HjvECeUVhwaGs0'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/016-winterspring-original-wow-music.ogg
+    name: 016 Winterspring Original Wow Music
+    _id: WBMsxy0jc4ReS9x1
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.WBMsxy0jc4ReS9x1'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/017-moonglade-original-wow-music.ogg
+    name: 017 Moonglade Original Wow Music
+    _id: dbZ4Z09HcLGiQny3
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.dbZ4Z09HcLGiQny3'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/018-dun-morogh-original-wow-music.ogg
+    name: 018 Dun Morogh Original Wow Music
+    _id: NpEKreedazsRdCDr
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.NpEKreedazsRdCDr'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/019-un-goro-crater-original-wow-music.ogg
+    name: 019 Un Goro Crater Original Wow Music
+    _id: B09ma21gXNSSYgS7
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.B09ma21gXNSSYgS7'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/020-tirisfal-glades-original-wow-music.ogg
+    name: 020 Tirisfal Glades Original Wow Music
+    _id: wFEaBF3anl7m6j87
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.wFEaBF3anl7m6j87'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/021-thunderbluff-original-wow-music.ogg
+    name: 021 Thunderbluff Original Wow Music
+    _id: R1cPFCPknHFEglfQ
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.R1cPFCPknHFEglfQ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/022-wetlands-original-wow-music.ogg
+    name: 022 Wetlands Original Wow Music
+    _id: 9uLia4rTEUnqAU0q
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.9uLia4rTEUnqAU0q'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/023-duskwood-original-wow-music.ogg
+    name: 023 Duskwood Original Wow Music
+    _id: P3sh8L2ptWLqWzpq
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.P3sh8L2ptWLqWzpq'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/024-stranglethorn-vale-original-wow-music.ogg
+    name: 024 Stranglethorn Vale Original Wow Music
+    _id: SVWIXNpnX2Ua1sqP
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.SVWIXNpnX2Ua1sqP'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/025-western-plaguelands-original-wow-music.ogg
+    name: 025 Western Plaguelands Original Wow Music
+    _id: xeP6g8ytsCrHAi6d
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.xeP6g8ytsCrHAi6d'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/026-felwood-original-wow-music.ogg
+    name: 026 Felwood Original Wow Music
+    _id: 8e1nHs47HznQ5wFO
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.8e1nHs47HznQ5wFO'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/027-gnomeregan-original-wow-music.ogg
+    name: 027 Gnomeregan Original Wow Music
+    _id: WcUx8duTUnKOJA84
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.WcUx8duTUnKOJA84'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/028-the-hinterlands-original-wow-music.ogg
+    name: 028 The Hinterlands Original Wow Music
+    _id: 8nU4u0fD0Knx79hZ
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.8nU4u0fD0Knx79hZ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/029-tanaris-original-wow-music.ogg
+    name: 029 Tanaris Original Wow Music
+    _id: FekuSJ1WTfG6d1mQ
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.FekuSJ1WTfG6d1mQ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/030-searing-gorge-original-wow-music.ogg
+    name: 030 Searing Gorge Original Wow Music
+    _id: vnGoaqlIl5HqzfBW
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.vnGoaqlIl5HqzfBW'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/031-burning-steppes-original-wow-music.ogg
+    name: 031 Burning Steppes Original Wow Music
+    _id: ymDJR2CAgRTrM4vT
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.ymDJR2CAgRTrM4vT'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/032-yojamba-isle-zulgurub-original-wow-music.ogg
+    name: 032 Yojamba Isle Zulgurub Original Wow Music
+    _id: LeT7Rf3KjWmwmL3G
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.LeT7Rf3KjWmwmL3G'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/033-horde-tavern-original-wow-music.ogg
+    name: 033 Horde Tavern Original Wow Music
+    _id: adEC3qD4u8GVKljT
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.adEC3qD4u8GVKljT'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/034-alliance-tavern-original-wow-music.ogg
+    name: 034 Alliance Tavern Original Wow Music
+    _id: uCwnsDKmTkSEPCKC
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.uCwnsDKmTkSEPCKC'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/035-darkmoon-faire-original-wow-music.ogg
+    name: 035 Darkmoon Faire Original Wow Music
+    _id: UMo1y6zCcg99MHmc
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.UMo1y6zCcg99MHmc'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/036-molten-core-world-of-warcraft-raid-music.ogg
+    name: 036 Molten Core World Of Warcraft Raid Music
+    _id: A0ChC9iE7dgTcxRP
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.A0ChC9iE7dgTcxRP'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/037-ahnqiraj-original-wow-music.ogg
+    name: 037 Ahnqiraj Original Wow Music
+    _id: M4I0IdMyQbgNsMMX
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.M4I0IdMyQbgNsMMX'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/038-kalimdor-original-map-world-of-warcraft-music.ogg
+    name: 038 Kalimdor Original Map World Of Warcraft Music
+    _id: EE8yq3JYKObtcHzi
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.EE8yq3JYKObtcHzi'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/039-eastern-kingdoms-original-map-world-of-warcraft-music.ogg
+    name: 039 Eastern Kingdoms Original Map World Of Warcraft Music
+    _id: JR0OqV22R9Vfbtiq
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.JR0OqV22R9Vfbtiq'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/040-ashenvale-original-wow-music-pictures.ogg
+    name: 040 Ashenvale Original Wow Music Pictures
+    _id: 7Sl2Z7UApZ8ga6qv
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.7Sl2Z7UApZ8ga6qv'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/041-orgrimmar-original-wow-music-pictures.ogg
+    name: 041 Orgrimmar Original Wow Music Pictures
+    _id: tvkOzmmGeF5Om1Ye
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.tvkOzmmGeF5Om1Ye'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/042-azshara-original-wow-music-pictures.ogg
+    name: 042 Azshara Original Wow Music Pictures
+    _id: N5EqdDbFwaymJUe1
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.N5EqdDbFwaymJUe1'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/043-thousand-needles-original-wow-music-pictures.ogg
+    name: 043 Thousand Needles Original Wow Music Pictures
+    _id: 3CXSF03aG4ZIwah9
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.3CXSF03aG4ZIwah9'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/044-darkshore-original-wow-music-pictures.ogg
+    name: 044 Darkshore Original Wow Music Pictures
+    _id: uafv7nf54aQurIZi
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.uafv7nf54aQurIZi'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/045-remember-theramore-original-wow-music.ogg
+    name: 045 Remember Theramore Original Wow Music
+    _id: plFWESKk2TeYgzCe
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.plFWESKk2TeYgzCe'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/046-remember-scarlet-monastery-part-1-graveyard.ogg
+    name: 046 Remember Scarlet Monastery Part 1 Graveyard
+    _id: yKJqCVvaimyuY8cJ
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.yKJqCVvaimyuY8cJ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/047-remember-scarlet-monastery-part-2-library.ogg
+    name: 047 Remember Scarlet Monastery Part 2 Library
+    _id: ACnW3asK6qXOzYHw
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.ACnW3asK6qXOzYHw'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/048-remember-scarlet-monastery-part-3-armory.ogg
+    name: 048 Remember Scarlet Monastery Part 3 Armory
+    _id: u5fvp4HsQtsskNBo
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.u5fvp4HsQtsskNBo'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/049-remember-scarlet-monastery-part-4-cathedral.ogg
+    name: 049 Remember Scarlet Monastery Part 4 Cathedral
+    _id: EI1ycfnennUDB7H3
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.EI1ycfnennUDB7H3'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/050-remember-ragefire-chasm-a-run-through-the-original-dungeon.ogg
+    name: 050 Remember Ragefire Chasm A Run Through The Original Dungeon
+    _id: nSTrt05VZxIiTe7v
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.nSTrt05VZxIiTe7v'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/medley/Midnight_Official_Soundtrack_Complete/051-remember-scholomance-a-run-through-the-original-dungeon.ogg
+    name: 051 Remember Scholomance A Run Through The Original Dungeon
+    _id: tNWE6or4RGYpMbId
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    _key: '!playlists.sounds!HhsilDjhpItviHBZ.tNWE6or4RGYpMbId'
+channel: music
+mode: 0
+playing: true
+sorting: a
+sort: 0
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags: {}
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797200232557
+  modifiedTime: 1797200232557
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+seed: 37
+_key: '!playlists!HhsilDjhpItviHBZ'

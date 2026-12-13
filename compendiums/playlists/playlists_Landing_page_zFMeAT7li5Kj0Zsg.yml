@@ -3,21 +3,21 @@ name: Landing page
 _id: zFMeAT7li5Kj0Zsg
 sounds:
   - name: Na When Life Was Slower Durotar Music Ambience
-    path: modules/au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-when-life-was-slower...-durotar-music-ambience.ogg
+    path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-when-life-was-slower...-durotar-music-ambience.ogg
     channel: ''
-    volume: 0.41
+    volume: 0.5
     repeat: false
     fade: null
     description: ''
-    _id: 5MFUz8Jzen6nt2u9
-    playing: true
+    _id: GEFvpQHPNts3mzn8
+    playing: false
     sort: 0
     flags: {}
     pausedTime: null
-    _key: '!playlists.sounds!zFMeAT7li5Kj0Zsg.5MFUz8Jzen6nt2u9'
+    _key: '!playlists.sounds!zFMeAT7li5Kj0Zsg.GEFvpQHPNts3mzn8'
 channel: environment
 mode: 0
-playing: true
+playing: false
 sorting: a
 sort: 0
 ownership:
@@ -25,16 +25,16 @@ ownership:
   TjbWhMczNyKieD8D: 3
 flags: {}
 _stats:
-  coreVersion: '14.367'
+  coreVersion: '14.371'
   systemId: co2
-  systemVersion: 2.3.12
-  createdTime: 1791752652481
-  modifiedTime: 1791752652481
+  systemVersion: 2.5.3
+  createdTime: 1797200232563
+  modifiedTime: 1797200232563
   lastModifiedBy: TjbWhMczNyKieD8D
   compendiumSource: null
   duplicateSource: null
   exportSource: null
 description: ''
 fade: null
-seed: 782
+seed: 440
 _key: '!playlists!zFMeAT7li5Kj0Zsg'

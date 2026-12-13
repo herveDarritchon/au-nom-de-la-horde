@@ -4,7 +4,7 @@ _id: OR2WdVn8wPvE7Hbc
 active: false
 navigation: true
 navOrder: 0
-thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-TpyFOV4ypPtZfubtfeoV1g.webp
+thumb: modules/cof2-warbound-campaign-content/assets/scenes/thumb-K10chGqBYM4innQhOFKrVw.webp
 width: 1672
 height: 941
 padding: 0.25
@@ -629,6 +629,16 @@ levels:
       levels: []
     sort: 0
     flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.3.12
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
     _key: '!scenes.levels!OR2WdVn8wPvE7Hbc.defaultLevel0000'
 lights: []
 notes: []
@@ -653,11 +663,11 @@ flags:
   baileywiki-landing-page:
     labelInterface: true
 _stats:
-  coreVersion: '14.369'
+  coreVersion: '14.371'
   systemId: co2
   systemVersion: 2.3.12
   createdTime: 1794780378027
-  modifiedTime: 1794780378027
+  modifiedTime: 1797197080882
   lastModifiedBy: TjbWhMczNyKieD8D
   compendiumSource: null
   duplicateSource: null

@@ -1,0 +1,127 @@
+name: Rukha — Dossier MJ
+folder: eGkdUDFAWcAnPGQD
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  cof2-warbound-campaign-content:
+    rocheSecheKey: pnj-rukha
+    importedVersion: 1.0.0
+_id: 92Jaaithkve53hqJ
+pages:
+  - name: Relations et secrets — MJ
+    type: text
+    sort: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Réservé au MJ</h2><h3>Informations connues</h3><p>Connaît les
+        attelages, la route, les ouvriers et l’état matériel du convoi, mais pas
+        les mouvements clandestins des caisses avant le départ.</p><h3>Secrets /
+        précautions de continuité</h3><p>Rukha n’est pas complice du vol. En cas
+        de retard sérieux des PJ, elle préfère un départ à l’aube à une marche
+        imprudente dans le noir. Elle peut demander une inspection
+        contradictoire si les soupçons sont
+        fondés.</p><h3>Relations</h3><ul><li>@UUID[Actor.Wf5WrvYdCfngIvwq]{Ragrah
+        Brise-Pic} — Reçoit la cargaison depuis le site de la mine. (dossier
+        @UUID[JournalEntry.f0bge3VQIuvXJozj]{MJ})</li><li>@UUID[Actor.CstdxSFwW0ijymgr]{Krosh
+        Pèse-Charge} — A reçu de lui les bordereaux scellés ; n’a pas participé
+        à leur falsification. (dossier
+        @UUID[JournalEntry.LTqyGnqj7sthbpmB]{MJ})</li><li>@UUID[Actor.XDUgmwxrLckYvXdm]{Borka}
+        — Connaît son attachement à la machine. (dossier
+        @UUID[JournalEntry.NqoXip5E2kh0vxju]{MJ})</li></ul><p>Consulter
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{le dossier de la mine} pour le
+        déroulé du vol de Mâche-Roc.</p>
+    _id: w2b27neE27qu31yA
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327398
+      modifiedTime: 1797197327398
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!92Jaaithkve53hqJ.w2b27neE27qu31yA'
+  - name: Portrait et histoire
+    type: text
+    sort: 0
+    text:
+      format: 1
+      content: >-
+        <p><img
+        src="modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-rukha-illustration.webp"
+        alt="Rukha"
+        style="max-width:420px;width:100%;height:auto"></p><h2>Rukha</h2><p><strong>Race
+        :</strong> Orque</p><p><strong>Genre :</strong> Femme</p><p><strong>Âge
+        apparent :</strong> Adulte, habituée des pistes</p><p><strong>Fonction
+        :</strong> Cheffe des convoyeurs</p><h3>Portrait</h3><p>Orque énergique
+        et fatiguée, habits de route, cordes, harnais et crochet de
+        chariot.</p><p>Dirige les conducteurs, les attelages et l’organisation
+        du transport de Mâche-Roc.</p><h3>Parcours connu</h3><p>Rukha est
+        responsable des hommes et des bêtes qui transportent les cargaisons de
+        Roche-Sèche. Elle connaît les kodos, les essieux, les arrimages et le
+        coût réel d’une mauvaise décision prise sur la route. Pour l’expédition
+        de Mâche-Roc, elle attend que les quatre recrues envoyées par Gornek
+        rejoignent son convoi déjà prêt. Elle s’occupe du transport, tandis que
+        le détachement des PJ assure sa propre sûreté sous la responsabilité de
+        Jazty.</p><h3>Objectif</h3><p>Livrer le chargement à Tranchecolline en
+        préservant convoyeurs, ouvriers et kodos.</p><h3>À
+        interpréter</h3><p><em>« Moi, je n’ai aucune envie de perdre un kodo
+        pour gagner une dispute. »</em></p><p><strong>Fiche Actor :</strong>
+        @UUID[Actor.iGDQZmtNHOGvl3fT]{Rukha}</p><p><strong>Lieu :</strong>
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{Mine de Roche-Sèche}</p>
+    _id: 1M9hcwQipUAlQmDn
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327398
+      modifiedTime: 1797197327398
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!92Jaaithkve53hqJ.1M9hcwQipUAlQmDn'
+categories: []
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197327398
+  modifiedTime: 1797197327398
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!92Jaaithkve53hqJ'

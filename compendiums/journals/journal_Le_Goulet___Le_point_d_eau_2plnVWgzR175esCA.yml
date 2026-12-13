@@ -1,0 +1,197 @@
+name: Le Goulet — Le point d’eau
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+pages:
+  - _id: ODzq4yGVgb3q1IO1
+    name: 01 — Les abords du Goulet et la piste
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><em>AU NOM DE LA HORDE  /  WARBOUND</em></p><p><strong>CONTEXTE
+        MJ</strong> — Après la harde. Rukha fait sécuriser les blessés et le
+        chargement ; Dorga examine les kodos, Grumek les attaches. Rukha : « On
+        repart ou vous remontez la piste ? »</p><p><strong>À
+        LIRE</strong></p><blockquote><p>La poussière retombe. Sabots et griffes
+        ont labouré le sol ; toutes les traces remontent vers le même passage.
+        Certaines bêtes ont même heurté les
+        rochers.</p></blockquote><p><strong>GUROK — SANS JET</strong> —
+        Plusieurs espèces fuyaient ensemble, sans éviter les obstacles. Rien ne
+        suggère une chasse ordinaire.</p><h2>TEST 1 — PER (Survie)
+        15</h2><p>Remonter les traces jusqu’à la mare : passage resserré,
+        pierres déplacées, brins tressés et trous réguliers. Quelqu’un a
+        installé puis retiré des objets.</p>
+      markdown: ''
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197458181
+      modifiedTime: 1797197458181
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!2plnVWgzR175esCA.ODzq4yGVgb3q1IO1'
+  - _id: S5JC8inzbCke2a6K
+    name: 02 — Le point d’eau
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><strong>À LIRE</strong></p><blockquote><p>La petite mare est entourée
+        de terre humide, piétinée. Trois emplacements de bois marquent le sol.
+        Des cendres collent aux cailloux, des fibres nouées pendent à une
+        branche. Les pierres sont disposées face aux passages des
+        bêtes.</p></blockquote><h2>TEST 2 — PER (Chamanisme) 15</h2><p>Vol’kar
+        reconnaît les restes d’un dispositif de totems : il a provoqué la
+        panique et orienté la fuite. S’il a ressenti les pulsations, il peut les
+        rapprocher du dispositif. Sorkez peut rechercher un résidu magique (sans
+        en identifier l’auteur).</p>
+      markdown: ''
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197458181
+      modifiedTime: 1797197458181
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!2plnVWgzR175esCA.S5JC8inzbCke2a6K'
+  - _id: MxRY4xILWiu9zdb0
+    name: 03 — Le campement et les traces de départ (facultatif)
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><strong>À LIRE</strong></p><blockquote><p>À l’écart de la mare,
+        derrière un rocher, quelques pierres entourent les restes d’un petit
+        feu. La terre porte des empreintes de bottes.</p></blockquote><h2>TEST 3
+        — PER (Recherche d’indices ou Survie) 15</h2><p>Foyer éteint, sol tassé,
+        bouts de corde et copeaux taillés à la lame. Des empreintes quittent le
+        site à l’opposé de la piste des animaux : quelqu’un a séjourné ici puis
+        est reparti à pied. Ni son peuple ni son identité ne sont établis.</p>
+      markdown: ''
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197458181
+      modifiedTime: 1797197458181
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!2plnVWgzR175esCA.MxRY4xILWiu9zdb0'
+  - _id: ZPhl7lXGNN4baXrh
+    name: 04 — Règles — le temps, pas la réussite
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><strong>UN JET PAR TEST</strong> — Le PJ compétent mène l’action.
+        Tous les indices de l’étape entreprise sont obtenus, même en cas
+        d’échec. Résultat total : 20 ou + = 5 min ; 15–19 = 10 min ; 14 ou moins
+        = 15 min. Aucun jet répété.</p><p><strong>RETARD</strong> — Annoncer les
+        durées avant le détour. Enquête complète : 15 à 45 min (camp inclus). 1
+        point = 15 min ; noter le temps réel cumulé. Jazti choisit : convoi à
+        l’arrêt, escorte partagée ou convoi en marche. Seul le temps perdu par
+        le convoi compte ; ne pas doubler les réparations
+        simultanées.</p><h2>SECRET MJ</h2><section class="secret"><p>Un chaman
+        du Cercle de la Pierre brisée a utilisé des totems à impulsions
+        telluriques pour déstabiliser le convoi, puis est parti. Ne pas révéler
+        son identité, son motif ou le lien avec Mâche-Roc. Les empreintes ne
+        prouvent pas que ce convoi était ciblé.</p></section><p><em>Sources MJ :
+        Livret narratif S2, §6 ; Document maître v0.2, §4 bis. Camp, indices de
+        départ et barème : propositions Warbound.</em></p>
+      markdown: ''
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197458181
+      modifiedTime: 1797197458181
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!2plnVWgzR175esCA.ZPhl7lXGNN4baXrh'
+folder: 29n3AV1nSjbbSbXb
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197458181
+  modifiedTime: 1797197464772
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: 2plnVWgzR175esCA
+sort: 100000
+_key: '!journal!2plnVWgzR175esCA'

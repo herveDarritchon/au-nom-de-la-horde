@@ -1,0 +1,212 @@
+name: La halte des Trois-Roches
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+pages:
+  - _id: b1uCL6E4ral6faYn
+    name: 01 — Reprendre la route — combien de retard ?
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><em>AU NOM DE LA HORDE  /  WARBOUND</em></p><p><strong>CONTEXTE
+        MJ</strong> — Après la harde et l’éventuelle enquête. Respiration de
+        10–15 min à table avant la patrouille de Tiragarde, le
+        lendemain.</p><p><strong>À LIRE</strong></p><blockquote><p>Le convoi
+        reprend son pas lent. Les ombres s’allongent sur la terre rouge. Grumek
+        surveille les sangles, Dorga les kodos. Rukha lève les yeux vers le
+        ciel, puis se tourne vers Jazti.</p></blockquote><p><strong>RÈGLE
+        WARBOUND</strong> — Additionner les minutes réellement perdues depuis la
+        Vallée (Kolkar, arrêts, harde, enquête, réparations). 1 point = 15 min ;
+        ne pas doubler les actions simultanées. Au choix du soir, arrondir le
+        total au point supérieur (proposition). Retard : ______ min = ______
+        pts.</p><table><thead><tr><th>Retard</th><th>Décision</th></tr></thead><tbody><tr><td><strong>0–2
+        pts  |  0–30 min</strong></td><td>De jour : « On devrait arriver avant
+        la nuit. »</td></tr><tr><td><strong>3–5 pts  |  31–75
+        min</strong></td><td>De nuit : « La dernière portion se fera dans le
+        noir. »</td></tr><tr><td><strong>6+ pts  |  dès 76
+        min</strong></td><td>Choix : « On continue de nuit ou on campe ici ?
+        »</td></tr></tbody></table>
+      markdown: ''
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197451627
+      modifiedTime: 1797197451627
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!Q7tY44nBhSJsVEMl.b1uCL6E4ral6faYn'
+  - _id: pCVXuWlPKqRSuptq
+    name: 02 — Si le convoi poursuit de nuit
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h2>TEST FACULTATIF — WARBOUND</h2><p>Éclaireur : PER (Survie) 15 (zone
+        sauvage proposée), dé malus si obscurité et pas de vision nocturne.
+        Réussite : pas d’incident ; échec : incident mineur ; échec critique ou
+        marge ≥ 10 : aggravation. Pas de jet si les précautions suffisent ; ne
+        pas refaire le test quotidien.</p><h2>INCIDENTS (1d6)</h2><ol><li>Roue
+        dans une ornière </li><li>Charge qui glisse </li><li>Passage trop étroit
+        pour Brise-Rangs </li><li>Péon à la cheville tordue </li><li>Mauvaise
+        piste </li><li>Kodo de bât affolé</li></ol><p>Retard selon le temps
+        réel.</p><h2>COF2 — MARCHE FORCÉE</h2><p>Au-delà de 2 périodes de 4 h,
+        chaque période supplémentaire à pied coûte 1 DR ; sans DR : Affaibli
+        jusqu’au repos complet ; si déjà Affaibli : arrêt. La nuit seule n’est
+        pas une marche forcée.</p>
+      markdown: ''
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197451627
+      modifiedTime: 1797197451627
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!Q7tY44nBhSJsVEMl.pCVXuWlPKqRSuptq'
+  - _id: VzBzNGCXRfJNXCqj
+    name: 03 — La halte — ou un bivouac de fortune
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><strong>À LIRE — HALTE</strong></p><blockquote><p>Entre trois blocs
+        de roche rouge, une tente de cuir, des tonneaux d’eau, un tas de bois et
+        un foyer. Un vieil Orc se redresse : « Tiens, Rukha ! Qu’est-ce qui vous
+        a retenus ? » De nuit, les torches dévoilent le
+        camp.</p></blockquote><h2>MOGRAN MAIN-DE-CENDRE</h2><p>Gardien, ancien
+        convoyeur. Orc vieillissant, barbe grise, tablier de cuir. Bourru,
+        hospitalier. Eau, bois, outils, emplacement ; connaît les pistes, raids
+        kolkars et rumeurs sur Tiragarde. Ignore le vol et le
+        Cercle.</p><p><strong>SI BIVOUAC</strong> — Trouver un repli abrité,
+        placer les kodos et le chargement, organiser la veille. Les convoyeurs
+        installent le camp ; pas de complication automatique.</p><p><strong>À
+        JOUER AU FEU</strong> — Dorga soigne les kodos ; Zagra raconte un
+        mauvais raccourci ; Grumek répare les attaches ; Rukha fait le bilan
+        avec Jazti. Laisser les PJ discuter, manger et proposer les tours de
+        garde.</p>
+      markdown: ''
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197451627
+      modifiedTime: 1797197451627
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!Q7tY44nBhSJsVEMl.VzBzNGCXRfJNXCqj'
+  - _id: jz1GTy3A5ldtUzTD
+    name: 04 — Repos et départ du lendemain
+    type: text
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h2>COF2 — 8 H DE REPOS</h2><p>CON 15 en zone sauvage : confortable = dé
+        bonus (halte bien installée, proposition) ; ordinaire = jet normal ;
+        inconfortable = dé malus. Conditions optimales : aucun jet. Réussite :
+        +1 DR (max.), utilisable aussitôt en PV (valeur max. du dé, sauf
+        exception COF2). Échec : pas de récupération complète ; critique ou
+        marge ≥ 10 : −1 DR, ou Affaibli si aucun DR.</p><p><strong>À
+        LIRE</strong></p><blockquote><p>L’aube rougit les rochers. Les
+        convoyeurs replient les couvertures et vérifient les harnais. Rukha vous
+        fait signe : il est temps de reprendre la
+        route.</p></blockquote><p><strong>À REPORTER</strong> — Heure de départ,
+        DR, blessés, kodos, cargaison, relations et indices. Enchaîner sur la
+        patrouille de Tiragarde.</p><p><em>Sources : Document maître S2 v0.2, §4
+        bis ; Livret narratif S2, §7–10 ; COF2 p. 221–222, 232–236. Halte,
+        Mogran, classement sauvage et arrondi : propositions Warbound.</em></p>
+      markdown: ''
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197451627
+      modifiedTime: 1797197451627
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!Q7tY44nBhSJsVEMl.jz1GTy3A5ldtUzTD'
+folder: 29n3AV1nSjbbSbXb
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197451627
+  modifiedTime: 1797197464774
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: Q7tY44nBhSJsVEMl
+sort: 600000
+_key: '!journal!Q7tY44nBhSJsVEMl'

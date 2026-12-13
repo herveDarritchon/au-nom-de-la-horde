@@ -1,0 +1,162 @@
+flags:
+  campaign-codex:
+    type: ''
+  core:
+    sheetClass: ''
+  world:
+    warboundInfographies:
+      key: dashboard
+folder: vocA9BLfRaZzRJ48
+categories: []
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+name: Au Nom de la Horde — Tableau de bord MJ
+pages:
+  - name: 00 — Accès rapides
+    type: text
+    title:
+      show: true
+      level: 1
+    sort: 100000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: dashboard
+          initialized: true
+    text:
+      format: 1
+      content: >-
+        <p><strong>SECRET MJ — Ne pas partager avec les
+        joueurs.</strong></p><h2>Au Nom de la Horde — Saison 1</h2><p>Durotar ·
+        Warbound (COF2) · Accès de conduite de jeu</p><h2>Intrigue — L’affaire
+        Mâche-Roc</h2><p>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.a7CoSdFj9AQCyChi]{Ouvrir
+        le dossier de synthèse
+        Mâche-Roc}</p><table><thead><tr><th>Référence</th><th>Quand la consulter
+        ?</th></tr></thead><tbody><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.1uNMREHhyjflZxyz]{Chronologie
+        globale}</td><td>Reconstituer les faits, vérifier les dates et les
+        alibis.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.8TCSUWYR97YPrGYZ]{Organigramme
+        de la disparition}</td><td>Identifier les responsabilités, les témoins
+        et les personnes
+        manipulées.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.gr75GomEkXcPPDDs]{Enquête
+        autour des gardes de nuit}</td><td>Conduire les interrogatoires et la
+        piste vers la combe des
+        Kolkar.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.ft0wDQEkC1ZXFGOf]{Plan
+        du Cercle et cache}</td><td>Comprendre le but du Cercle, la récupération
+        et la cache des Roches
+        Mortes.</td></tr><tr><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.bxqvPEI5NTmqTbrT]{État
+        actuel de l’enquête}</td><td>Consigner les faits établis et les
+        conséquences de la partie.</td></tr></tbody></table><h2>Préparation de
+        séance</h2><p>Consulter
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.bxqvPEI5NTmqTbrT]{État
+        actuel de l’enquête} pour reprendre les informations réellement
+        acquises. Utiliser
+        @UUID[JournalEntry.lGPm7MXtVbkGgOFf.JournalEntryPage.rL2BGnjTA6zSjMdX]{Liens
+        contextuels} pour relier les journaux de lieux, les scènes et les fiches
+        de PNJ.</p><h2>Autres dossiers de la saison</h2><p>Emplacement réservé
+        aux futures aides de jeu : Pierre brisée, Lame ardente, Tiragarde,
+        Kolkar, îles de l’Écho et intrigues personnelles. Aucun journal vide
+        n’est créé pour ces sujets.</p>
+    _id: SZ7D8fwJhGlasOQ1
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197308980
+      modifiedTime: 1797197308980
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!lGPm7MXtVbkGgOFf.SZ7D8fwJhGlasOQ1'
+  - name: 01 — Liens contextuels
+    type: text
+    title:
+      show: true
+      level: 1
+    sort: 200000
+    ownership:
+      default: 0
+      TjbWhMczNyKieD8D: 3
+    flags:
+      world:
+        warboundInfographies:
+          key: context
+          initialized: true
+    text:
+      format: 1
+      content: >-
+        <p><strong>SECRET MJ — Ne pas partager avec les
+        joueurs.</strong></p><p>@UUID[JournalEntry.lGPm7MXtVbkGgOFf.JournalEntryPage.SZ7D8fwJhGlasOQ1]{Retour
+        au tableau de bord} ·
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.a7CoSdFj9AQCyChi]{Dossier
+        Mâche-Roc}</p><h2>Accès par scène et protagoniste</h2><p>Les liens
+        ci-dessous ouvrent les pages de référence. Les noms à gauche désignent
+        les documents à relier dans ton monde ; ils ne sont pas des liens vers
+        des documents non identifiés. Glisser une page depuis son sommaire vers
+        le champ texte d’un journal existant pour y créer un lien
+        natif.</p><table><thead><tr><th>Journal ou fiche
+        concernée</th><th>Références à
+        insérer</th></tr></thead><tbody><tr><td>Arrivée du convoi à
+        Tranchecolline</td><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.1uNMREHhyjflZxyz]{Chronologie
+        globale} ·
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.8TCSUWYR97YPrGYZ]{Organigramme
+        de la disparition}</td></tr><tr><td>Mine de
+        Roche-Sèche</td><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.8TCSUWYR97YPrGYZ]{Organigramme
+        de la disparition} ·
+        @UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.gr75GomEkXcPPDDs]{Enquête
+        autour des gardes de nuit}</td></tr><tr><td>Krosh Pèse-Charge /
+        Borka</td><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.8TCSUWYR97YPrGYZ]{Organigramme
+        de la disparition}</td></tr><tr><td>Ragrah Brise-Pic / Kragun /
+        Morgash</td><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.gr75GomEkXcPPDDs]{Enquête
+        autour des gardes de nuit}</td></tr><tr><td>Camp de la Horde / Combe des
+        Kolkar</td><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.gr75GomEkXcPPDDs]{Enquête
+        autour des gardes de nuit}</td></tr><tr><td>Cercle de la Pierre brisée /
+        Carrière des Roches
+        Mortes</td><td>@UUID[JournalEntry.KOj2DlQJPP3jXU9B.JournalEntryPage.ft0wDQEkC1ZXFGOf]{Plan
+        du Cercle et cache}</td></tr></tbody></table><h2>Campaign
+        Codex</h2><p>Associer le dossier Mâche-Roc ou ses pages au Group
+        existant de l’intrigue, s’il existe. La macro ne modifie pas les données
+        internes de Campaign Codex.</p>
+    _id: rL2BGnjTA6zSjMdX
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197308980
+      modifiedTime: 1797197308980
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!lGPm7MXtVbkGgOFf.rL2BGnjTA6zSjMdX'
+_id: lGPm7MXtVbkGgOFf
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197308980
+  modifiedTime: 1797197308980
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!lGPm7MXtVbkGgOFf'

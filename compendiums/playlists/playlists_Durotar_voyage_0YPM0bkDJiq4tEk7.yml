@@ -2,39 +2,81 @@ folder: rJoNq2xviptHrp3c
 name: Durotar voyage
 _id: 0YPM0bkDJiq4tEk7
 sounds:
-  - name: Na Durotar Music Ambience World Of Warcraft
-    path: modules/au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-durotar-music-ambience-world-of-warcraft.ogg
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-durotar-and-the-echo-isles-music-ambience-world-of-warcraft.ogg
+    name: Na Durotar And The Echo Isles Music Ambience World Of Warcraft
+    _id: YgXiKqcGVUQGtveQ
     channel: ''
-    volume: 0.5
-    repeat: false
-    fade: null
-    description: ''
-    _id: VLxuGj8hkH1FUGII
     playing: false
+    repeat: false
+    volume: 0.5
     sort: 0
     flags: {}
     pausedTime: null
-    _key: '!playlists.sounds!0YPM0bkDJiq4tEk7.VLxuGj8hkH1FUGII'
+    _key: '!playlists.sounds!0YPM0bkDJiq4tEk7.YgXiKqcGVUQGtveQ'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-durotar-music-ambience-world-of-warcraft.ogg
+    name: Na Durotar Music Ambience World Of Warcraft
+    _id: lE5HtbVcYVuOwIoh
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    pausedTime: null
+    _key: '!playlists.sounds!0YPM0bkDJiq4tEk7.lE5HtbVcYVuOwIoh'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-vanilla-durotar-music-ambience-1-hour-4k-world-of-warcraft-classic.ogg
+    name: Na Vanilla Durotar Music Ambience 1 Hour 4k World Of Warcraft Classic
+    _id: YaAirD2RhLigRHed
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    pausedTime: null
+    _key: '!playlists.sounds!0YPM0bkDJiq4tEk7.YaAirD2RhLigRHed'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-when-life-was-slower...-durotar-music-ambience.ogg
+    name: Na When Life Was Slower Durotar Music Ambience
+    _id: 2Oslt9b5OXCMzrAG
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    pausedTime: null
+    _key: '!playlists.sounds!0YPM0bkDJiq4tEk7.2Oslt9b5OXCMzrAG'
+  - path: modules/cof2-au-nom-de-la-horde-audio/assets/musics/ambient/durotar/na-world-of-warcraft-durotar-soundtrack-music-ambience.ogg
+    name: Na World Of Warcraft Durotar Soundtrack Music Ambience
+    _id: MAflw1WaaGg3LdNB
+    channel: ''
+    playing: false
+    repeat: false
+    volume: 0.5
+    sort: 0
+    flags: {}
+    pausedTime: null
+    _key: '!playlists.sounds!0YPM0bkDJiq4tEk7.MAflw1WaaGg3LdNB'
 channel: music
 mode: 0
 playing: false
 sorting: a
-sort: 0
+sort: 100000
 ownership:
   default: 0
   TjbWhMczNyKieD8D: 3
 flags: {}
 _stats:
-  coreVersion: '14.367'
+  coreVersion: '14.371'
   systemId: co2
-  systemVersion: 2.3.12
-  createdTime: 1791752652482
-  modifiedTime: 1791752652482
+  systemVersion: 2.5.3
+  createdTime: 1797200232564
+  modifiedTime: 1797200232564
   lastModifiedBy: TjbWhMczNyKieD8D
   compendiumSource: null
   duplicateSource: null
   exportSource: null
 description: ''
 fade: null
-seed: 539
+seed: 78
 _key: '!playlists!0YPM0bkDJiq4tEk7'

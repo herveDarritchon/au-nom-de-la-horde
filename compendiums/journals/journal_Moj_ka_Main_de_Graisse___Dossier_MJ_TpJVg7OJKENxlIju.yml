@@ -1,0 +1,130 @@
+name: Moj’ka Main-de-Graisse — Dossier MJ
+folder: eGkdUDFAWcAnPGQD
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  cof2-warbound-campaign-content:
+    rocheSecheKey: pnj-mojka
+    importedVersion: 1.0.0
+_id: TpJVg7OJKENxlIju
+pages:
+  - name: Relations et secrets — MJ
+    type: text
+    sort: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Réservé au MJ</h2><h3>Informations connues</h3><p>A préparé les
+        quatre composants ; n’a pas vu leur mise en caisse finale. Peut
+        identifier des incohérences techniques dans un inventaire ou une
+        cargaison.</p><h3>Secrets / précautions de continuité</h3><p>Moj’ka n’a
+        pas participé à la substitution. Le fait qu’il n’ait pas assisté au
+        chargement final est un indice à obtenir en l’interrogeant, pas une
+        révélation
+        automatique.</p><h3>Relations</h3><ul><li>@UUID[Actor.Wf5WrvYdCfngIvwq]{Ragrah
+        Brise-Pic} — Répond à la contremaîtresse pour le matériel. (dossier
+        @UUID[JournalEntry.f0bge3VQIuvXJozj]{MJ})</li><li>@UUID[Actor.CstdxSFwW0ijymgr]{Krosh
+        Pèse-Charge} — A accepté sa version du changement d’horaire, tout en en
+        étant irrité. (dossier
+        @UUID[JournalEntry.LTqyGnqj7sthbpmB]{MJ})</li><li>@UUID[Actor.88OlVryzhUQaGTG5]{Brazzik
+        Main-Froide} — La foreuse est issue du travail d’ingénierie gobelin de
+        Brazzik ; leurs compétences sont complémentaires. (dossier
+        @UUID[JournalEntry.awzLezii4coZp6id]{MJ})</li><li>@UUID[Actor.XDUgmwxrLckYvXdm]{Borka}
+        — Partage son attachement à la machine. (dossier
+        @UUID[JournalEntry.NqoXip5E2kh0vxju]{MJ})</li></ul><p>Consulter
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{le dossier de la mine} pour le
+        déroulé du vol de Mâche-Roc.</p>
+    _id: IRUqUGaRMofdG5x0
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327399
+      modifiedTime: 1797197327399
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!TpJVg7OJKENxlIju.IRUqUGaRMofdG5x0'
+  - name: Portrait et histoire
+    type: text
+    sort: 0
+    text:
+      format: 1
+      content: >-
+        <p><img
+        src="modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-moj-ka-main-de-graisse-illustration.webp"
+        alt="Moj’ka Main-de-Graisse"
+        style="max-width:420px;width:100%;height:auto"></p><h2>Moj’ka
+        Main-de-Graisse</h2><p><strong>Race :</strong> Troll
+        sombrelance</p><p><strong>Genre :</strong> Homme</p><p><strong>Âge
+        apparent :</strong> Adulte, silhouette nerveuse</p><p><strong>Fonction
+        :</strong> Mécanicien de Mâche-Roc</p><h3>Portrait</h3><p>Troll mince,
+        cheveux dressés, lunettes de mécanicien, bras noirs de graisse et outils
+        à la ceinture.</p><p>Entretient, répare et connaît mieux que personne la
+        foreuse Mâche-Roc.</p><h3>Parcours connu</h3><p>Moj’ka est le mécanicien
+        attaché à Mâche-Roc. Il l’a adaptée, réparée et maintenue en état malgré
+        ses caprices. Il en connaît les pièces, les bruits et les limites. Pour
+        préparer son départ, il a démonté la foreuse en quatre grands ensembles.
+        Krosh l’a écarté du chargement final en lui expliquant que les
+        opérations avaient été avancées ; lorsqu’il est revenu, les caisses
+        étaient déjà fermées.</p><h3>Objectif</h3><p>Que la foreuse revienne
+        entière, sans être abîmée par des inconnus.</p><h3>À
+        interpréter</h3><p><em>« Si tu casses Mâche-Roc, faudra courir très
+        vite. »</em></p><p><strong>Fiche Actor :</strong>
+        @UUID[Actor.I49VmZanA2d5rtlc]{Moj’ka Main-de-Graisse}</p><p><strong>Lieu
+        :</strong> @UUID[JournalEntry.WH5fpMRmRdITacHZ]{Mine de Roche-Sèche}</p>
+    _id: 0jWgpYbl2hNYDpJ8
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327399
+      modifiedTime: 1797197327399
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!TpJVg7OJKENxlIju.0jWgpYbl2hNYDpJ8'
+categories: []
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197327399
+  modifiedTime: 1797197327399
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!TpJVg7OJKENxlIju'

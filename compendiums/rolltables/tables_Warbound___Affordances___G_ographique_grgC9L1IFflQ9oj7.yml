@@ -1,0 +1,2426 @@
+name: Warbound — Affordances — Géographique
+img: modules/cof2-warbound-campaign-content/assets/images/icons/roll-tables/affordances/warbound-affordance_geographique-icon.webp
+description: >-
+  <p><strong>Warbound · Géographique · 1d100.</strong> Relief, architecture,
+  passages, points de vue et voies alternatives.</p><p>Propositions MJ, à
+  adapter au lieu et à l’époque. Une entrée est une possibilité d’interaction,
+  pas une solution obligatoire. Les effets et coutumes spécifiques sont des
+  adaptations, pas des affirmations de lore officiel.</p>
+replacement: true
+displayRoll: true
+folder: RgA2g5rbrLPCAjWX
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  world:
+    warboundAffordance: true
+    warboundFamily: geographique
+    warboundVersion: '1.0'
+formula: 1d100
+results:
+  - type: text
+    name: Ravin de terre rouge
+    description: >-
+      <p>Ses bords dominent le fond ; la descente est possible par des éboulis
+      moins abrupts.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 1
+      - 1
+    drawn: false
+    flags: {}
+    _id: XCLPBWKghtwAgA6l
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.XCLPBWKghtwAgA6l'
+  - type: text
+    name: Falaise à strates
+    description: >-
+      <p>Des corniches successives interrompent la paroi et permettent des
+      haltes en hauteur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 2
+      - 2
+    drawn: false
+    flags: {}
+    _id: uOYc5U68NcFaLJGs
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.uOYc5U68NcFaLJGs'
+  - type: text
+    name: Goulet rocheux
+    description: >-
+      <p>Deux parois rapprochées obligent les groupes nombreux et les bêtes
+      massives à se resserrer.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 3
+      - 3
+    drawn: false
+    flags: {}
+    _id: yKBbvIDSHYpwUCZQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.yKBbvIDSHYpwUCZQ'
+  - type: text
+    name: Grotte traversante
+    description: >-
+      <p>Un courant d'air indique que la cavité possède une ouverture
+      ailleurs.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 4
+      - 4
+    drawn: false
+    flags: {}
+    _id: JL6VOSajZpOrys2y
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.JL6VOSajZpOrys2y'
+  - type: text
+    name: Éperon dominant la piste
+    description: >-
+      <p>La vue porte loin sur la route, mais une silhouette au sommet se
+      détache sur le ciel.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 5
+      - 5
+    drawn: false
+    flags: {}
+    _id: rNYsLnh26DfO1Fz8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.rNYsLnh26DfO1Fz8'
+  - type: text
+    name: Ancien sentier de chasse
+    description: >-
+      <p>Une piste étroite contourne les chemins fréquentés et porte des marques
+      discrètes de passage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 6
+      - 6
+    drawn: false
+    flags: {}
+    _id: DViSBn3aasdT7wfN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.DViSBn3aasdT7wfN'
+  - type: text
+    name: Lit de torrent à sec
+    description: >-
+      <p>Le fond offre une route en contrebas ; des marques hautes signalent des
+      crues possibles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 7
+      - 7
+    drawn: false
+    flags: {}
+    _id: BEDkuhXcceSANsHx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.BEDkuhXcceSANsHx'
+  - type: text
+    name: Arche naturelle
+    description: >-
+      <p>Une masse rocheuse relie deux hauteurs et ménage un passage
+      inférieur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 8
+      - 8
+    drawn: false
+    flags: {}
+    _id: YcfUNl4ElmHF3bPP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.YcfUNl4ElmHF3bPP'
+  - type: text
+    name: Terrasses d'érosion
+    description: >-
+      <p>Des gradins de roche permettent de monter par paliers ; certains bords
+      sont friables.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 9
+      - 9
+    drawn: false
+    flags: {}
+    _id: K2nCBKL1eVCnrZ1u
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.K2nCBKL1eVCnrZ1u'
+  - type: text
+    name: Cirque rocheux
+    description: >-
+      <p>Les parois entourent une cuvette dont les sorties sont peu nombreuses
+      mais distinctes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 10
+      - 10
+    drawn: false
+    flags: {}
+    _id: UEnwPNiHBPKVbiIb
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.UEnwPNiHBPKVbiIb'
+  - type: text
+    name: Faille étroite
+    description: >-
+      <p>Un individu sans grosse charge peut se glisser entre les parois ; le
+      passage est invisible de loin.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 11
+      - 11
+    drawn: false
+    flags: {}
+    _id: ZrzqgTW53GlVZbt2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.ZrzqgTW53GlVZbt2'
+  - type: text
+    name: Chaos de blocs
+    description: >-
+      <p>Les interstices forment de petits abris et des angles morts ; la marche
+      rapide est difficile.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 12
+      - 12
+    drawn: false
+    flags: {}
+    _id: FeEaoczcATM1pSUl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.FeEaoczcATM1pSUl'
+  - type: text
+    name: Pente d'éboulis
+    description: >-
+      <p>Des pierres roulent sous les pas ; le versant offre plusieurs lignes de
+      descente.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 13
+      - 13
+    drawn: false
+    flags: {}
+    _id: NOQkxWBzom95fzJg
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.NOQkxWBzom95fzJg'
+  - type: text
+    name: Évent de caverne
+    description: >-
+      <p>Une ouverture haute laisse passer chaleur, fumée et sons du réseau
+      souterrain.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 14
+      - 14
+    drawn: false
+    flags: {}
+    _id: Ej0OOyhB9KOkLBkM
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.Ej0OOyhB9KOkLBkM'
+  - type: text
+    name: Puits naturel
+    description: >-
+      <p>Une cavité verticale rejoint un niveau inférieur ; des anfractuosités
+      ponctuent la paroi.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 15
+      - 15
+    drawn: false
+    flags: {}
+    _id: ADVEGfzdA8EhPC0Z
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.ADVEGfzdA8EhPC0Z'
+  - type: text
+    name: Doline
+    description: >-
+      <p>Une dépression retient les débris et dissimule le fond aux voyageurs
+      sur le plateau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 16
+      - 16
+    drawn: false
+    flags: {}
+    _id: QohqOCLP6g02rKR6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.QohqOCLP6g02rKR6'
+  - type: text
+    name: Galerie de lave ancienne
+    description: >-
+      <p>Un tube rocheux relie des secteurs distants ; son sol est irrégulier
+      mais relativement dégagé.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 17
+      - 17
+    drawn: false
+    flags: {}
+    _id: Do9fhAIElgsyfVtp
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.Do9fhAIElgsyfVtp'
+  - type: text
+    name: Couloir basaltique
+    description: >-
+      <p>Des colonnes serrées forment des abris latéraux et des lignes de vue
+      fragmentées.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 18
+      - 18
+    drawn: false
+    flags: {}
+    _id: UmP9xrQgphKk9xJm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.UmP9xrQgphKk9xJm'
+  - type: text
+    name: Plage encaissée
+    description: >-
+      <p>Les falaises limitent l'accès terrestre ; une petite embarcation peut y
+      accoster par mer calme.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 19
+      - 19
+    drawn: false
+    flags: {}
+    _id: Q76WtGgqf4ONdWOc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.Q76WtGgqf4ONdWOc'
+  - type: text
+    name: Estran rocheux
+    description: >-
+      <p>Des dalles découvrent à marée basse un itinéraire impraticable à marée
+      haute.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 20
+      - 20
+    drawn: false
+    flags: {}
+    _id: VVBfxvlPuKRqZ9gI
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.VVBfxvlPuKRqZ9gI'
+  - type: text
+    name: Crique protégée
+    description: <p>Un promontoire masque la baie depuis le large et réduit la houle.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 21
+      - 21
+    drawn: false
+    flags: {}
+    _id: IDbsuzRx2tEg1fo2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.IDbsuzRx2tEg1fo2'
+  - type: text
+    name: Banc de sable
+    description: >-
+      <p>Une langue peu profonde change la ligne de passage selon le niveau de
+      la mer.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 22
+      - 22
+    drawn: false
+    flags: {}
+    _id: ZMPastfz95yPDfnl
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.ZMPastfz95yPDfnl'
+  - type: text
+    name: Îlot à gué
+    description: >-
+      <p>Une bande de récifs émerge durant une partie de la journée et relie
+      l'îlot au rivage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 23
+      - 23
+    drawn: false
+    flags: {}
+    _id: hwRHP1QDdQIGThIZ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.hwRHP1QDdQIGThIZ'
+  - type: text
+    name: Cavité marine
+    description: >-
+      <p>Une bouche ouverte vers la mer débouche sur une chambre sèche ou
+      partiellement noyée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 24
+      - 24
+    drawn: false
+    flags: {}
+    _id: V7Pk8eSz6yhMuR6w
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.V7Pk8eSz6yhMuR6w'
+  - type: text
+    name: Chenaux entre récifs
+    description: >-
+      <p>Les eaux praticables sont séparées par des hauts-fonds visibles à
+      certaines lumières.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 25
+      - 25
+    drawn: false
+    flags: {}
+    _id: apqEpjdjzCJRM6ry
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.apqEpjdjzCJRM6ry'
+  - type: text
+    name: Cap exposé
+    description: >-
+      <p>Ce point avancé offre une large vue maritime mais peu d'abris face au
+      vent.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 26
+      - 26
+    drawn: false
+    flags: {}
+    _id: amByliuyYUFoxCFp
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.amByliuyYUFoxCFp'
+  - type: text
+    name: Embouchure boueuse
+    description: >-
+      <p>Des chenaux se divisent entre des bancs meubles ; certains permettent
+      le passage de barques légères.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 27
+      - 27
+    drawn: false
+    flags: {}
+    _id: fVMp1ssOUZFtSVEh
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.fVMp1ssOUZFtSVEh'
+  - type: text
+    name: Gué de pierres plates
+    description: >-
+      <p>Les dalles affleurantes traversent le courant ; le passage des
+      véhicules est plus délicat.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 28
+      - 28
+    drawn: false
+    flags: {}
+    _id: tsrRFyKUh4lY9uQK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.tsrRFyKUh4lY9uQK'
+  - type: text
+    name: Berge sous-cavée
+    description: >-
+      <p>Le cours d'eau a creusé sous la rive et laissé un rebord
+      surplombant.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 29
+      - 29
+    drawn: false
+    flags: {}
+    _id: H1eHBnzedJ3F4PXA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.H1eHBnzedJ3F4PXA'
+  - type: text
+    name: Ancien méandre
+    description: >-
+      <p>Une boucle abandonnée du cours d'eau forme une dépression qui peut
+      retenir de l'eau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 30
+      - 30
+    drawn: false
+    flags: {}
+    _id: ZGwmuvY1SJtAmwYC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.ZGwmuvY1SJtAmwYC'
+  - type: text
+    name: Plateau de savane
+    description: >-
+      <p>Le terrain ouvert rend les déplacements visibles sur de longues
+      distances.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 31
+      - 31
+    drawn: false
+    flags: {}
+    _id: dw5bkFI8PdKqbxrC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.dw5bkFI8PdKqbxrC'
+  - type: text
+    name: Termitières géantes
+    description: >-
+      <p>Des monticules interrompent la ligne de vue et créent des repères sur
+      la plaine.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 32
+      - 32
+    drawn: false
+    flags: {}
+    _id: WMe4JSzDTsR5x1UF
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.WMe4JSzDTsR5x1UF'
+  - type: text
+    name: Bosquet isolé
+    description: >-
+      <p>Quelques arbres offrent un point d'ombre et de dissimulation au milieu
+      d'un espace ouvert.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 33
+      - 33
+    drawn: false
+    flags: {}
+    _id: o8MEumiK6WGq1bDL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.o8MEumiK6WGq1bDL'
+  - type: text
+    name: Fourré épineux
+    description: >-
+      <p>Un réseau dense ménage des tunnels bas ; les gros animaux contournent
+      généralement le massif.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 34
+      - 34
+    drawn: false
+    flags: {}
+    _id: gJ8Nq6U328FOPClq
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.gJ8Nq6U328FOPClq'
+  - type: text
+    name: Arbre à racines déchaussées
+    description: >-
+      <p>Les racines saillantes forment des prises et un espace creux sous le
+      tronc.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 35
+      - 35
+    drawn: false
+    flags: {}
+    _id: ZGMotJqNKqSNG5vK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.ZGMotJqNKqSNG5vK'
+  - type: text
+    name: Tronc abattu sur un ravin
+    description: >-
+      <p>Le bois joint deux rives, mais sa largeur et sa stabilité limitent le
+      passage.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 36
+      - 36
+    drawn: false
+    flags: {}
+    _id: fe929M8fRVbGW82Z
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.fe929M8fRVbGW82Z'
+  - type: text
+    name: Canyon à double sortie
+    description: >-
+      <p>Une bifurcation au fond permet de rejoindre deux secteurs sans remonter
+      sur le plateau.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 37
+      - 37
+    drawn: false
+    flags: {}
+    _id: az2zTGpyZaX7SxAt
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.az2zTGpyZaX7SxAt'
+  - type: text
+    name: Dédale de ravines
+    description: >-
+      <p>De multiples embranchements se ressemblent ; les marques du terrain
+      facilitent l'orientation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 38
+      - 38
+    drawn: false
+    flags: {}
+    _id: 6u2iXJ35X7HBaOW5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.6u2iXJ35X7HBaOW5'
+  - type: text
+    name: Défilé à écho
+    description: >-
+      <p>Les parois renvoient les sons et rendent difficile la localisation
+      précise d'une source sonore.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 39
+      - 39
+    drawn: false
+    flags: {}
+    _id: uVFcopznPuyZySz0
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.uVFcopznPuyZySz0'
+  - type: text
+    name: Col entre deux collines
+    description: >-
+      <p>Ce seuil permet de franchir la ligne de crête et concentre les trajets
+      naturels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 40
+      - 40
+    drawn: false
+    flags: {}
+    _id: YPL5o6zzP6HRxfbk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.YPL5o6zzP6HRxfbk'
+  - type: text
+    name: Contrepente
+    description: >-
+      <p>Le versant opposé à la route principale masque les déplacements depuis
+      celle-ci.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 41
+      - 41
+    drawn: false
+    flags: {}
+    _id: blq5Zk1uQOHXiwGc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.blq5Zk1uQOHXiwGc'
+  - type: text
+    name: Crête en dents de scie
+    description: >-
+      <p>Une succession de pointes offre des observatoires intermittents et des
+      creux abrités.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 42
+      - 42
+    drawn: false
+    flags: {}
+    _id: 0vKYmEEHnlXEysu9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.0vKYmEEHnlXEysu9'
+  - type: text
+    name: Plateforme en surplomb
+    description: >-
+      <p>Un replat naturel donne accès à la partie haute d'une structure ou
+      d'une grotte.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 43
+      - 43
+    drawn: false
+    flags: {}
+    _id: Jv6txbXXsuAi1zFx
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.Jv6txbXXsuAi1zFx'
+  - type: text
+    name: Piton isolé
+    description: >-
+      <p>Un sommet étroit domine les environs ; son accès dépend d'une seule
+      arête praticable.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 44
+      - 44
+    drawn: false
+    flags: {}
+    _id: HEVgmEyKg9vPDhKk
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.HEVgmEyKg9vPDhKk'
+  - type: text
+    name: Chemin en lacets
+    description: >-
+      <p>Plusieurs virages superposés rapprochent physiquement des portions
+      éloignées par la route.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 45
+      - 45
+    drawn: false
+    flags: {}
+    _id: f6UPPjfWOjtST9xa
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.f6UPPjfWOjtST9xa'
+  - type: text
+    name: Ancienne route de caravanes
+    description: >-
+      <p>Des traces de roues et bornes subsistent, malgré l'abandon du chemin
+      officiel.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 46
+      - 46
+    drawn: false
+    flags: {}
+    _id: 0Cmvdu2ajdoFFNo3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.0Cmvdu2ajdoFFNo3'
+  - type: text
+    name: Piste de contrebandiers
+    description: >-
+      <p>Un itinéraire peu visible rejoint un lieu de débarquement ou une route
+      secondaire.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 47
+      - 47
+    drawn: false
+    flags: {}
+    _id: mLMfTlmSFUvSCYXI
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.mLMfTlmSFUvSCYXI'
+  - type: text
+    name: Chemin des péons
+    description: >-
+      <p>Des traces de travail et des marches taillées relient deux zones de
+      chantier.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 48
+      - 48
+    drawn: false
+    flags: {}
+    _id: d34uxlIMNsrpHcXf
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.d34uxlIMNsrpHcXf'
+  - type: text
+    name: Talus de déblais
+    description: >-
+      <p>La terre rejetée forme un relief récent qui permet de dominer une
+      enceinte basse.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 49
+      - 49
+    drawn: false
+    flags: {}
+    _id: oaSE5vWPqX1BGO60
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.oaSE5vWPqX1BGO60'
+  - type: text
+    name: Fossé de fortification
+    description: >-
+      <p>Le creux entoure une défense et peut offrir un déplacement à couvert de
+      certains regards.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 50
+      - 50
+    drawn: false
+    flags: {}
+    _id: f6ISy3Nt9u38spbV
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.f6ISy3Nt9u38spbV'
+  - type: text
+    name: Rempart de terre
+    description: >-
+      <p>Une pente large monte jusqu'au chemin de ronde ; son revers est moins
+      raide.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 51
+      - 51
+    drawn: false
+    flags: {}
+    _id: ls9y5DJ4zvG7urxs
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.ls9y5DJ4zvG7urxs'
+  - type: text
+    name: Bastion saillant
+    description: >-
+      <p>Une avancée du mur permet d'observer les côtés de l'enceinte et les
+      accès voisins.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 52
+      - 52
+    drawn: false
+    flags: {}
+    _id: UOXEjSat2YgpAKgj
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.UOXEjSat2YgpAKgj'
+  - type: text
+    name: Angle mort de palissade
+    description: >-
+      <p>Le relief empêche une tour de surveiller une portion précise du pied du
+      mur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 53
+      - 53
+    drawn: false
+    flags: {}
+    _id: x4xIHCWEPG5gz34o
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.x4xIHCWEPG5gz34o'
+  - type: text
+    name: Cour intérieure
+    description: >-
+      <p>Plusieurs bâtiments ouvrent sur le même espace ; les étages surplombent
+      les circulations.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 54
+      - 54
+    drawn: false
+    flags: {}
+    _id: v9OFkqCmA7LLbeKi
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.v9OFkqCmA7LLbeKi'
+  - type: text
+    name: Toits jointifs
+    description: >-
+      <p>Des bâtiments serrés permettent de progresser au-dessus des ruelles sur
+      certains tronçons.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 55
+      - 55
+    drawn: false
+    flags: {}
+    _id: DtCqG898VSPmgwDX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.DtCqG898VSPmgwDX'
+  - type: text
+    name: Ruelle en escalier
+    description: >-
+      <p>Les marches limitent les véhicules mais donnent rapidement accès à un
+      niveau supérieur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 56
+      - 56
+    drawn: false
+    flags: {}
+    _id: 8XY2gP0qx8PZ3UBN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.8XY2gP0qx8PZ3UBN'
+  - type: text
+    name: Galerie de marché
+    description: >-
+      <p>Une allée couverte possède plusieurs accès latéraux vers les
+      échoppes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 57
+      - 57
+    drawn: false
+    flags: {}
+    _id: EEyFqfTsbiLAQCkf
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.EEyFqfTsbiLAQCkf'
+  - type: text
+    name: Enfilade de cours
+    description: >-
+      <p>Des espaces de service se rejoignent derrière les façades
+      principales.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 58
+      - 58
+    drawn: false
+    flags: {}
+    _id: VrU4yNDJs6fs3umL
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.VrU4yNDJs6fs3umL'
+  - type: text
+    name: Passage sous une maison
+    description: >-
+      <p>Un vide sanitaire ou une voûte relie deux ruelles ; la hauteur
+      disponible est faible.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 59
+      - 59
+    drawn: false
+    flags: {}
+    _id: Ho7F3QanVmKXaele
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.Ho7F3QanVmKXaele'
+  - type: text
+    name: Égout à ciel ouvert
+    description: >-
+      <p>Un canal suit les points bas et traverse parfois les limites des
+      quartiers.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 60
+      - 60
+    drawn: false
+    flags: {}
+    _id: CGhdvwSsjhEIv0vn
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.CGhdvwSsjhEIv0vn'
+  - type: text
+    name: Aqueduc de pierre
+    description: <p>Le conduit franchit un vallon et possède des accès de maintenance.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 61
+      - 61
+    drawn: false
+    flags: {}
+    _id: F1RxGZYXItNjtUf8
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.F1RxGZYXItNjtUf8'
+  - type: text
+    name: Conduit d'évacuation
+    description: >-
+      <p>Une galerie suit la pente jusqu'à un exutoire extérieur ; son diamètre
+      limite les charges.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 62
+      - 62
+    drawn: false
+    flags: {}
+    _id: CGLEShysReCfsT6d
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.CGLEShysReCfsT6d'
+  - type: text
+    name: Cave reliée à un puits
+    description: >-
+      <p>Deux espaces de stockage communiquent par un accès technique
+      ancien.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 63
+      - 63
+    drawn: false
+    flags: {}
+    _id: voZDmR8ctlurCe09
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.voZDmR8ctlurCe09'
+  - type: text
+    name: Carrière en gradins
+    description: >-
+      <p>Des niveaux successifs desservent les fronts de taille et les zones de
+      chargement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 64
+      - 64
+    drawn: false
+    flags: {}
+    _id: z46sXnBHfr7TTCnc
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.z46sXnBHfr7TTCnc'
+  - type: text
+    name: Fosse d'extraction
+    description: >-
+      <p>Les parois dominent le fond et un chemin de service permet de remonter
+      les déblais.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 65
+      - 65
+    drawn: false
+    flags: {}
+    _id: uo42eb6Kk5QGwpJ5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.uo42eb6Kk5QGwpJ5'
+  - type: text
+    name: Galeries de mine superposées
+    description: >-
+      <p>Des puits relient plusieurs étages ; le son et les objets peuvent
+      circuler verticalement.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 66
+      - 66
+    drawn: false
+    flags: {}
+    _id: tH5C8q32PAjQ22AK
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.tH5C8q32PAjQ22AK'
+  - type: text
+    name: Filon abandonné
+    description: >-
+      <p>Une galerie sans exploitation récente peut relier le réseau actif à une
+      zone oubliée.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 67
+      - 67
+    drawn: false
+    flags: {}
+    _id: yq8RbndeUPg8Q2Ig
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.yq8RbndeUPg8Q2Ig'
+  - type: text
+    name: Chambre d'effondrement
+    description: >-
+      <p>Les débris ont créé un nouveau relief et obturé certaines anciennes
+      circulations.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 68
+      - 68
+    drawn: false
+    flags: {}
+    _id: cpj3k7FfB2HBIb2q
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.cpj3k7FfB2HBIb2q'
+  - type: text
+    name: Caverne à piliers
+    description: >-
+      <p>Des colonnes naturelles segmentent l'espace sans former de murs
+      continus.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 69
+      - 69
+    drawn: false
+    flags: {}
+    _id: zGvULmqC1zZoZCK2
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.zGvULmqC1zZoZCK2'
+  - type: text
+    name: Salle à plusieurs niveaux
+    description: >-
+      <p>Des balcons naturels ou construits se superposent autour d'un vide
+      central.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 70
+      - 70
+    drawn: false
+    flags: {}
+    _id: 7018whle4hVy1fzJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.7018whle4hVy1fzJ'
+  - type: text
+    name: Rivière souterraine
+    description: >-
+      <p>Le cours d'eau traverse plusieurs cavités ; des berges restent
+      praticables par endroits.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 71
+      - 71
+    drawn: false
+    flags: {}
+    _id: HbiGymAXAfLBJch3
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.HbiGymAXAfLBJch3'
+  - type: text
+    name: Lac souterrain
+    description: >-
+      <p>L'eau calme s'étend sous une voûte ; une rive secondaire disparaît
+      derrière un coude.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 72
+      - 72
+    drawn: false
+    flags: {}
+    _id: 4RBhQAqUhharTnON
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.4RBhQAqUhharTnON'
+  - type: text
+    name: Ancien quai immergé
+    description: >-
+      <p>Les marches descendent dans l'eau et une plateforme reste accessible
+      sous la surface.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 73
+      - 73
+    drawn: false
+    flags: {}
+    _id: ZcfPQ2IGVVsJcGxC
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.ZcfPQ2IGVVsJcGxC'
+  - type: text
+    name: Réseau de terriers
+    description: >-
+      <p>Des tunnels bas bifurquent sous des monticules ; des ouvertures
+      secondaires permettent l'aération.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 74
+      - 74
+    drawn: false
+    flags: {}
+    _id: rQURB6C9Y9quONAV
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.rQURB6C9Y9quONAV'
+  - type: text
+    name: Nid sur corniche
+    description: >-
+      <p>Une terrasse isolée est accessible depuis le sommet et, plus
+      difficilement, depuis le bas.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 75
+      - 75
+    drawn: false
+    flags: {}
+    _id: 9mirmdCOmhyxpMch
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.9mirmdCOmhyxpMch'
+  - type: text
+    name: Piste de migration
+    description: >-
+      <p>Les passages répétés d'animaux ont ouvert un corridor entre des
+      obstacles naturels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 76
+      - 76
+    drawn: false
+    flags: {}
+    _id: s90t1sP9JXtcAsB7
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.s90t1sP9JXtcAsB7'
+  - type: text
+    name: Clairière à plusieurs accès
+    description: >-
+      <p>Des trouées distinctes débouchent sur un espace dégagé, sans entrée
+      unique.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 77
+      - 77
+    drawn: false
+    flags: {}
+    _id: sFVSM4xkRdvU8gmO
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.sFVSM4xkRdvU8gmO'
+  - type: text
+    name: Lisière forestière
+    description: >-
+      <p>La limite entre arbres et terrain ouvert change brutalement visibilité
+      et mobilité.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 78
+      - 78
+    drawn: false
+    flags: {}
+    _id: mIvI7pJ7mPi7Arx9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.mIvI7pJ7mPi7Arx9'
+  - type: text
+    name: Réseau de racines géantes
+    description: >-
+      <p>Des racines émergées forment des passerelles, des voûtes et des
+      obstacles naturels.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 79
+      - 79
+    drawn: false
+    flags: {}
+    _id: tcJ59e7tnqaYrVZG
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.tcJ59e7tnqaYrVZG'
+  - type: text
+    name: Arbre creux
+    description: >-
+      <p>Une cavité intérieure relie une fente basse à des ouvertures plus
+      hautes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 80
+      - 80
+    drawn: false
+    flags: {}
+    _id: QiSyuClHDyN465RQ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.QiSyuClHDyN465RQ'
+  - type: text
+    name: Marécage à îlots fermes
+    description: >-
+      <p>Des plaques de sol stable se succèdent au milieu de zones profondes ou
+      meubles.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 81
+      - 81
+    drawn: false
+    flags: {}
+    _id: qbuE7I7rF63muA6P
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.qbuE7I7rF63muA6P'
+  - type: text
+    name: Tunnel de roseaux
+    description: >-
+      <p>Une trouée végétale basse permet une progression discrète pour les
+      petites embarcations.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 82
+      - 82
+    drawn: false
+    flags: {}
+    _id: 4h7yjxkNGTv9QVYh
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.4h7yjxkNGTv9QVYh'
+  - type: text
+    name: Tourbière à croûte
+    description: >-
+      <p>La surface paraît ferme, mais des zones humides interrompent les
+      trajectoires sûres.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 83
+      - 83
+    drawn: false
+    flags: {}
+    _id: e5DK9E0sVqy7xjbN
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.e5DK9E0sVqy7xjbN'
+  - type: text
+    name: Dune à revers abrupt
+    description: >-
+      <p>Le côté sous le vent est plus raide ; le sommet masque ce qui se trouve
+      derrière.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 84
+      - 84
+    drawn: false
+    flags: {}
+    _id: Xqdn76mcKRGHtSX4
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.Xqdn76mcKRGHtSX4'
+  - type: text
+    name: Saline craquelée
+    description: >-
+      <p>Une plaine claire présente des fissures et des chenaux qui deviennent
+      glissants lorsqu'ils sont humides.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 85
+      - 85
+    drawn: false
+    flags: {}
+    _id: bj7xoKLc7EK4BE2C
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.bj7xoKLc7EK4BE2C'
+  - type: text
+    name: Oasis encaissée
+    description: >-
+      <p>L'eau et l'ombre occupent une dépression invisible depuis plusieurs
+      directions.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 86
+      - 86
+    drawn: false
+    flags: {}
+    _id: bHPWqPEMJanENEbu
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.bHPWqPEMJanENEbu'
+  - type: text
+    name: Cratère météoritique ancien
+    description: >-
+      <p>Le rebord circulaire domine le centre et les fragments rocheux sont
+      répartis en couronne.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 87
+      - 87
+    drawn: false
+    flags: {}
+    _id: S53c6ACp5WrHxOE5
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.S53c6ACp5WrHxOE5'
+  - type: text
+    name: Chenal de lave solidifiée
+    description: >-
+      <p>Un ancien écoulement a laissé une tranchée sinueuse entre des reliefs
+      sombres.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 88
+      - 88
+    drawn: false
+    flags: {}
+    _id: Fgce4d4lvX4EbDuJ
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.Fgce4d4lvX4EbDuJ'
+  - type: text
+    name: Îlot de roche dans la lave
+    description: >-
+      <p>Une plateforme solide interrompt un champ brûlant ; les distances entre
+      appuis sont inégales.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 89
+      - 89
+    drawn: false
+    flags: {}
+    _id: yA5L3njRyTQN6rjX
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.yA5L3njRyTQN6rjX'
+  - type: text
+    name: Pont de pierre ancien
+    description: >-
+      <p>Des arches soutiennent un tablier ; les piles sont accessibles depuis
+      le fond du ravin.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 90
+      - 90
+    drawn: false
+    flags: {}
+    _id: UnupL2TYa72CbELm
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.UnupL2TYa72CbELm'
+  - type: text
+    name: Ruine à toit effondré
+    description: >-
+      <p>L'intérieur est à ciel ouvert, et les débris donnent accès aux anciens
+      niveaux hauts.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 91
+      - 91
+    drawn: false
+    flags: {}
+    _id: 1ZI5riqosy2EIGQ9
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.1ZI5riqosy2EIGQ9'
+  - type: text
+    name: Fondations apparentes
+    description: >-
+      <p>Le sol érodé découvre les bases de murs disparus et des espaces
+      autrefois enterrés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 92
+      - 92
+    drawn: false
+    flags: {}
+    _id: 7uyi1Lo2t5dj8Wi6
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.7uyi1Lo2t5dj8Wi6'
+  - type: text
+    name: Tombeau à niches
+    description: >-
+      <p>Des alcôves latérales interrompent le couloir principal et peuvent
+      communiquer avec des vides anciens.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 93
+      - 93
+    drawn: false
+    flags: {}
+    _id: S8cFFtPLi2fbSH9W
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.S8cFFtPLi2fbSH9W'
+  - type: text
+    name: Porte monumentale condamnée
+    description: >-
+      <p>L'ancien accès est fermé ; les murs voisins conservent des traces
+      d'aménagement et de circulation.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 94
+      - 94
+    drawn: false
+    flags: {}
+    _id: EL6Q6uzC6ISHdPAA
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.EL6Q6uzC6ISHdPAA'
+  - type: text
+    name: Colonne renversée
+    description: >-
+      <p>Un élément architectural forme une rampe entre le sol et un niveau
+      supérieur.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 95
+      - 95
+    drawn: false
+    flags: {}
+    _id: iyN8gENFnYl2gyO0
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.iyN8gENFnYl2gyO0'
+  - type: text
+    name: Escalier de sanctuaire
+    description: >-
+      <p>De larges marches relient les terrasses et permettent des accès depuis
+      plusieurs côtés.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 96
+      - 96
+    drawn: false
+    flags: {}
+    _id: 6ZYI03kiKevY03wi
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.6ZYI03kiKevY03wi'
+  - type: text
+    name: Digue de pierres
+    description: <p>Un remblai surélevé sépare deux plans d'eau ou deux niveaux de sol.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 97
+      - 97
+    drawn: false
+    flags: {}
+    _id: PiQuoczbMl5TAC4a
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.PiQuoczbMl5TAC4a'
+  - type: text
+    name: Réseau de mares saisonnières
+    description: >-
+      <p>Des cuvettes peu profondes apparaissent et disparaissent au fil des
+      pluies, modifiant les trajets.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 98
+      - 98
+    drawn: false
+    flags: {}
+    _id: WTGC227I27SvNH4e
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.WTGC227I27SvNH4e'
+  - type: text
+    name: Passage de cascade
+    description: <p>Le rideau d'eau masque une étroite corniche derrière la chute.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 99
+      - 99
+    drawn: false
+    flags: {}
+    _id: DhP4DFPo4bm6MuXP
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.DhP4DFPo4bm6MuXP'
+  - type: text
+    name: Carrefour à bornes anciennes
+    description: >-
+      <p>Plusieurs pistes se rejoignent autour de repères gravés qui signalent
+      des destinations ou limites anciennes.</p>
+    img: icons/svg/d20-grey.svg
+    weight: 1
+    range:
+      - 100
+      - 100
+    drawn: false
+    flags: {}
+    _id: uR6sqU0ELNwqEYOr
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197157559
+      modifiedTime: 1797197157559
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!tables.results!grgC9L1IFflQ9oj7.uR6sqU0ELNwqEYOr'
+_id: grgC9L1IFflQ9oj7
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197157559
+  modifiedTime: 1797197157559
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!tables!grgC9L1IFflQ9oj7'

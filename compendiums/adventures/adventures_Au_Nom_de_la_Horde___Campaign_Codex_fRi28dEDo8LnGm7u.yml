@@ -135774,6 +135774,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -138857,7 +138867,7 @@ scenes:
       baileywiki-landing-page:
         labelInterface: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -138966,6 +138976,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes:
       - entryId: KUuoGwehoJo1r8py
@@ -139166,7 +139186,7 @@ scenes:
       wall-height:
         advancedVision: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -139272,6 +139292,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -139293,7 +139323,7 @@ scenes:
       baileywiki-landing-page:
         labelInterface: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -139402,6 +139432,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes:
       - entryId: YgqhleqMTsFtTYFU
@@ -139480,7 +139520,7 @@ scenes:
       wall-height:
         advancedVision: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -139587,6 +139627,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -139607,7 +139657,7 @@ scenes:
       wall-height:
         advancedVision: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -139713,6 +139763,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -139733,7 +139793,7 @@ scenes:
       wall-height:
         advancedVision: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -140369,6 +140429,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -140391,7 +140461,7 @@ scenes:
       baileywiki-landing-page:
         labelInterface: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -140588,6 +140658,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -146842,7 +146922,7 @@ scenes:
       baileywiki-landing-page:
         labelInterface: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -146949,6 +147029,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -146978,7 +147068,7 @@ scenes:
             click: null
             seed: null
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -147411,6 +147501,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights:
       - elevation: 0
         levels: []
@@ -148757,7 +148857,7 @@ scenes:
       wall-height:
         advancedVision: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -148867,6 +148967,16 @@ scenes:
           levels: []
         sort: 0
         flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: co2
+          systemVersion: 2.3.12
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
     lights: []
     notes: []
     sounds: []
@@ -148890,7 +149000,7 @@ scenes:
       baileywiki-landing-page:
         labelInterface: true
     _stats:
-      coreVersion: '14.369'
+      coreVersion: '14.371'
       systemId: co2
       systemVersion: 2.3.12
       createdTime: null
@@ -158433,7 +158543,7 @@ _id: fRi28dEDo8LnGm7u
 folder: null
 flags: {}
 _stats:
-  coreVersion: '14.369'
+  coreVersion: '14.371'
   systemId: co2
   systemVersion: 2.3.12
   createdTime: 1794761686731

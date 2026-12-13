@@ -1,0 +1,137 @@
+name: Krosh Pèse-Charge — Dossier MJ
+folder: eGkdUDFAWcAnPGQD
+ownership:
+  default: 0
+  TjbWhMczNyKieD8D: 3
+flags:
+  cof2-warbound-campaign-content:
+    rocheSecheKey: pnj-krosh
+    importedVersion: 1.0.0
+_id: LTqyGnqj7sthbpmB
+pages:
+  - name: Portrait et histoire
+    type: text
+    sort: 0
+    text:
+      format: 1
+      content: >-
+        <p><img
+        src="modules/cof2-warbound-campaign-content/assets/images/avatar/durotar/mine-roche-seche/cof2-krosh-pese-charge-illustration.webp"
+        alt="Krosh Pèse-Charge"
+        style="max-width:420px;width:100%;height:auto"></p><h2>Krosh
+        Pèse-Charge</h2><p><strong>Race :</strong> Orc</p><p><strong>Genre
+        :</strong> Homme</p><p><strong>Âge apparent :</strong> Adulte
+        mûr</p><p><strong>Fonction :</strong> Responsable des cargaisons et
+        bordereaux</p><h3>Portrait</h3><p>Orc trapu à l’air fermé, carnet
+        scellé, balances, clefs et étiquettes de comptage.</p><p>Contrôle le
+        pesage, les scellés, les stocks et le départ des
+        cargaisons.</p><h3>Parcours connu</h3><p>Krosh travaille à la chaîne
+        logistique de Roche-Sèche. Il contrôle la cour de chargement, le treuil,
+        les balances, les registres et les caisses scellées. Personne ne
+        s’étonne normalement qu’il donne des instructions pour un pesage ou une
+        réorganisation des cargaisons. Avant le départ du convoi de Mâche-Roc,
+        il a utilisé ce pouvoir ordinaire pour organiser une
+        substitution.</p><h3>Objectif</h3><p>Que le convoi quitte rapidement
+        Roche-Sèche, sans contrôle du contenu des quatre caisses.</p><h3>À
+        interpréter</h3><p><em>« J’ai les poids, les scellés, les signatures.
+        Vous avez la route. »</em></p><p><strong>Fiche Actor :</strong>
+        @UUID[Actor.CstdxSFwW0ijymgr]{Krosh Pèse-Charge}</p><p><strong>Lieu
+        :</strong> @UUID[JournalEntry.WH5fpMRmRdITacHZ]{Mine de Roche-Sèche}</p>
+    _id: 4oHPsUgzNvlPMXrO
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327402
+      modifiedTime: 1797197327402
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!LTqyGnqj7sthbpmB.4oHPsUgzNvlPMXrO'
+  - name: Relations et secrets — MJ
+    type: text
+    sort: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Réservé au MJ</h2><h3>Informations connues</h3><p>Sait que les
+        caisses de Mâche-Roc ont été remplacées par des caisses lestées de
+        pierres et de métal. Connaît l’intermédiaire qui l’a payé, pas
+        nécessairement la destination finale.</p><h3>Secrets / précautions de
+        continuité</h3><p>SECRET MJ — Un intermédiaire du Cercle de la Pierre
+        Brisée l’a payé. Krosh n’est pas membre du Cercle et n’adhère pas à ses
+        convictions. Il a fait déplacer les vraies caisses par le treuil vers
+        une réserve proche de l’ancien chemin de service, substitué des caisses
+        lestées et ajusté les registres. Une équipe extérieure est venue prendre
+        les pièces avant le changement de garde. Krosh a accepté l’histoire d’un
+        détournement commercial temporaire, car l’argent était important. Mis
+        devant des preuves contradictoires, il peut mentir, tenter de gagner du
+        temps, puis céder. Ne jamais présenter sa culpabilité aux joueurs avant
+        leur
+        enquête.</p><h3>Relations</h3><ul><li>@UUID[Actor.Wf5WrvYdCfngIvwq]{Ragrah
+        Brise-Pic} — Elle lui délègue les expéditions. (dossier
+        @UUID[JournalEntry.f0bge3VQIuvXJozj]{MJ})</li><li>@UUID[Actor.I49VmZanA2d5rtlc]{Moj’ka
+        Main-de-Graisse} — L’a tenu à l’écart de la mise en caisse finale.
+        (dossier
+        @UUID[JournalEntry.TpJVg7OJKENxlIju]{MJ})</li><li>@UUID[Actor.iGDQZmtNHOGvl3fT]{Rukha}
+        — Cherche à hâter son départ ; elle n’est pas complice. (dossier
+        @UUID[JournalEntry.92Jaaithkve53hqJ]{MJ})</li><li>@UUID[Actor.88OlVryzhUQaGTG5]{Brazzik
+        Main-Froide} — L’ingénieur connaît la machine ; Krosh évite une
+        inspection technique. (dossier
+        @UUID[JournalEntry.awzLezii4coZp6id]{MJ})</li></ul><p>Consulter
+        @UUID[JournalEntry.WH5fpMRmRdITacHZ]{le dossier de la mine} pour le
+        déroulé du vol de Mâche-Roc.</p>
+    _id: DTfVKDtLg308Tfl4
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+      TjbWhMczNyKieD8D: 3
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: co2
+      systemVersion: 2.5.3
+      createdTime: 1797197327402
+      modifiedTime: 1797197327402
+      lastModifiedBy: TjbWhMczNyKieD8D
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!LTqyGnqj7sthbpmB.DTfVKDtLg308Tfl4'
+categories: []
+sort: 0
+_stats:
+  coreVersion: '14.371'
+  systemId: co2
+  systemVersion: 2.5.3
+  createdTime: 1797197327402
+  modifiedTime: 1797197327402
+  lastModifiedBy: TjbWhMczNyKieD8D
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!journal!LTqyGnqj7sthbpmB'
